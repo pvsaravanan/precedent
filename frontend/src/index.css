@@ -1,8 +1,97 @@
 @import "tailwindcss";
+@import "@fontsource-variable/inter-tight";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+@import "@fontsource-variable/doto/rond.css";
+@import "@fontsource/silkscreen/400.css";
+@import "@fontsource/silkscreen/700.css";
+@import "@fontsource/gochi-hand/400.css";
 
-:root { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-@keyframes flash { from { box-shadow: 0 0 0 2px rgb(168 85 247); } to { box-shadow: 0 0 0 0 transparent; } }
-.flash { animation: flash 2.5s ease-out; }
-.input { width: 100%; border-radius: 0.375rem; background: rgb(2 6 23); border: 1px solid rgb(51 65 85); padding: 0.4rem 0.6rem; font-size: 0.875rem; color: rgb(241 245 249); }
-.input:focus { outline: none; border-color: rgb(139 92 246); }
+/* Precedent design tokens: warm paper, one ink, a few sticker colours that each mean one thing. */
+@theme {
+  --font-sans: "Inter Tight Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-dot: "Doto Variable", "JetBrains Mono", monospace;
+  --font-pixel: "Silkscreen", "JetBrains Mono", monospace;
+  --font-hand: "Gochi Hand", "Comic Sans MS", cursive;
+
+  --color-paper: #efeeea;
+  --color-sheet: #f8f8f6;
+  --color-card: #ffffff;
+  --color-ink: #141414;
+  --color-ink-2: #4d4b47;
+  --color-ink-3: #8a8781;
+  --color-line: #dcdad4;
+  --color-line-soft: #e7e5e0;
+
+  /* Stickers. cobalt = memory / recall, leaf = retain + resolved, rose = reflect + open, sun = precedent, ember = action */
+  --color-cobalt: #2446d8;
+  --color-cobalt-soft: #dfe5fb;
+  --color-leaf: #1f9d55;
+  --color-mint: #a8dcc5;
+  --color-rose: #f0559b;
+  --color-rose-soft: #fbdbe9;
+  --color-sun: #f3c94f;
+  --color-sun-soft: #fbefc6;
+  --color-ember: #e0583c;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
+  body { -webkit-font-smoothing: antialiased; font-feature-settings: "ss01", "cv11"; }
+  ::selection { background: var(--color-sun); color: var(--color-ink); }
+  :focus-visible { outline: 2px solid var(--color-cobalt); outline-offset: 2px; border-radius: 4px; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+}
+
+@layer components {
+  /* Faint blueprint grid behind the whole page */
+  .bg-grid {
+    background-color: var(--color-paper);
+    background-image:
+      linear-gradient(to right, rgb(20 20 20 / 0.035) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(20 20 20 / 0.035) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  /* Ruled notebook paper for the incident sheet */
+  .bg-ruled {
+    background-color: var(--color-sheet);
+    background-image: repeating-linear-gradient(to bottom, transparent 0 27px, rgb(20 20 20 / 0.06) 27px 28px);
+  }
+  .tabular { font-variant-numeric: tabular-nums; }
+  /* Round dots, like an LED matrix */
+  .font-dot { font-variation-settings: "ROND" 100; }
+  .text-balance { text-wrap: balance; }
+
+  .field {
+    width: 100%;
+    border-radius: var(--radius-md);
+    background: var(--color-card);
+    border: 1px solid var(--color-line);
+    padding: 8px 12px;
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--color-ink);
+    transition: border-color 150ms var(--ease-out);
+  }
+  .field:focus { outline: none; border-color: var(--color-ink); }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 360ms var(--ease-out) both; }
+@keyframes ping-once { 0% { box-shadow: 0 0 0 0 rgb(240 85 155 / 0.55); } 100% { box-shadow: 0 0 0 10px rgb(240 85 155 / 0); } }
+.ping-once { animation: ping-once 1.2s var(--ease-out) 2; }
+@keyframes flow { to { stroke-dashoffset: -16; } }
+.flow { stroke-dasharray: 4 4; animation: flow 0.6s linear infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise, .ping-once, .flow { animation: none; }
+}
