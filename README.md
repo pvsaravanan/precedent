@@ -1,4 +1,12 @@
-# Precedent
+<h1 align="center">Precedent</h1>
+
+<p align="center">
+  <a href="docs/img/hero.png"><img src="docs/img/gallery/1-hero.png" alt="Precedent: recall, fix, learn" width="49%" /></a>
+  <a href="docs/img/compare-l1.png"><img src="docs/img/gallery/2-compare-l1.png" alt="The same alert triaged without memory and with Hindsight memory" width="49%" /></a>
+  <a href="docs/img/compare-l2-rule.png"><img src="docs/img/gallery/3-compare-l2-rule.png" alt="L2 triaged with the runbook rule learned from L1" width="49%" /></a>
+  <a href="docs/img"><img src="docs/img/gallery/4-more.png" alt="Learning curve, plus two more screenshots: resolve dialog and phone view" width="49%" /></a>
+</p>
+<p align="center"><sub>Click a screenshot to open it full size. Taken from an offline run (local memory stand-in and a scripted model); run it with your own keys to see live answers.</sub></p>
 
 **An on-call helper for login and SSO outages that remembers how past incidents were found and fixed.**
 
@@ -13,9 +21,6 @@ The demo shows the same alert twice, side by side: once against an empty memory 
 | Lower confidence | Applies runbook rules written by earlier resolutions |
 
 All incidents, services, hosts, tenants and logs in this repo are made up.
-
-<!-- SCREENSHOT: side-by-side triage of L1 (empty bank vs team bank). Save as docs/img/compare-l1.png and uncomment:
-![Same alert, empty bank vs team bank](docs/img/compare-l1.png) -->
 
 ### Why the before and after is fair
 
@@ -40,15 +45,6 @@ cd frontend && npm install && npm run dev
 ```
 
 The header shows which memory backend is live. Without `HINDSIGHT_API_KEY` the app falls back to a small offline stand-in (labelled "local stand-in") so the UI still works; the real product path is Hindsight.
-
-## Demo flow
-
-1. **Reset demo** (top right) clears both banks and seeds 10 past incidents into the team bank with `retain_batch`.
-2. Select **L1 login-api 401 spike**, keep **Compare** on, press **Triage L1**. Left column: empty bank. Right column: the team bank recalls the past stale-key incidents (INC-0412, INC-0423) and goes straight to the signing-key cache. Watch the recalls appear in the memory panel.
-3. **Resolve and learn**: confirm the cause and fix. Precedent retains the outcome, then `reflect` writes a structured runbook rule (purple event in the memory panel).
-4. Triage **L2 partner-sso**: a different service with the same failure. The rule from L1 is recalled by tag and applied.
-5. **L3** (clock skew on one node) recalls a different precedent. **L4** (session evictions) is a weaker match and the agent says so.
-6. **Learning curve** tab: simulated minutes to root cause per alert, memory on versus off, and every rule reflect has written.
 
 ## How it works
 
