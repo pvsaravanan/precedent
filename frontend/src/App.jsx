@@ -1,10 +1,13 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { api } from './api'
-import IncidentPane from './components/IncidentPane'
+import Hero from './components/Hero'
+import { NavBar, StatsStrip } from './components/Chrome'
+import { AlertList, IncidentSheet } from './components/IncidentPane'
 import TriageCard from './components/TriageCard'
 import MemoryPanel from './components/MemoryPanel'
 import ResolveDialog from './components/ResolveDialog'
 import LearningView from './components/LearningView'
+import { Button, Note, Segmented, icons } from './ui'
 
 const MODES = [
   { id: 'compare', label: 'Compare' },
@@ -19,17 +22,27 @@ export default function App() {
   const [incident, setIncident] = useState(null)
   const [mode, setMode] = useState('compare')
   const [results, setResults] = useState({}) // { [incidentId]: { on, off } }
+  const [loading, setLoading] = useState([]) // modes currently running
   const [events, setEvents] = useState([])
+  const [freshId, setFreshId] = useState(Infinity)
   const [busy, setBusy] = useState('')
   const [error, setError] = useState('')
   const [tab, setTab] = useState('triage')
   const [resolving, setResolving] = useState(false)
+  const [phase, setPhase] = useState('idle')
   const [newRuleId, setNewRuleId] = useState(null)
+  const workspace = useRef(null)
+
+  function openTab(t) {
+    setTab(t)
+    window.scrollTo({ top: 0 })
+  }
 
   const refresh = useCallback(async () => {
     const [inc, ev] = await Promise.all([api.incidents(), api.timeline()])
     setIncidents(inc)
     setEvents(ev)
+    return ev
   }, [])
 
   useEffect(() => {
@@ -42,30 +55,35 @@ export default function App() {
     api.incident(selected).then(setIncident).catch((e) => setError(e.message))
   }, [selected])
 
+  const markFresh = () => setFreshId((events[0]?.id ?? 0) + 1)
+
   async function run() {
     setError('')
-    setBusy(mode === 'compare' ? 'Running both agents on the same alert…' : `Running triage with memory ${mode}…`)
+    markFresh()
+    setPhase('triage')
+    const modes = mode === 'compare' ? ['off', 'on'] : [mode]
+    setLoading(modes)
+    setBusy('triage')
+    if (tab !== 'triage') setTab('triage')
+    workspace.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
     try {
       const prev = results[selected] || {}
-      if (mode === 'compare') {
-        const r = await api.compare(selected)
-        setResults({ ...results, [selected]: r })
-      } else {
-        const r = await api.triage(selected, mode)
-        setResults({ ...results, [selected]: { ...prev, [mode]: r } })
-      }
+      const r = mode === 'compare' ? await api.compare(selected) : { ...prev, [mode]: await api.triage(selected, mode) }
+      setResults((all) => ({ ...all, [selected]: mode === 'compare' ? r : { ...prev, ...r } }))
       await refresh()
     } catch (e) {
       setError(e.message)
     } finally {
       setBusy('')
+      setLoading([])
+      setPhase('idle')
     }
   }
 
   async function reset() {
-    if (!window.confirm('Clear both memory banks and reload the 10 seed incidents?')) return
     setError('')
-    setBusy('Resetting memory banks and seeding past incidents (this can take a minute on Hindsight Cloud)…')
+    markFresh()
+    setBusy('reset')
     try {
       await api.reset()
       setResults({})
@@ -81,6 +99,8 @@ export default function App() {
   async function onResolved(res) {
     setResolving(false)
     setNewRuleId(res.rule.id)
+    setPhase('resolve')
+    setTimeout(() => setPhase('idle'), 4000)
     await refresh()
     setIncident(await api.incident(selected))
   }
@@ -91,72 +111,71 @@ export default function App() {
   const resolveDefault = r.on || r.off
 
   return (
-    <div className="h-screen flex flex-col">
-      <header className="flex items-center gap-4 px-5 py-3 border-b border-slate-800 bg-slate-900/60">
-        <div className="flex items-center gap-2">
-          <div className="w-8 h-8 rounded-lg bg-violet-600 grid place-items-center font-bold">P</div>
-          <div>
-            <div className="font-semibold leading-tight">Precedent</div>
-            <div className="text-xs text-slate-400 leading-tight">On-call memory for login and SSO outages</div>
-          </div>
-        </div>
-        <nav className="flex gap-1 ml-6">
-          {['triage', 'learning'].map((t) => (
-            <button key={t} onClick={() => setTab(t)}
-              className={`px-3 py-1.5 rounded-md text-sm capitalize ${tab === t ? 'bg-slate-800 text-white' : 'text-slate-400 hover:text-white'}`}>
-              {t === 'learning' ? 'Learning curve' : 'Triage'}
-            </button>
-          ))}
-        </nav>
-        <div className="ml-auto flex items-center gap-3 text-xs">
-          {health && (
-            <span className={`px-2 py-1 rounded-md border ${health.memory_backend === 'hindsight' ? 'border-emerald-700 text-emerald-300' : 'border-amber-700 text-amber-300'}`}>
-              Memory: {health.memory_backend === 'hindsight' ? 'Hindsight' : 'local stand-in (offline)'}
-            </span>
-          )}
-          {health && !health.llm_configured && <span className="px-2 py-1 rounded-md border border-red-700 text-red-300">GROQ_API_KEY missing</span>}
-          <button onClick={reset} disabled={!!busy} className="px-3 py-1.5 rounded-md border border-slate-700 hover:bg-slate-800 disabled:opacity-50">
-            Reset demo
-          </button>
-        </div>
-      </header>
+    <div id="top" className="min-h-screen bg-grid pt-3">
+      <NavBar tab={tab} onTab={openTab} health={health} onReset={reset} busy={busy} />
 
-      {error && <div className="px-5 py-2 bg-red-950 text-red-200 text-sm border-b border-red-900">{error}</div>}
-      {busy && <div className="px-5 py-2 bg-violet-950 text-violet-200 text-sm border-b border-violet-900 animate-pulse">{busy}</div>}
+      {(error || busy === 'reset') && (
+        <div className="mx-3 md:mx-4 mt-3" role="status">
+          {error && <div className="rounded-lg border border-ember/40 bg-card px-4 py-2.5 text-sm text-ember">{error}</div>}
+          {busy === 'reset' && (
+            <div className="rounded-lg border border-line bg-card px-4 py-2.5 font-mono text-xs text-ink-2">
+              resetting both banks and seeding ten past incidents. On Hindsight Cloud this can take a minute
+            </div>
+          )}
+        </div>
+      )}
 
       {tab === 'learning' ? (
         <LearningView incidents={incidents} newRuleId={newRuleId} />
       ) : (
-        <main className="flex-1 grid grid-cols-[340px_1fr_360px] min-h-0">
-          <IncidentPane incidents={incidents} selected={selected} onSelect={setSelected} incident={incident} evidence={evidence} />
+        <>
+          <Hero phase={phase} onRun={run} runLabel={`Triage ${selected}`} busy={!!busy} backend={health?.memory_backend} />
+          <StatsStrip incident={incident} result={r} onLearning={() => openTab('learning')} />
 
-          <section className="flex flex-col min-h-0 border-x border-slate-800">
-            <div className="flex items-center gap-3 px-4 py-3 border-b border-slate-800">
-              <div className="flex rounded-lg border border-slate-700 overflow-hidden">
-                {MODES.map((m) => (
-                  <button key={m.id} onClick={() => setMode(m.id)}
-                    className={`px-3 py-1.5 text-sm ${mode === m.id ? 'bg-violet-600 text-white' : 'text-slate-300 hover:bg-slate-800'}`}>
-                    {m.label}
-                  </button>
-                ))}
-              </div>
-              <button onClick={run} disabled={!!busy || !incident}
-                className="px-4 py-1.5 rounded-lg bg-violet-600 hover:bg-violet-500 text-sm font-medium disabled:opacity-50">
-                Triage {selected}
-              </button>
-              <button onClick={() => setResolving(true)} disabled={!!busy || !resolveDefault}
-                className="ml-auto px-4 py-1.5 rounded-lg border border-emerald-700 text-emerald-300 hover:bg-emerald-950 text-sm disabled:opacity-40">
-                Resolve and learn
-              </button>
+          <section ref={workspace} className="scroll-mt-20 px-3 md:px-4 pt-16 pb-16">
+            <div className="flex flex-wrap items-end gap-x-10 gap-y-6 px-2 md:px-6 pb-10">
+              <h2 className="max-w-[640px] text-[30px] md:text-[40px] leading-[1.12] tracking-[-0.02em] text-balance">
+                Triage the alert, <span className="text-ink-3">then watch memory change the answer.</span>
+              </h2>
+              <p className="max-w-[320px] text-[15px] leading-6 text-ink-2 md:ml-auto">
+                Pick a live alert, run both agents on it, then resolve it so the team bank learns a rule for the next one.
+              </p>
             </div>
-            <div className={`flex-1 overflow-auto p-4 grid gap-4 ${columns.length === 2 ? 'grid-cols-2' : 'grid-cols-1'}`}>
-              {columns.map((c) => <TriageCard key={c} mode={c} result={r[c]} />)}
+
+            <div className="grid gap-6 xl:grid-cols-[360px_minmax(0,1fr)_340px] items-start">
+              <div className="space-y-6">
+                <AlertList incidents={incidents} selected={selected} onSelect={setSelected} />
+                <IncidentSheet incident={incident} evidence={evidence} />
+              </div>
+
+              <div className="min-w-0">
+                <div className="flex flex-wrap items-center gap-3 mb-5">
+                  <Segmented label="Memory mode" options={MODES} value={mode} onChange={setMode} />
+                  <Button onClick={run} disabled={!!busy || !incident} icon={icons.play}>Triage {selected}</Button>
+                  <Button variant="ghost" icon={icons.check} onClick={() => setResolving(true)} disabled={!!busy || !resolveDefault} className="sm:ml-auto">
+                    Resolve and learn
+                  </Button>
+                </div>
+                {mode === 'compare' && (
+                  <div className="mb-2 ml-1 hidden md:block">
+                    <Note arrow="down">same alert, same model, same logs. only the memory bank changes</Note>
+                  </div>
+                )}
+                <div className={columns.length === 2 ? 'grid gap-5 lg:grid-cols-2' : 'grid'}>
+                  {columns.map((c) => <TriageCard key={c} mode={c} result={r[c]} loading={loading.includes(c)} />)}
+                </div>
+              </div>
+
+              <MemoryPanel events={events} freshId={freshId} />
             </div>
           </section>
-
-          <MemoryPanel events={events} />
-        </main>
+        </>
       )}
+
+      <footer className="mx-3 md:mx-4 mb-4 px-2 md:px-6 py-6 border-t border-line flex flex-wrap gap-x-6 gap-y-2 font-mono text-[11px] text-ink-3">
+        <span>Precedent · memory by Hindsight · LLM via Groq</span>
+        <span>all incidents, services and logs are synthetic</span>
+      </footer>
 
       {resolving && (
         <ResolveDialog incidentId={selected} triage={resolveDefault} onClose={() => setResolving(false)} onDone={onResolved} />
