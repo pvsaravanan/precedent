@@ -45,7 +45,7 @@
 
 @layer base {
   html { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
-  body { -webkit-font-smoothing: antialiased; font-feature-settings: "ss01", "cv11"; }
+  body { -webkit-font-smoothing: antialiased; }
   ::selection { background: var(--color-sun); color: var(--color-ink); }
   :focus-visible { outline: 2px solid var(--color-cobalt); outline-offset: 2px; border-radius: 4px; }
   button { cursor: pointer; }
@@ -70,6 +70,43 @@
   /* Round dots, like an LED matrix */
   .font-dot { font-variation-settings: "ROND" 100; }
   .text-balance { text-wrap: balance; }
+
+  /* Buttons: an ink or paper body with an inset hairline, and a square icon tile with a dot-grid texture */
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; height: 40px; border-radius: 11px;
+    font-size: 14px; font-weight: 600; letter-spacing: -0.005em; white-space: nowrap;
+    transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out), box-shadow 150ms var(--ease-out), transform 120ms var(--ease-out);
+  }
+  .btn:active:not(:disabled) { transform: translateY(1px); }
+  .btn:disabled { opacity: 0.4; }
+  .btn-primary {
+    background: var(--color-ink); color: var(--color-paper); padding: 4px 16px 4px 4px;
+    border: 1px solid #000;
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.14), inset 0 0 0 1px rgb(255 255 255 / 0.06), 0 1px 2px rgb(0 0 0 / 0.18);
+  }
+  .btn-primary:hover:not(:disabled) { background: #262626; }
+  .btn-secondary {
+    background: var(--color-card); color: var(--color-ink); padding: 4px 14px 4px 4px;
+    border: 1px solid var(--color-line);
+    box-shadow: inset 0 -1px 0 rgb(20 20 20 / 0.04), 0 1px 0 rgb(20 20 20 / 0.04);
+  }
+  .btn-secondary:hover:not(:disabled) { border-color: var(--color-ink-3); }
+  .btn-secondary.btn-armed { border-color: var(--color-ember); color: var(--color-ember); }
+  .btn-quiet { padding: 0 12px; color: var(--color-ink-2); font-weight: 500; }
+  .btn-quiet:hover:not(:disabled) { color: var(--color-ink); background: var(--color-line-soft); }
+  .btn-lg { height: 48px; border-radius: 13px; font-size: 15px; padding-right: 20px; }
+  .btn-tile {
+    display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; flex: none;
+    background-image: radial-gradient(rgb(255 255 255 / 0.28) 0.8px, transparent 1.2px);
+    background-size: 4px 4px;
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.25);
+    transition: transform 150ms var(--ease-out);
+  }
+  .btn-lg .btn-tile { width: 38px; height: 38px; border-radius: 10px; }
+  .btn:hover:not(:disabled) .btn-tile { transform: scale(1.06); }
+  .btn-primary .btn-tile { background-color: var(--color-ember); color: #fff; }
+  .btn-secondary .btn-tile { background-color: var(--color-ink); color: var(--color-paper); }
+  .btn-armed .btn-tile { background-color: var(--color-ember); }
 
   .field {
     width: 100%;
