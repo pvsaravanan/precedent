@@ -1,6 +1,9 @@
 import { useEffect, useState } from 'react'
-import { Bar, BarChart, CartesianGrid, Legend, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
+import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 import { api } from '../api'
+import { Dot, Label, Note, Sticker, Tape, cx } from '../ui'
+
+const NOTE_COLORS = ['bg-sun', 'bg-mint', 'bg-rose-soft', 'bg-cobalt-soft']
 
 export default function LearningView({ incidents, newRuleId }) {
   const [metrics, setMetrics] = useState([])
@@ -11,60 +14,89 @@ export default function LearningView({ incidents, newRuleId }) {
     api.rules().then(setRules).catch(() => {})
   }, [])
 
-  const data = incidents.map((i) => {
+  const rows = incidents.map((i) => {
     const on = metrics.find((m) => m.incident_id === i.id && m.mode === 'on')
     const off = metrics.find((m) => m.incident_id === i.id && m.mode === 'off')
-    return { name: `${i.id} ${i.service}`, 'Memory off': off?.sim_minutes ?? null, 'Memory on': on?.sim_minutes ?? null,
-      offOk: off?.correct, onOk: on?.correct }
+    return { id: i.id, service: i.service, name: i.id, off: off?.sim_minutes ?? null, on: on?.sim_minutes ?? null, offOk: off?.correct, onOk: on?.correct }
   })
 
   return (
-    <main className="flex-1 overflow-auto p-6 grid grid-cols-[1fr_420px] gap-6">
-      <section className="rounded-xl border border-slate-800 p-5">
-        <div className="font-medium">Simulated minutes to root cause, per alert</div>
-        <p className="text-xs text-slate-400 mt-1">Fixed cost per agent step: log search 3 min, recall 1 min, LLM turn 2 min. Last recorded run for each alert and mode, on synthetic data.</p>
-        <div className="h-80 mt-4">
-          <ResponsiveContainer>
-            <BarChart data={data}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-              <XAxis dataKey="name" stroke="#94a3b8" fontSize={12} />
-              <YAxis stroke="#94a3b8" fontSize={12} />
-              <Tooltip contentStyle={{ background: '#0f172a', border: '1px solid #334155' }} />
-              <Legend />
-              <Bar dataKey="Memory off" fill="#64748b" radius={[4, 4, 0, 0]} />
-              <Bar dataKey="Memory on" fill="#8b5cf6" radius={[4, 4, 0, 0]} />
-            </BarChart>
-          </ResponsiveContainer>
-        </div>
-        <table className="w-full text-sm mt-4">
-          <thead className="text-xs text-slate-500 text-left"><tr><th className="py-1">Alert</th><th>Off: minutes / cause</th><th>On: minutes / cause</th></tr></thead>
-          <tbody>
-            {data.map((d) => (
-              <tr key={d.name} className="border-t border-slate-800">
-                <td className="py-1.5">{d.name}</td>
-                <td>{d['Memory off'] ?? '-'} {d.offOk === true ? '✓' : d.offOk === false ? '✗' : ''}</td>
-                <td>{d['Memory on'] ?? '-'} {d.onOk === true ? '✓' : d.onOk === false ? '✗' : ''}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </section>
-      <section className="rounded-xl border border-slate-800 p-5">
-        <div className="font-medium">Runbook rules written by reflect</div>
-        <p className="text-xs text-slate-400 mt-1">Each resolved alert makes Hindsight reflect over the whole team bank and return one structured rule, which is retained and recalled on the next alert.</p>
-        <div className="mt-4 space-y-3">
-          {rules.length === 0 && <div className="text-sm text-slate-500">No rules yet. Resolve an alert to write the first one.</div>}
-          {rules.map((r) => (
-            <div key={r.id} className={`rounded-lg border border-fuchsia-900 bg-fuchsia-950/30 p-3 ${r.id === newRuleId ? 'flash' : ''}`}>
-              <div className="text-sm">{r.text}</div>
-              {r.first_signal_to_check && <div className="text-xs text-slate-400 mt-1">First signal: {r.first_signal_to_check}</div>}
-              <div className="text-[11px] text-slate-500 mt-1 mono">
-                from {r.source_incident_id} · applies to {r.applies_to_services.join(', ')}{r.confidence ? ` · ${r.confidence} confidence` : ''}
+    <div className="px-3 md:px-4 pb-16">
+      <header className="pt-14 pb-10 max-w-[760px] px-2 md:px-6">
+        <h1 className="text-[34px] md:text-[44px] leading-[1.1] tracking-[-0.02em] font-normal text-balance">
+          Every resolved alert leaves a rule behind, <span className="text-ink-3">and the next one starts closer to the fix.</span>
+        </h1>
+      </header>
+
+      <div className="grid gap-4 xl:grid-cols-[1.5fr_1fr]">
+        <section className="rounded-2xl border border-line bg-sheet p-6 md:p-7">
+          <div className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
+            <h2 className="text-[15px] font-medium">Simulated minutes to root cause</h2>
+            <Label>log search 3 · recall 1 · LLM turn 2 · last run per alert</Label>
+          </div>
+          <div className="flex gap-4 mt-4 font-mono text-[11px] text-ink-2">
+            <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-[2px] bg-ink-3" />without memory</span>
+            <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-[2px] bg-cobalt" />with Hindsight memory</span>
+          </div>
+          <div className="h-72 mt-4 -ml-2">
+            <ResponsiveContainer>
+              <BarChart data={rows} barGap={4} barCategoryGap="28%">
+                <CartesianGrid vertical={false} stroke="var(--color-line)" />
+                <XAxis dataKey="name" tickLine={false} axisLine={false} tick={{ fontFamily: 'JetBrains Mono', fontSize: 11, fill: '#8a8781' }} />
+                <YAxis tickLine={false} axisLine={false} width={32} tick={{ fontFamily: 'JetBrains Mono', fontSize: 11, fill: '#8a8781' }} />
+                <Tooltip cursor={{ fill: 'rgb(20 20 20 / 0.04)' }}
+                  contentStyle={{ background: '#fff', border: '1px solid #dcdad4', borderRadius: 8, fontFamily: 'JetBrains Mono', fontSize: 12 }} />
+                <Bar dataKey="off" name="without memory" fill="#8a8781" radius={[3, 3, 0, 0]} maxBarSize={44} />
+                <Bar dataKey="on" name="with memory" fill="#2446d8" radius={[3, 3, 0, 0]} maxBarSize={44} />
+              </BarChart>
+            </ResponsiveContainer>
+          </div>
+          <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 border-t border-line">
+            {rows.map((r) => (
+              <div key={r.id} className="pt-4 pr-4">
+                <div className="font-mono text-[11px] text-ink-3">{r.id} · {r.service}</div>
+                <div className="mt-2 flex items-end gap-2">
+                  <Dot className="text-[30px] text-ink-3 tabular">{r.off ?? '--'}</Dot>
+                  <span className="font-mono text-[11px] text-ink-3 pb-0.5">→</span>
+                  <Dot className="text-[30px] text-cobalt tabular">{r.on ?? '--'}</Dot>
+                </div>
+                <div className="mt-1.5 font-mono text-[10px] text-ink-3">
+                  cause off {mark(r.offOk)} · on {mark(r.onOk)}
+                </div>
               </div>
-            </div>
-          ))}
-        </div>
-      </section>
-    </main>
+            ))}
+          </div>
+        </section>
+
+        <section className="rounded-2xl border border-line bg-ruled p-6 md:p-7">
+          <div className="flex items-baseline justify-between">
+            <h2 className="text-[15px] font-medium">Runbook rules written by reflect</h2>
+            <Label>{rules.length} learned</Label>
+          </div>
+          <p className="mt-2 text-sm leading-6 text-ink-2">
+            After each resolve, Hindsight reflects over the whole team bank and returns one structured rule. It is retained with a rule tag and recalled on the next alert.
+          </p>
+          <div className="mt-6 grid gap-5">
+            {rules.length === 0 && <Note>resolve an alert to write the first rule</Note>}
+            {rules.map((r, i) => (
+              <article key={r.id}
+                className={cx('relative rounded-[4px] px-4 pt-5 pb-4 shadow-[2px_2px_0_var(--color-ink)]', NOTE_COLORS[i % NOTE_COLORS.length], r.id === newRuleId && 'ping-once')}
+                style={{ transform: `rotate(${i % 2 ? 0.6 : -0.6}deg)` }}>
+                <Tape className="-top-2 left-1/2 -translate-x-1/2" color="rgb(255 255 255 / 0.65)" angle={i % 2 ? 4 : -4} />
+                <p className="text-[15px] leading-6 text-ink">{r.text}</p>
+                {r.first_signal_to_check && <p className="mt-2 text-sm leading-5 text-ink-2">First signal: {r.first_signal_to_check}</p>}
+                <div className="mt-3 flex flex-wrap items-center gap-2">
+                  <Sticker color="paper">from {r.source_incident_id}</Sticker>
+                  {r.applies_to_services.map((s) => <span key={s} className="font-mono text-[11px] text-ink-2">{s}</span>)}
+                  {r.confidence && <span className="ml-auto font-mono text-[11px] text-ink-2">{r.confidence} confidence</span>}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      </div>
+    </div>
   )
 }
+
+const mark = (v) => (v === true ? 'right' : v === false ? 'missed' : '-')
