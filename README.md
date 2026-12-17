@@ -1,12 +1,8 @@
 <h1 align="center">Precedent</h1>
 
-<p align="center">
-  <a href="docs/img/hero.png"><img src="docs/img/gallery/1-hero.png" alt="Precedent: recall, fix, learn" width="49%" /></a>
-  <a href="docs/img/compare-l1.png"><img src="docs/img/gallery/2-compare-l1.png" alt="The same alert triaged without memory and with Hindsight memory" width="49%" /></a>
-  <a href="docs/img/compare-l2-rule.png"><img src="docs/img/gallery/3-compare-l2-rule.png" alt="L2 triaged with the runbook rule learned from L1" width="49%" /></a>
-  <a href="docs/img"><img src="docs/img/gallery/4-more.png" alt="Learning curve, plus two more screenshots: resolve dialog and phone view" width="49%" /></a>
-</p>
-<p align="center"><sub>Click a screenshot to open it full size. Taken from an offline run (local memory stand-in and a scripted model); run it with your own keys to see live answers.</sub></p>
+https://github.com/user-attachments/assets/1000d52b-ab1f-4ce3-870e-2210ac2efe90
+
+<p align="center"><sub>Footage from an offline run (local memory stand-in and a scripted model) with synthetic incident data. Music: Sascha Ende, <a href="https://ende.app/en">ende.app</a> (CC BY 4.0).</sub></p>
 
 **An on-call helper for login and SSO outages that remembers how past incidents were found and fixed.**
 
