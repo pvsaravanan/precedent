@@ -1,0 +1,766 @@
+{"ts": "2026-12-17T07:45:02.577Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "704aca7d7235"}
+{"ts": "2026-12-17T07:45:07.906Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=163", "trace_id": "ada970a12c76"}
+{"ts": "2026-12-17T07:45:12.239Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-2273 latency_ms=158", "trace_id": "00cc65dd02d3"}
+{"ts": "2026-12-17T07:45:17.200Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-7978 latency_ms=24", "trace_id": "9b48b82708d0"}
+{"ts": "2026-12-17T07:45:20.201Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-2661", "trace_id": "e24cb69b490c"}
+{"ts": "2026-12-17T07:45:26.505Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=88", "trace_id": "b2aafb30e077"}
+{"ts": "2026-12-17T07:45:32.112Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "ff6854491ff8"}
+{"ts": "2026-12-17T07:45:36.080Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=39", "trace_id": "9d4941f98754"}
+{"ts": "2026-12-17T07:45:42.080Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "0aad80f7a446"}
+{"ts": "2026-12-17T07:45:46.049Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "c2d3ac21825f"}
+{"ts": "2026-12-17T07:45:50.448Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=161", "trace_id": "a56fba95c04b"}
+{"ts": "2026-12-17T07:45:53.969Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-2044", "trace_id": "edd2caa14bc5"}
+{"ts": "2026-12-17T07:45:57.062Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=80", "trace_id": "5294d9fbb176"}
+{"ts": "2026-12-17T07:46:02.110Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "9621c7fa660a"}
+{"ts": "2026-12-17T07:46:06.120Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-2669 latency_ms=43", "trace_id": "dfa62b0d772f"}
+{"ts": "2026-12-17T07:46:12.887Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=144", "trace_id": "9dd21a9ec3fe"}
+{"ts": "2026-12-17T07:46:18.155Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-1599 latency_ms=20", "trace_id": "a01d9124ea65"}
+{"ts": "2026-12-17T07:46:24.216Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "096db432f144"}
+{"ts": "2026-12-17T07:46:26.904Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-1291", "trace_id": "2a576c861402"}
+{"ts": "2026-12-17T07:46:32.138Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-3437", "trace_id": "5475e998136e"}
+{"ts": "2026-12-17T07:46:37.555Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=126", "trace_id": "2d183fe8b145"}
+{"ts": "2026-12-17T07:46:43.493Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=32", "trace_id": "36e2a687c2b6"}
+{"ts": "2026-12-17T07:46:47.257Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=73", "trace_id": "a336fd9ccf85"}
+{"ts": "2026-12-17T07:46:53.314Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-7263 latency_ms=159", "trace_id": "7ea76a30bbb2"}
+{"ts": "2026-12-17T07:46:57.648Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "4d5896fcf182"}
+{"ts": "2026-12-17T07:47:04.007Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-8738", "trace_id": "93f84533138f"}
+{"ts": "2026-12-17T07:47:08.422Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-5467 latency_ms=25", "trace_id": "b9f957d11f21"}
+{"ts": "2026-12-17T07:47:11.383Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "08cfaa755d84"}
+{"ts": "2026-12-17T07:47:18.363Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=56", "trace_id": "8ea466ad4cc4"}
+{"ts": "2026-12-17T07:47:24.254Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=177", "trace_id": "ddecfb68f524"}
+{"ts": "2026-12-17T07:47:31.009Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "0d1eb20feb72"}
+{"ts": "2026-12-17T07:47:33.962Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=38", "trace_id": "cfd9717443cc"}
+{"ts": "2026-12-17T07:47:37.097Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "slow upstream response from user-db latency_ms=873", "trace_id": "12043a1e5f09"}
+{"ts": "2026-12-17T07:47:42.278Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-7781", "trace_id": "585712ea9d2d"}
+{"ts": "2026-12-17T07:47:47.005Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=147", "trace_id": "47b574e7de22"}
+{"ts": "2026-12-17T07:47:53.792Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=76", "trace_id": "8f842d614bb3"}
+{"ts": "2026-12-17T07:48:00.682Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "5390d5f7ea9b"}
+{"ts": "2026-12-17T07:48:03.252Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-8761", "trace_id": "ac1d8854acd0"}
+{"ts": "2026-12-17T07:48:06.493Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "7d6a94a7e2e5"}
+{"ts": "2026-12-17T07:48:10.816Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-2744 latency_ms=65", "trace_id": "801ec5594b31"}
+{"ts": "2026-12-17T07:48:14.668Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "aece87171091"}
+{"ts": "2026-12-17T07:48:21.516Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=121", "trace_id": "3fa38c9aa5ca"}
+{"ts": "2026-12-17T07:48:27.584Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "a5febb947d59"}
+{"ts": "2026-12-17T07:48:33.691Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-4871", "trace_id": "b99b3d5758f2"}
+{"ts": "2026-12-17T07:48:39.113Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=128", "trace_id": "4952a46cfe29"}
+{"ts": "2026-12-17T07:48:42.012Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "5075c5b2773e"}
+{"ts": "2026-12-17T07:48:45.161Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=65", "trace_id": "ecd6d19dd0cc"}
+{"ts": "2026-12-17T07:48:48.329Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=160", "trace_id": "e30397842d9e"}
+{"ts": "2026-12-17T07:48:54.278Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "c478d78ead46"}
+{"ts": "2026-12-17T07:48:57.185Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6330", "trace_id": "280fa418a368"}
+{"ts": "2026-12-17T07:49:02.964Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "retrying audit-log publish attempt=2", "trace_id": "43a7fac6d572"}
+{"ts": "2026-12-17T07:49:08.979Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "c5cf87d7dd2c"}
+{"ts": "2026-12-17T07:49:15.646Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=83", "trace_id": "cf5583a627a3"}
+{"ts": "2026-12-17T07:49:20.998Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=72", "trace_id": "590a0a2b03f3"}
+{"ts": "2026-12-17T07:49:25.685Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-5444 latency_ms=93", "trace_id": "8400be0735cc"}
+{"ts": "2026-12-17T07:49:31.612Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-6843", "trace_id": "c14a65087a18"}
+{"ts": "2026-12-17T07:49:35.555Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-2759 latency_ms=20", "trace_id": "a460d14fede8"}
+{"ts": "2026-12-17T07:49:40.114Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "4f3888c470a7"}
+{"ts": "2026-12-17T07:49:43.772Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "330359e31916"}
+{"ts": "2026-12-17T07:49:50.652Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "3e73bbfa5852"}
+{"ts": "2026-12-17T07:49:54.017Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "338da25223eb"}
+{"ts": "2026-12-17T07:49:59.838Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=130", "trace_id": "b71f2d901ab9"}
+{"ts": "2026-12-17T07:50:06.672Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "2319b91c5dce"}
+{"ts": "2026-12-17T07:50:09.757Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=179", "trace_id": "f67a50c035f7"}
+{"ts": "2026-12-17T07:50:16.192Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "47585730fd9e"}
+{"ts": "2026-12-17T07:50:22.741Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-1232 latency_ms=134", "trace_id": "18fef70d405a"}
+{"ts": "2026-12-17T07:50:29.519Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=161", "trace_id": "6dcbc473644f"}
+{"ts": "2026-12-17T07:50:32.910Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-6911 latency_ms=120", "trace_id": "3088a0901d5c"}
+{"ts": "2026-12-17T07:50:36.757Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "1931a7dc2ca3"}
+{"ts": "2026-12-17T07:50:41.109Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=102", "trace_id": "705859faf878"}
+{"ts": "2026-12-17T07:50:44.317Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=150", "trace_id": "ea1e2a6a12ef"}
+{"ts": "2026-12-17T07:50:50.488Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=172", "trace_id": "71f3e3e45312"}
+{"ts": "2026-12-17T07:50:54.091Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6048", "trace_id": "6992a64b4d29"}
+{"ts": "2026-12-17T07:50:58.839Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-4683", "trace_id": "6cb0654269ef"}
+{"ts": "2026-12-17T07:51:02.271Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "69b129e952ff"}
+{"ts": "2026-12-17T07:51:08.886Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "510f066082d7"}
+{"ts": "2026-12-17T07:51:11.844Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "b59574ad0758"}
+{"ts": "2026-12-17T07:51:16.419Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=128", "trace_id": "561c9c22828a"}
+{"ts": "2026-12-17T07:51:21.933Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-3211", "trace_id": "687fc07dd93a"}
+{"ts": "2026-12-17T07:51:27.196Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "ea95d179a6dc"}
+{"ts": "2026-12-17T07:51:32.898Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=102", "trace_id": "89967013a08e"}
+{"ts": "2026-12-17T07:51:39.136Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=122", "trace_id": "3c2d70ee5e50"}
+{"ts": "2026-12-17T07:51:44.020Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-6376 latency_ms=136", "trace_id": "92f6c37d5802"}
+{"ts": "2026-12-17T07:51:47.363Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "ebe97b98224c"}
+{"ts": "2026-12-17T07:51:52.235Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=124", "trace_id": "c54a608c71e6"}
+{"ts": "2026-12-17T07:51:58.566Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "a356d9aa5941"}
+{"ts": "2026-12-17T07:52:05.362Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=132", "trace_id": "a94ced7b1160"}
+{"ts": "2026-12-17T07:52:09.571Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-9434", "trace_id": "deceaba20ea2"}
+{"ts": "2026-12-17T07:52:14.877Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "45442a0f0de2"}
+{"ts": "2026-12-17T07:52:17.659Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-1131 latency_ms=141", "trace_id": "90f7f2e5ff69"}
+{"ts": "2026-12-17T07:52:24.627Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "262e26980317"}
+{"ts": "2026-12-17T07:52:28.641Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "a3f6dbee9823"}
+{"ts": "2026-12-17T07:52:34.844Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=171", "trace_id": "b71dcad07287"}
+{"ts": "2026-12-17T07:52:38.539Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9358 latency_ms=82", "trace_id": "ab78622d20f6"}
+{"ts": "2026-12-17T07:52:45.292Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "91c6dfd32bd4"}
+{"ts": "2026-12-17T07:52:49.783Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-5714", "trace_id": "bc77aece24b0"}
+{"ts": "2026-12-17T07:52:56.217Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-8102", "trace_id": "ae597f59d4c0"}
+{"ts": "2026-12-17T07:53:01.712Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-2734", "trace_id": "f22a82d0d1ac"}
+{"ts": "2026-12-17T07:53:05.485Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4422 latency_ms=65", "trace_id": "c5f2091a01c7"}
+{"ts": "2026-12-17T07:53:11.945Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=145", "trace_id": "66a514750dff"}
+{"ts": "2026-12-17T07:53:17.010Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=53", "trace_id": "9a853332ef4f"}
+{"ts": "2026-12-17T07:53:21.189Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-5760 latency_ms=90", "trace_id": "c35d6996c4da"}
+{"ts": "2026-12-17T07:53:24.543Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "d494673fda4c"}
+{"ts": "2026-12-17T07:53:30.409Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-3816", "trace_id": "c8e9a3e61d25"}
+{"ts": "2026-12-17T07:53:37.390Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "slow upstream response from user-db latency_ms=1158", "trace_id": "60fd08533e31"}
+{"ts": "2026-12-17T07:53:40.325Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-2296", "trace_id": "0c697d72eeae"}
+{"ts": "2026-12-17T07:53:47.260Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-7436", "trace_id": "865e9ed48803"}
+{"ts": "2026-12-17T07:53:51.036Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "679cb5179bca"}
+{"ts": "2026-12-17T07:53:56.769Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "5c41d0947601"}
+{"ts": "2026-12-17T07:54:00.291Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=83", "trace_id": "11d845a04f0d"}
+{"ts": "2026-12-17T07:54:05.175Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "9381dca5dff8"}
+{"ts": "2026-12-17T07:54:08.025Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=178", "trace_id": "d5b8c72949e6"}
+{"ts": "2026-12-17T07:54:12.640Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=43", "trace_id": "59b57eb43452"}
+{"ts": "2026-12-17T07:54:17.050Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-3735", "trace_id": "7a68d339717c"}
+{"ts": "2026-12-17T07:54:20.579Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-4787 latency_ms=42", "trace_id": "4bc13b6d3a6c"}
+{"ts": "2026-12-17T07:54:24.261Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=76", "trace_id": "833ddcf37ac3"}
+{"ts": "2026-12-17T07:54:29.907Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "29f45b1093f6"}
+{"ts": "2026-12-17T07:54:35.080Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=169", "trace_id": "e93007d18275"}
+{"ts": "2026-12-17T07:54:42.069Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-8176 latency_ms=97", "trace_id": "be9bc95f1f55"}
+{"ts": "2026-12-17T07:54:45.132Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-8213 latency_ms=66", "trace_id": "1551682f81c5"}
+{"ts": "2026-12-17T07:54:48.381Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "f421f8d71555"}
+{"ts": "2026-12-17T07:54:51.096Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "6a26339b35e8"}
+{"ts": "2026-12-17T07:54:57.481Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-2269", "trace_id": "bcfab1029620"}
+{"ts": "2026-12-17T07:55:02.537Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "ccc92c1d3602"}
+{"ts": "2026-12-17T07:55:07.698Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "746e80732b2f"}
+{"ts": "2026-12-17T07:55:10.982Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=92", "trace_id": "03278703d3f4"}
+{"ts": "2026-12-17T07:55:15.121Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-8390 latency_ms=57", "trace_id": "d2a8210b4518"}
+{"ts": "2026-12-17T07:55:17.907Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=75", "trace_id": "caf314ec7d65"}
+{"ts": "2026-12-17T07:55:23.878Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-4785 latency_ms=84", "trace_id": "ba79a4c052a3"}
+{"ts": "2026-12-17T07:55:28.806Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=162", "trace_id": "b663e8830ba6"}
+{"ts": "2026-12-17T07:55:31.307Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9724 latency_ms=88", "trace_id": "c0374222275e"}
+{"ts": "2026-12-17T07:55:34.339Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-6443 latency_ms=169", "trace_id": "1f54e1e36ffc"}
+{"ts": "2026-12-17T07:55:37.043Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "0b7c376006ba"}
+{"ts": "2026-12-17T07:55:43.385Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=33", "trace_id": "362b55e346e4"}
+{"ts": "2026-12-17T07:55:47.686Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=149", "trace_id": "0dd7dc84512d"}
+{"ts": "2026-12-17T07:55:54.073Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-5594", "trace_id": "cd5f0ff049ec"}
+{"ts": "2026-12-17T07:55:57.416Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "9fe2b107ef92"}
+{"ts": "2026-12-17T07:56:02.068Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "bd6f307c7d12"}
+{"ts": "2026-12-17T07:56:07.956Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "7d421c4585e4"}
+{"ts": "2026-12-17T07:56:12.001Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=175", "trace_id": "679c33ddf7e9"}
+{"ts": "2026-12-17T07:56:17.151Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-3008", "trace_id": "176056b5fb15"}
+{"ts": "2026-12-17T07:56:20.133Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "62f6c59c03e2"}
+{"ts": "2026-12-17T07:56:23.920Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=58", "trace_id": "01781cf5cde3"}
+{"ts": "2026-12-17T07:56:30.192Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "80d551e51ae4"}
+{"ts": "2026-12-17T07:56:34.396Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "583ccc7b43d9"}
+{"ts": "2026-12-17T07:56:37.073Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=128", "trace_id": "87182f5daf1b"}
+{"ts": "2026-12-17T07:56:39.851Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "2f19c1dd72ca"}
+{"ts": "2026-12-17T07:56:43.819Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "11dde87ddb78"}
+{"ts": "2026-12-17T07:56:48.386Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "c26da854f2ec"}
+{"ts": "2026-12-17T07:56:53.374Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "238202829d8d"}
+{"ts": "2026-12-17T07:56:58.016Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=72", "trace_id": "dc20dd4a91a4"}
+{"ts": "2026-12-17T07:57:04.042Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=54", "trace_id": "af9afdc22235"}
+{"ts": "2026-12-17T07:57:07.437Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4848 latency_ms=151", "trace_id": "f815beb79480"}
+{"ts": "2026-12-17T07:57:12.832Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "91fa67ef9575"}
+{"ts": "2026-12-17T07:57:18.696Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-4834", "trace_id": "9bef5a23cd50"}
+{"ts": "2026-12-17T07:57:24.899Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "75a0c90d1e67"}
+{"ts": "2026-12-17T07:57:31.746Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=78", "trace_id": "42ac2b5a723b"}
+{"ts": "2026-12-17T07:57:36.881Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=53", "trace_id": "44824cd5b453"}
+{"ts": "2026-12-17T07:57:42.839Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "8b884787971b"}
+{"ts": "2026-12-17T07:57:47.032Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4501 latency_ms=85", "trace_id": "5b30c1b4a792"}
+{"ts": "2026-12-17T07:57:49.750Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=40", "trace_id": "859defbad5ac"}
+{"ts": "2026-12-17T07:57:55.075Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9887 latency_ms=26", "trace_id": "2049fd24d250"}
+{"ts": "2026-12-17T07:57:58.320Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-7085", "trace_id": "37c8391977d7"}
+{"ts": "2026-12-17T07:58:03.465Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6694", "trace_id": "bdacc22e440f"}
+{"ts": "2026-12-17T07:58:06.849Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-7221", "trace_id": "6fa058383303"}
+{"ts": "2026-12-17T07:58:13.102Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-8659 latency_ms=140", "trace_id": "3a9e63f4c0f8"}
+{"ts": "2026-12-17T07:58:19.438Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-4321", "trace_id": "75844f50afb6"}
+{"ts": "2026-12-17T07:58:25.479Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-7204", "trace_id": "85ca1ecfa411"}
+{"ts": "2026-12-17T07:58:27.982Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-4354", "trace_id": "3392abada9b7"}
+{"ts": "2026-12-17T07:58:32.442Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=140", "trace_id": "c3f1d5b96e8c"}
+{"ts": "2026-12-17T07:58:38.170Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-1603 latency_ms=141", "trace_id": "deee1200ea03"}
+{"ts": "2026-12-17T07:58:43.931Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=173", "trace_id": "e2173e06f4dd"}
+{"ts": "2026-12-17T07:58:48.983Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-6460", "trace_id": "aa8ab6838a05"}
+{"ts": "2026-12-17T07:58:51.858Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=161", "trace_id": "15177bee6d1a"}
+{"ts": "2026-12-17T07:58:56.931Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-1765", "trace_id": "55debe61644e"}
+{"ts": "2026-12-17T07:59:01.872Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=178", "trace_id": "10a0c6968cf0"}
+{"ts": "2026-12-17T07:59:06.894Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-8467", "trace_id": "fb40d48d210e"}
+{"ts": "2026-12-17T07:59:10.401Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "b2e01e8c4745"}
+{"ts": "2026-12-17T07:59:15.785Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=165", "trace_id": "695dbcd39988"}
+{"ts": "2026-12-17T07:59:22.117Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-2025", "trace_id": "6fa5e4ac76ab"}
+{"ts": "2026-12-17T07:59:28.394Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "79671b62c483"}
+{"ts": "2026-12-17T07:59:34.427Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=180", "trace_id": "85b2029ec591"}
+{"ts": "2026-12-17T07:59:39.120Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "7356edb9b738"}
+{"ts": "2026-12-17T07:59:44.428Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "5ba73e42aa11"}
+{"ts": "2026-12-17T07:59:47.208Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=52", "trace_id": "a6a73fd0c64d"}
+{"ts": "2026-12-17T07:59:49.708Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-1813", "trace_id": "00c21f6c5cc7"}
+{"ts": "2026-12-17T07:59:54.773Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-2381", "trace_id": "fbdbf94a38f5"}
+{"ts": "2026-12-17T07:59:59.012Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "f798887ccd5b"}
+{"ts": "2026-12-17T08:00:03.626Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-8708", "trace_id": "30b256e6902e"}
+{"ts": "2026-12-17T08:00:10.166Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "9cd45e393305"}
+{"ts": "2026-12-17T08:00:16.794Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "788651081643"}
+{"ts": "2026-12-17T08:00:19.596Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=34", "trace_id": "de8844345ea5"}
+{"ts": "2026-12-17T08:00:23.543Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "38dd000b5bc1"}
+{"ts": "2026-12-17T08:00:29.374Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "aaabe5ee462e"}
+{"ts": "2026-12-17T08:00:31.921Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4167 latency_ms=115", "trace_id": "c6c8d73e0526"}
+{"ts": "2026-12-17T08:00:34.465Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-5362 latency_ms=62", "trace_id": "53b3083d183f"}
+{"ts": "2026-12-17T08:00:40.760Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=156", "trace_id": "20cf446b78eb"}
+{"ts": "2026-12-17T08:00:45.789Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-3580 latency_ms=52", "trace_id": "1c28646dafe4"}
+{"ts": "2026-12-17T08:00:48.622Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=159", "trace_id": "b907a6f4a456"}
+{"ts": "2026-12-17T08:00:52.205Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "6d76e0897e8e"}
+{"ts": "2026-12-17T08:00:57.197Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-1631", "trace_id": "b7df19e206bc"}
+{"ts": "2026-12-17T08:01:02.208Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "60bc8bcf61d0"}
+{"ts": "2026-12-17T08:01:05.325Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "a456cb3694e5"}
+{"ts": "2026-12-17T08:01:11.735Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=97", "trace_id": "bb9454519855"}
+{"ts": "2026-12-17T08:01:17.859Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "slow upstream response from user-db latency_ms=820", "trace_id": "10ec509f3e91"}
+{"ts": "2026-12-17T08:01:24.529Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=154", "trace_id": "00a587d958c5"}
+{"ts": "2026-12-17T08:01:27.148Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "d7c1e9a1b5b8"}
+{"ts": "2026-12-17T08:01:34.070Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "bc56ca4a5c83"}
+{"ts": "2026-12-17T08:01:38.687Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=109", "trace_id": "0c66bfdb843b"}
+{"ts": "2026-12-17T08:01:45.488Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=56", "trace_id": "0c8867e93f92"}
+{"ts": "2026-12-17T08:01:51.249Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "8301482daebe"}
+{"ts": "2026-12-17T08:01:57.500Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-8400 latency_ms=60", "trace_id": "76f69bb7cd15"}
+{"ts": "2026-12-17T08:02:01.746Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-5079", "trace_id": "4155794913ea"}
+{"ts": "2026-12-17T08:02:08.103Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-5570", "trace_id": "4c7cb8a2d1d5"}
+{"ts": "2026-12-17T08:02:14.336Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=30", "trace_id": "a0afd34c2706"}
+{"ts": "2026-12-17T08:02:21.150Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=163", "trace_id": "a123291ad0e9"}
+{"ts": "2026-12-17T08:02:24.940Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=123", "trace_id": "30ef9d312f47"}
+{"ts": "2026-12-17T08:02:28.610Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "6fbb4f67055e"}
+{"ts": "2026-12-17T08:02:31.485Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "433a8bc3b52b"}
+{"ts": "2026-12-17T08:02:38.441Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-1168 latency_ms=43", "trace_id": "0678e2d3de9e"}
+{"ts": "2026-12-17T08:02:45.177Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-8555", "trace_id": "47dac3e175ac"}
+{"ts": "2026-12-17T08:02:49.357Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=27", "trace_id": "58705a2eaef1"}
+{"ts": "2026-12-17T08:02:53.098Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "e7abc72a5629"}
+{"ts": "2026-12-17T08:02:56.945Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "04e4062184ae"}
+{"ts": "2026-12-17T08:03:03.466Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "e962e8b7d489"}
+{"ts": "2026-12-17T08:03:07.080Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-7458 latency_ms=29", "trace_id": "ddb3e18ef0c5"}
+{"ts": "2026-12-17T08:03:11.103Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "4d72a1ea2d5f"}
+{"ts": "2026-12-17T08:03:14.382Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=85", "trace_id": "70546723efd7"}
+{"ts": "2026-12-17T08:03:18.135Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "c8d9e15411dd"}
+{"ts": "2026-12-17T08:03:24.517Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=116", "trace_id": "d289f2849ef2"}
+{"ts": "2026-12-17T08:03:27.912Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=70", "trace_id": "a6e466a4c0ff"}
+{"ts": "2026-12-17T08:03:32.057Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "b499c22a2463"}
+{"ts": "2026-12-17T08:03:37.141Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "0b00f4c22ef1"}
+{"ts": "2026-12-17T08:03:40.194Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=158", "trace_id": "dbaf52e02b3c"}
+{"ts": "2026-12-17T08:03:46.978Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "6bf81a2f3126"}
+{"ts": "2026-12-17T08:03:50.565Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "7361686d5a10"}
+{"ts": "2026-12-17T08:03:53.616Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-7763 latency_ms=54", "trace_id": "1e118ee43b40"}
+{"ts": "2026-12-17T08:03:57.038Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "1cb3624aa58e"}
+{"ts": "2026-12-17T08:04:00.239Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-1013", "trace_id": "8505ca6f1b07"}
+{"ts": "2026-12-17T08:04:03.242Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=115", "trace_id": "0cba0e8ae49d"}
+{"ts": "2026-12-17T08:04:09.842Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "3f24ff7da2d4"}
+{"ts": "2026-12-17T08:04:13.411Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "de3a574bc4cd"}
+{"ts": "2026-12-17T08:04:20.173Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "426041d517fb"}
+{"ts": "2026-12-17T08:04:24.953Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "slow upstream response from user-db latency_ms=809", "trace_id": "e3a6a368e84b"}
+{"ts": "2026-12-17T08:04:31.894Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "3ce0281f0d61"}
+{"ts": "2026-12-17T08:04:37.211Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "30155a431f7e"}
+{"ts": "2026-12-17T08:04:42.334Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=163", "trace_id": "8f3f0af32557"}
+{"ts": "2026-12-17T08:04:44.878Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "c24e4da51bc5"}
+{"ts": "2026-12-17T08:04:50.115Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "1d1ee7d38d99"}
+{"ts": "2026-12-17T08:04:54.665Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9021 latency_ms=150", "trace_id": "6fe022913d49"}
+{"ts": "2026-12-17T08:04:59.835Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=83", "trace_id": "e03bb6c624ba"}
+{"ts": "2026-12-17T08:05:00.000Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "report-cache: nightly export job started, writing to cache cluster sess-cache-2", "trace_id": "349e2c73a782"}
+{"ts": "2026-12-17T08:05:02.518Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=37", "trace_id": "5d486ebf4eb4"}
+{"ts": "2026-12-17T08:05:07.825Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "3f6111f807ec"}
+{"ts": "2026-12-17T08:05:12.202Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-9595", "trace_id": "ee7dfab38f2f"}
+{"ts": "2026-12-17T08:05:17.054Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "cba38bcc2d48"}
+{"ts": "2026-12-17T08:05:19.596Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-5151 latency_ms=154", "trace_id": "4145ce37c951"}
+{"ts": "2026-12-17T08:05:23.613Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=89", "trace_id": "6bd0d9d1b03a"}
+{"ts": "2026-12-17T08:05:27.226Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "11a17e275abb"}
+{"ts": "2026-12-17T08:05:32.770Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "slow upstream response from user-db latency_ms=755", "trace_id": "88a3624a53f3"}
+{"ts": "2026-12-17T08:05:38.394Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=90", "trace_id": "924eb2578004"}
+{"ts": "2026-12-17T08:05:43.057Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "slow upstream response from user-db latency_ms=1074", "trace_id": "f4bf75e693e6"}
+{"ts": "2026-12-17T08:05:46.659Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=72", "trace_id": "8d82cf1e10c7"}
+{"ts": "2026-12-17T08:05:52.154Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-1245", "trace_id": "5388dfc3bbf7"}
+{"ts": "2026-12-17T08:05:58.541Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-5012 latency_ms=60", "trace_id": "1b1a32384d08"}
+{"ts": "2026-12-17T08:06:03.284Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "f6f4feed5617"}
+{"ts": "2026-12-17T08:06:09.307Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-6096 latency_ms=101", "trace_id": "5c91fa9c9735"}
+{"ts": "2026-12-17T08:06:14.907Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "slow upstream response from user-db latency_ms=1072", "trace_id": "b87806027b00"}
+{"ts": "2026-12-17T08:06:21.707Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-1503", "trace_id": "3c6e07c30a16"}
+{"ts": "2026-12-17T08:06:27.894Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-3035 latency_ms=27", "trace_id": "1f8dcd94842c"}
+{"ts": "2026-12-17T08:06:32.749Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-3050 latency_ms=156", "trace_id": "d82fd9173216"}
+{"ts": "2026-12-17T08:06:38.766Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-1997", "trace_id": "41e6305643dd"}
+{"ts": "2026-12-17T08:06:42.745Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-5264", "trace_id": "ab35e287c6c3"}
+{"ts": "2026-12-17T08:06:47.853Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-8320", "trace_id": "92f69a8494b7"}
+{"ts": "2026-12-17T08:06:52.576Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "slow upstream response from user-db latency_ms=977", "trace_id": "a83b43de1a10"}
+{"ts": "2026-12-17T08:06:57.355Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-1622", "trace_id": "3a60f557430d"}
+{"ts": "2026-12-17T08:07:00.618Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-1314 latency_ms=145", "trace_id": "dec643d19292"}
+{"ts": "2026-12-17T08:07:04.353Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=97", "trace_id": "7273af9b3839"}
+{"ts": "2026-12-17T08:07:09.023Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9331 latency_ms=20", "trace_id": "0206d0a53533"}
+{"ts": "2026-12-17T08:07:15.655Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "slow upstream response from user-db latency_ms=830", "trace_id": "ecace2aded04"}
+{"ts": "2026-12-17T08:07:19.187Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "3ce7d5c8e51a"}
+{"ts": "2026-12-17T08:07:22.281Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "6d34dba8f7a3"}
+{"ts": "2026-12-17T08:07:28.367Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "d94bc8e6ca2d"}
+{"ts": "2026-12-17T08:07:33.377Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "555bfe44f079"}
+{"ts": "2026-12-17T08:07:38.741Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "e80851abe3d7"}
+{"ts": "2026-12-17T08:07:44.359Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-1106 latency_ms=54", "trace_id": "c0d627a976ea"}
+{"ts": "2026-12-17T08:07:48.094Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=113", "trace_id": "3f8fb1422d51"}
+{"ts": "2026-12-17T08:07:52.976Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=95", "trace_id": "24c32b651599"}
+{"ts": "2026-12-17T08:07:59.691Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "retrying audit-log publish attempt=2", "trace_id": "3b637d554d71"}
+{"ts": "2026-12-17T08:08:03.856Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "23b4a57ff0eb"}
+{"ts": "2026-12-17T08:08:06.952Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "892b33a36cdb"}
+{"ts": "2026-12-17T08:08:10.329Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=101", "trace_id": "92b3d38c6221"}
+{"ts": "2026-12-17T08:08:16.469Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-9249", "trace_id": "19d81e4e631d"}
+{"ts": "2026-12-17T08:08:21.398Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "a73f86db02c1"}
+{"ts": "2026-12-17T08:08:27.115Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=74", "trace_id": "cefa5fb43833"}
+{"ts": "2026-12-17T08:08:30.797Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=68", "trace_id": "ee5ae2bc006c"}
+{"ts": "2026-12-17T08:08:34.037Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=94", "trace_id": "3d07538d450f"}
+{"ts": "2026-12-17T08:08:39.437Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "72133e6f5991"}
+{"ts": "2026-12-17T08:08:42.838Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=43", "trace_id": "17e7d227b8cb"}
+{"ts": "2026-12-17T08:08:46.161Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=143", "trace_id": "e4d0e81a6b00"}
+{"ts": "2026-12-17T08:08:51.654Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "f18f36e36a24"}
+{"ts": "2026-12-17T08:08:56.146Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "100489f87efc"}
+{"ts": "2026-12-17T08:08:59.065Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=72", "trace_id": "89ab6d8f7ada"}
+{"ts": "2026-12-17T08:09:01.686Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=82", "trace_id": "46370d8dda53"}
+{"ts": "2026-12-17T08:09:05.267Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=179", "trace_id": "4a4c3f07abce"}
+{"ts": "2026-12-17T08:09:09.372Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=63", "trace_id": "d86f43bab0e4"}
+{"ts": "2026-12-17T08:09:12.461Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "85af02b1f181"}
+{"ts": "2026-12-17T08:09:19.318Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-8494 latency_ms=76", "trace_id": "a3227178bf92"}
+{"ts": "2026-12-17T08:09:22.277Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "slow upstream response from user-db latency_ms=719", "trace_id": "68a0fcc65092"}
+{"ts": "2026-12-17T08:09:29.074Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "23dcee5f8ef7"}
+{"ts": "2026-12-17T08:09:33.378Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-6235 latency_ms=66", "trace_id": "6215b1d8c962"}
+{"ts": "2026-12-17T08:09:39.178Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "356d8f8a9b47"}
+{"ts": "2026-12-17T08:09:45.160Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "19bb71bd0240"}
+{"ts": "2026-12-17T08:09:49.894Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=116", "trace_id": "f6803cadcd9c"}
+{"ts": "2026-12-17T08:09:54.409Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "d4b811a56f02"}
+{"ts": "2026-12-17T08:09:58.711Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "cc4820bdcfd3"}
+{"ts": "2026-12-17T08:10:04.875Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-5071", "trace_id": "5abd756edcee"}
+{"ts": "2026-12-17T08:10:07.871Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-2785 latency_ms=54", "trace_id": "c3f93c601f7a"}
+{"ts": "2026-12-17T08:10:13.047Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-2945", "trace_id": "47cd0bf243b7"}
+{"ts": "2026-12-17T08:10:20.014Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=151", "trace_id": "2eab0355bea7"}
+{"ts": "2026-12-17T08:10:24.751Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-8236", "trace_id": "523801dc8483"}
+{"ts": "2026-12-17T08:10:29.017Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "f2c68b5a08a9"}
+{"ts": "2026-12-17T08:10:33.591Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "32c4b06746b0"}
+{"ts": "2026-12-17T08:10:39.800Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=93", "trace_id": "7bb6d772bcaf"}
+{"ts": "2026-12-17T08:10:45.463Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "fcd1b5c0ede1"}
+{"ts": "2026-12-17T08:10:50.254Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-1439 latency_ms=127", "trace_id": "0dd5fa2e6612"}
+{"ts": "2026-12-17T08:10:56.405Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "slow upstream response from user-db latency_ms=1175", "trace_id": "0989e8813389"}
+{"ts": "2026-12-17T08:11:02.171Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-5945 latency_ms=59", "trace_id": "9f0b5e9a4601"}
+{"ts": "2026-12-17T08:11:07.186Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-2723", "trace_id": "9fefc23eef64"}
+{"ts": "2026-12-17T08:11:12.485Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=168", "trace_id": "148e86e01a2d"}
+{"ts": "2026-12-17T08:11:18.641Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=123", "trace_id": "4873dfaf0f71"}
+{"ts": "2026-12-17T08:11:22.521Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=77", "trace_id": "99a51adf4589"}
+{"ts": "2026-12-17T08:11:27.586Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "5b45b8bc4ddc"}
+{"ts": "2026-12-17T08:11:30.741Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=101", "trace_id": "68ee455089ea"}
+{"ts": "2026-12-17T08:11:36.217Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "99e0f9a7144d"}
+{"ts": "2026-12-17T08:11:41.975Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-5073", "trace_id": "80fc02979e4f"}
+{"ts": "2026-12-17T08:11:47.133Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=108", "trace_id": "5b59a63d8f17"}
+{"ts": "2026-12-17T08:11:51.447Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=167", "trace_id": "177ff16ff263"}
+{"ts": "2026-12-17T08:11:54.613Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "691c1ed19025"}
+{"ts": "2026-12-17T08:12:00.930Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=33", "trace_id": "e7855bd6f315"}
+{"ts": "2026-12-17T08:12:04.404Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "retrying audit-log publish attempt=2", "trace_id": "62fb2bcf3e89"}
+{"ts": "2026-12-17T08:12:08.662Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "44f7e1efa6b9"}
+{"ts": "2026-12-17T08:12:11.718Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6521", "trace_id": "24b60a663d67"}
+{"ts": "2026-12-17T08:12:18.284Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-2698 latency_ms=43", "trace_id": "c809efd9f4c8"}
+{"ts": "2026-12-17T08:12:24.764Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-2244 latency_ms=23", "trace_id": "884c117c91a6"}
+{"ts": "2026-12-17T08:12:30.679Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=44", "trace_id": "cf54c14f23de"}
+{"ts": "2026-12-17T08:12:37.267Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=137", "trace_id": "c29cb7fbccac"}
+{"ts": "2026-12-17T08:12:41.605Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "badc5c8581d1"}
+{"ts": "2026-12-17T08:12:44.841Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "253cba80476d"}
+{"ts": "2026-12-17T08:12:51.020Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4414 latency_ms=41", "trace_id": "63fd04d6a102"}
+{"ts": "2026-12-17T08:12:56.715Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-6629 latency_ms=109", "trace_id": "db81daebda6f"}
+{"ts": "2026-12-17T08:13:02.920Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "9d6eef387f2e"}
+{"ts": "2026-12-17T08:13:05.707Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-4428 latency_ms=119", "trace_id": "5aeb5e3ca352"}
+{"ts": "2026-12-17T08:13:11.887Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "aa08b9e1b6f4"}
+{"ts": "2026-12-17T08:13:18.268Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "retrying audit-log publish attempt=2", "trace_id": "bf888a1f5ebd"}
+{"ts": "2026-12-17T08:13:20.965Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-3857 latency_ms=135", "trace_id": "2640123160db"}
+{"ts": "2026-12-17T08:13:23.523Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=90", "trace_id": "7ce32f63cee5"}
+{"ts": "2026-12-17T08:13:30.288Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-2081", "trace_id": "20742fad8588"}
+{"ts": "2026-12-17T08:13:35.006Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9728 latency_ms=58", "trace_id": "6adc05cb5881"}
+{"ts": "2026-12-17T08:13:39.265Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "923226f82c4b"}
+{"ts": "2026-12-17T08:13:45.933Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=73", "trace_id": "6e244113d373"}
+{"ts": "2026-12-17T08:13:50.255Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "slow upstream response from user-db latency_ms=1332", "trace_id": "b0bb12861b73"}
+{"ts": "2026-12-17T08:13:56.643Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=147", "trace_id": "5ba845242bea"}
+{"ts": "2026-12-17T08:13:59.583Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "e5e8e52b4fc4"}
+{"ts": "2026-12-17T08:14:03.318Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-5880", "trace_id": "464daaf9a27e"}
+{"ts": "2026-12-17T08:14:06.770Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=61", "trace_id": "5399930fed70"}
+{"ts": "2026-12-17T08:14:10.908Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-8173 latency_ms=147", "trace_id": "e6e933e83784"}
+{"ts": "2026-12-17T08:14:17.441Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=103", "trace_id": "36b6ac985a74"}
+{"ts": "2026-12-17T08:14:22.617Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-9663", "trace_id": "e906087c4023"}
+{"ts": "2026-12-17T08:14:29.481Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6181", "trace_id": "6ca56420c2ee"}
+{"ts": "2026-12-17T08:14:34.852Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-4880 latency_ms=115", "trace_id": "19f11cd9c91e"}
+{"ts": "2026-12-17T08:14:41.609Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9523 latency_ms=30", "trace_id": "e082bb8602c4"}
+{"ts": "2026-12-17T08:14:48.493Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=180", "trace_id": "b54382000ff1"}
+{"ts": "2026-12-17T08:14:55.362Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-1938 latency_ms=104", "trace_id": "725c303630fa"}
+{"ts": "2026-12-17T08:15:00.782Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "42928adf26b8"}
+{"ts": "2026-12-17T08:15:07.434Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=138", "trace_id": "8378d6fa410b"}
+{"ts": "2026-12-17T08:15:11.247Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "a63b646e04e3"}
+{"ts": "2026-12-17T08:15:16.371Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "3e343b0747b2"}
+{"ts": "2026-12-17T08:15:23.219Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6171", "trace_id": "b756abcbd757"}
+{"ts": "2026-12-17T08:15:29.036Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=140", "trace_id": "b6a993cc8a11"}
+{"ts": "2026-12-17T08:15:33.868Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "9338c2439b73"}
+{"ts": "2026-12-17T08:15:36.618Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=152", "trace_id": "7e3a9a44bd81"}
+{"ts": "2026-12-17T08:15:43.280Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-6807", "trace_id": "ab9a27bdf57e"}
+{"ts": "2026-12-17T08:15:47.586Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-5940 latency_ms=60", "trace_id": "79ddad28c835"}
+{"ts": "2026-12-17T08:15:53.689Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "ead35088702c"}
+{"ts": "2026-12-17T08:15:56.669Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=180", "trace_id": "3359470e0b5d"}
+{"ts": "2026-12-17T08:16:01.855Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=131", "trace_id": "f40ae2a40d1e"}
+{"ts": "2026-12-17T08:16:06.803Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-8058 latency_ms=129", "trace_id": "161c091b3a2d"}
+{"ts": "2026-12-17T08:16:09.773Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=50", "trace_id": "fd7e31018f6c"}
+{"ts": "2026-12-17T08:16:13.697Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=43", "trace_id": "8d4ba811d9f6"}
+{"ts": "2026-12-17T08:16:17.817Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4514 latency_ms=164", "trace_id": "8028869567e5"}
+{"ts": "2026-12-17T08:16:24.021Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "4d8da100a4b3"}
+{"ts": "2026-12-17T08:16:29.681Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-7060", "trace_id": "055f893a9c8f"}
+{"ts": "2026-12-17T08:16:34.869Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=85", "trace_id": "4696fe56d606"}
+{"ts": "2026-12-17T08:16:41.745Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=41", "trace_id": "f01722ecde18"}
+{"ts": "2026-12-17T08:16:48.439Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-8457 latency_ms=29", "trace_id": "7217cde67f34"}
+{"ts": "2026-12-17T08:16:55.037Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=150", "trace_id": "64004e90ce2c"}
+{"ts": "2026-12-17T08:17:00.427Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "27b602069a20"}
+{"ts": "2026-12-17T08:17:04.205Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-5360 latency_ms=114", "trace_id": "9d774f99592b"}
+{"ts": "2026-12-17T08:17:08.985Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-3856", "trace_id": "9ab16481e07f"}
+{"ts": "2026-12-17T08:17:15.825Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=118", "trace_id": "442c10c72db6"}
+{"ts": "2026-12-17T08:17:21.247Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=176", "trace_id": "b89d3ed04852"}
+{"ts": "2026-12-17T08:17:27.510Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-8374", "trace_id": "7e43bece8a66"}
+{"ts": "2026-12-17T08:17:33.677Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "1c90d472e520"}
+{"ts": "2026-12-17T08:17:36.442Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=95", "trace_id": "6b135cedc35f"}
+{"ts": "2026-12-17T08:17:42.049Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "65c720dd39e1"}
+{"ts": "2026-12-17T08:17:46.496Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=36", "trace_id": "7466c3215430"}
+{"ts": "2026-12-17T08:17:49.498Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=70", "trace_id": "e2f3a524be77"}
+{"ts": "2026-12-17T08:17:56.438Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=115", "trace_id": "7eca6bca5d46"}
+{"ts": "2026-12-17T08:17:59.182Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-3703", "trace_id": "ba7c77eb3bab"}
+{"ts": "2026-12-17T08:18:05.543Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=99", "trace_id": "ede411037219"}
+{"ts": "2026-12-17T08:18:10.359Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=99", "trace_id": "e5f8bdfc18ab"}
+{"ts": "2026-12-17T08:18:15.122Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "14d61b920c57"}
+{"ts": "2026-12-17T08:18:21.326Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-3868", "trace_id": "125dc2a054b9"}
+{"ts": "2026-12-17T08:18:27.007Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "08db01ff89d1"}
+{"ts": "2026-12-17T08:18:31.896Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-2441", "trace_id": "ff440848e390"}
+{"ts": "2026-12-17T08:18:36.020Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=55", "trace_id": "3569fedbb45b"}
+{"ts": "2026-12-17T08:18:39.725Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=110", "trace_id": "7cb19b8be74e"}
+{"ts": "2026-12-17T08:18:45.912Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "retrying audit-log publish attempt=2", "trace_id": "e93d3cc70f15"}
+{"ts": "2026-12-17T08:18:51.354Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=40", "trace_id": "71ecbd0817f5"}
+{"ts": "2026-12-17T08:18:56.076Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-6740 latency_ms=63", "trace_id": "02a94935ca3f"}
+{"ts": "2026-12-17T08:19:02.583Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=43", "trace_id": "450f063f8e81"}
+{"ts": "2026-12-17T08:19:06.806Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-7014 latency_ms=27", "trace_id": "c2ff88ea2e2b"}
+{"ts": "2026-12-17T08:19:12.679Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=33", "trace_id": "79b982099a4e"}
+{"ts": "2026-12-17T08:19:17.337Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "f7d52ff91e14"}
+{"ts": "2026-12-17T08:19:24.139Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-9433", "trace_id": "22dfdb34178f"}
+{"ts": "2026-12-17T08:19:27.156Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=132", "trace_id": "2244a160ce97"}
+{"ts": "2026-12-17T08:19:30.458Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "7476b31607bb"}
+{"ts": "2026-12-17T08:19:37.446Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "ab8b2d091b7f"}
+{"ts": "2026-12-17T08:19:41.230Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "637eef0f684b"}
+{"ts": "2026-12-17T08:19:45.234Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-6377 latency_ms=151", "trace_id": "ee26dda5fa38"}
+{"ts": "2026-12-17T08:19:49.523Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=153", "trace_id": "f502f1e6d511"}
+{"ts": "2026-12-17T08:19:53.362Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=20", "trace_id": "2d606007369c"}
+{"ts": "2026-12-17T08:19:58.336Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "2c0fdc23d34e"}
+{"ts": "2026-12-17T08:20:01.435Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "6c41582f90fb"}
+{"ts": "2026-12-17T08:20:08.394Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-7151", "trace_id": "f0766e4faabb"}
+{"ts": "2026-12-17T08:20:13.615Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "ae96eac9d4d2"}
+{"ts": "2026-12-17T08:20:18.114Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=83", "trace_id": "48d8a3809c27"}
+{"ts": "2026-12-17T08:20:20.912Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-1258", "trace_id": "dcde915a8768"}
+{"ts": "2026-12-17T08:20:24.543Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=154", "trace_id": "f7a275eebcf4"}
+{"ts": "2026-12-17T08:20:28.469Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=178", "trace_id": "b249cd132670"}
+{"ts": "2026-12-17T08:20:32.849Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6483", "trace_id": "9bb3c06a645a"}
+{"ts": "2026-12-17T08:20:38.940Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=163", "trace_id": "48ffbc5cac88"}
+{"ts": "2026-12-17T08:20:44.678Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-8620 latency_ms=93", "trace_id": "c746384967be"}
+{"ts": "2026-12-17T08:20:50.104Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=31", "trace_id": "e8ac10534372"}
+{"ts": "2026-12-17T08:20:53.759Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-1748 latency_ms=41", "trace_id": "6c0b5c0a5d06"}
+{"ts": "2026-12-17T08:20:58.915Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-1027 latency_ms=30", "trace_id": "d1f175a53bfa"}
+{"ts": "2026-12-17T08:21:02.371Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=33", "trace_id": "6e6dabe33d99"}
+{"ts": "2026-12-17T08:21:08.982Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=122", "trace_id": "ceb7f46f6e08"}
+{"ts": "2026-12-17T08:21:13.358Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=102", "trace_id": "26e6db63300d"}
+{"ts": "2026-12-17T08:21:20.029Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-2298 latency_ms=175", "trace_id": "d91561a02c3f"}
+{"ts": "2026-12-17T08:21:23.307Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "413681bfc932"}
+{"ts": "2026-12-17T08:21:29.997Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=115", "trace_id": "daf414c614bb"}
+{"ts": "2026-12-17T08:21:32.868Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=150", "trace_id": "cc63239bceb5"}
+{"ts": "2026-12-17T08:21:36.635Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-8258 latency_ms=175", "trace_id": "e2f134122bc1"}
+{"ts": "2026-12-17T08:21:40.632Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=104", "trace_id": "5fee64aff6d1"}
+{"ts": "2026-12-17T08:21:47.231Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-2262", "trace_id": "b5cc849ebf8d"}
+{"ts": "2026-12-17T08:21:50.506Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "cc12cc3d5a2b"}
+{"ts": "2026-12-17T08:21:54.786Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-7816 latency_ms=175", "trace_id": "ada41aebb5dc"}
+{"ts": "2026-12-17T08:21:58.472Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "7b78cb0dc7f3"}
+{"ts": "2026-12-17T08:22:03.242Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-2374 latency_ms=20", "trace_id": "e62504005022"}
+{"ts": "2026-12-17T08:22:06.839Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "604a43f17575"}
+{"ts": "2026-12-17T08:22:12.929Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=65", "trace_id": "a5ab2914b83f"}
+{"ts": "2026-12-17T08:22:19.791Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-6209", "trace_id": "67395afa3bbb"}
+{"ts": "2026-12-17T08:22:25.394Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "b3e5073e4ede"}
+{"ts": "2026-12-17T08:22:31.659Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-4804 latency_ms=75", "trace_id": "3c0151914aef"}
+{"ts": "2026-12-17T08:22:36.148Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "d09af2356faa"}
+{"ts": "2026-12-17T08:22:39.270Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-3857 latency_ms=60", "trace_id": "3edf7386a125"}
+{"ts": "2026-12-17T08:22:45.693Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "6a903e309bb4"}
+{"ts": "2026-12-17T08:22:48.730Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=138", "trace_id": "22fa35c1dac5"}
+{"ts": "2026-12-17T08:22:51.477Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-1316 latency_ms=161", "trace_id": "6c5db41baa81"}
+{"ts": "2026-12-17T08:22:55.608Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=35", "trace_id": "b9669a6eadf1"}
+{"ts": "2026-12-17T08:23:02.102Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6826", "trace_id": "69266f8e4160"}
+{"ts": "2026-12-17T08:23:05.329Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "4a16505a82cc"}
+{"ts": "2026-12-17T08:23:09.987Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=36", "trace_id": "c7e674b74075"}
+{"ts": "2026-12-17T08:23:16.083Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=60", "trace_id": "12b011b8b30b"}
+{"ts": "2026-12-17T08:23:22.942Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=85", "trace_id": "eef7d64243c5"}
+{"ts": "2026-12-17T08:23:27.780Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "696cf1653b4f"}
+{"ts": "2026-12-17T08:23:33.437Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=103", "trace_id": "3481266776c3"}
+{"ts": "2026-12-17T08:23:40.015Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "4d7fbb7edf6b"}
+{"ts": "2026-12-17T08:23:43.196Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "960783ac06f2"}
+{"ts": "2026-12-17T08:23:48.127Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-5727", "trace_id": "fe25f5e6e963"}
+{"ts": "2026-12-17T08:23:50.834Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=61", "trace_id": "9ce1c2a7cecc"}
+{"ts": "2026-12-17T08:23:56.683Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-2722 latency_ms=99", "trace_id": "14296fcc6808"}
+{"ts": "2026-12-17T08:24:02.714Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "166a0e752c34"}
+{"ts": "2026-12-17T08:24:06.204Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=122", "trace_id": "fa33eb3b64f1"}
+{"ts": "2026-12-17T08:24:10.446Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "0c5de58d7caf"}
+{"ts": "2026-12-17T08:24:14.125Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "8b1291a43cc1"}
+{"ts": "2026-12-17T08:24:19.646Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "5fad5729488f"}
+{"ts": "2026-12-17T08:24:25.493Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "2cdb994fc9be"}
+{"ts": "2026-12-17T08:24:29.901Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "9f8eef0d2972"}
+{"ts": "2026-12-17T08:24:33.348Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4172 latency_ms=47", "trace_id": "ed4b3c6b84ae"}
+{"ts": "2026-12-17T08:24:36.915Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=112", "trace_id": "14aba2ab5fe5"}
+{"ts": "2026-12-17T08:24:42.528Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4794 latency_ms=172", "trace_id": "c37c14399be9"}
+{"ts": "2026-12-17T08:24:46.369Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=92", "trace_id": "ac991f6f5894"}
+{"ts": "2026-12-17T08:24:52.094Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=35", "trace_id": "0b8c7c2c998e"}
+{"ts": "2026-12-17T08:24:54.801Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "33a249f16b2d"}
+{"ts": "2026-12-17T08:24:59.423Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=147", "trace_id": "f873f88a2e4e"}
+{"ts": "2026-12-17T08:25:00.000Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "sess-cache-2: used_memory 97% of maxmemory, evicted_keys=18342 policy=allkeys-lru", "trace_id": "1e0121e64013"}
+{"ts": "2026-12-17T08:25:05.244Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4093 latency_ms=110", "trace_id": "d90f78f754bd"}
+{"ts": "2026-12-17T08:25:08.409Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "8101c64c6d37"}
+{"ts": "2026-12-17T08:25:13.952Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=57", "trace_id": "d705095ef6a7"}
+{"ts": "2026-12-17T08:25:20.772Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-9600", "trace_id": "fe5d42ba8adb"}
+{"ts": "2026-12-17T08:25:26.111Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "cabb8dc38c38"}
+{"ts": "2026-12-17T08:25:30.389Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=175", "trace_id": "c2f31bdad9fd"}
+{"ts": "2026-12-17T08:25:33.939Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9898 latency_ms=20", "trace_id": "b46a72a0346e"}
+{"ts": "2026-12-17T08:25:39.462Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "0e2833c67afb"}
+{"ts": "2026-12-17T08:25:43.559Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "2e8aa1c01f41"}
+{"ts": "2026-12-17T08:25:49.743Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=77", "trace_id": "11db576040a2"}
+{"ts": "2026-12-17T08:25:54.669Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-7540", "trace_id": "08d156689756"}
+{"ts": "2026-12-17T08:25:58.222Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=106", "trace_id": "ff0d0c04710d"}
+{"ts": "2026-12-17T08:26:04.370Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-1834 latency_ms=110", "trace_id": "d9144805ad61"}
+{"ts": "2026-12-17T08:26:07.811Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "ce87d611cf95"}
+{"ts": "2026-12-17T08:26:13.787Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "0a411fb6bfe0"}
+{"ts": "2026-12-17T08:26:17.958Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "80e2d605cb6f"}
+{"ts": "2026-12-17T08:26:21.458Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "d0bad547fb7f"}
+{"ts": "2026-12-17T08:26:25.288Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "25fbc2d38ab4"}
+{"ts": "2026-12-17T08:26:28.602Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-4446", "trace_id": "75da2ad19927"}
+{"ts": "2026-12-17T08:26:32.906Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "4bb827a37c5d"}
+{"ts": "2026-12-17T08:26:35.744Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=107", "trace_id": "43c3d3a930f9"}
+{"ts": "2026-12-17T08:26:40.014Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "retrying audit-log publish attempt=2", "trace_id": "075625ad7767"}
+{"ts": "2026-12-17T08:26:45.433Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-1033", "trace_id": "7843ff3196df"}
+{"ts": "2026-12-17T08:26:51.887Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=122", "trace_id": "cbe89e859e32"}
+{"ts": "2026-12-17T08:26:57.689Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-4794", "trace_id": "07aea750fee2"}
+{"ts": "2026-12-17T08:27:00.658Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-2488 latency_ms=100", "trace_id": "8863aae984ba"}
+{"ts": "2026-12-17T08:27:04.590Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=72", "trace_id": "53c9601bc0dc"}
+{"ts": "2026-12-17T08:27:08.490Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=79", "trace_id": "599338f1cf75"}
+{"ts": "2026-12-17T08:27:13.791Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=29", "trace_id": "6b79081776c8"}
+{"ts": "2026-12-17T08:27:18.093Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=149", "trace_id": "1704725c8f49"}
+{"ts": "2026-12-17T08:27:21.641Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=135", "trace_id": "5237e6e6b321"}
+{"ts": "2026-12-17T08:27:28.115Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-7147 latency_ms=50", "trace_id": "487def000805"}
+{"ts": "2026-12-17T08:27:31.342Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "222689c8273e"}
+{"ts": "2026-12-17T08:27:33.864Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=110", "trace_id": "fdd1e7c16634"}
+{"ts": "2026-12-17T08:27:37.615Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-2905 latency_ms=97", "trace_id": "29ef3eeb1519"}
+{"ts": "2026-12-17T08:27:42.210Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "e9dfef3c5747"}
+{"ts": "2026-12-17T08:27:47.215Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=178", "trace_id": "66cf624e45e8"}
+{"ts": "2026-12-17T08:27:52.407Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=26", "trace_id": "b2e0f9e5d53a"}
+{"ts": "2026-12-17T08:27:55.642Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=173", "trace_id": "ae08a0fc63e3"}
+{"ts": "2026-12-17T08:27:59.617Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-1831", "trace_id": "c47b744dae3d"}
+{"ts": "2026-12-17T08:28:05.301Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "9cc34264a746"}
+{"ts": "2026-12-17T08:28:08.847Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-6888", "trace_id": "f46ec6a38121"}
+{"ts": "2026-12-17T08:28:14.610Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "slow upstream response from user-db latency_ms=1087", "trace_id": "bad39239dd0d"}
+{"ts": "2026-12-17T08:28:17.920Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "6c22f128602a"}
+{"ts": "2026-12-17T08:28:21.761Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "41fc01240978"}
+{"ts": "2026-12-17T08:28:26.240Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-5975", "trace_id": "7dab225eb4bd"}
+{"ts": "2026-12-17T08:28:29.648Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=84", "trace_id": "36d30d562025"}
+{"ts": "2026-12-17T08:28:34.917Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-9229", "trace_id": "df71eb68f605"}
+{"ts": "2026-12-17T08:28:38.677Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=80", "trace_id": "60bda8514c7c"}
+{"ts": "2026-12-17T08:28:45.185Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-1818", "trace_id": "798997b65fe0"}
+{"ts": "2026-12-17T08:28:51.447Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=99", "trace_id": "dfc7b75f624d"}
+{"ts": "2026-12-17T08:28:57.295Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "1556276df76c"}
+{"ts": "2026-12-17T08:28:59.922Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=112", "trace_id": "c83ef24bb43d"}
+{"ts": "2026-12-17T08:29:03.992Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "3b49d09c3ed7"}
+{"ts": "2026-12-17T08:29:07.958Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=163", "trace_id": "d5cab472733b"}
+{"ts": "2026-12-17T08:29:12.779Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-9713", "trace_id": "232a3055edf0"}
+{"ts": "2026-12-17T08:29:15.634Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "44bcdd1db517"}
+{"ts": "2026-12-17T08:29:20.404Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=124", "trace_id": "2a806a0f225e"}
+{"ts": "2026-12-17T08:29:23.622Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=73", "trace_id": "c2576ba32a97"}
+{"ts": "2026-12-17T08:29:28.370Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-3787 latency_ms=52", "trace_id": "48e1a7193273"}
+{"ts": "2026-12-17T08:29:33.472Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "a5bdb0aab611"}
+{"ts": "2026-12-17T08:29:38.726Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6808", "trace_id": "87f2c1ab7ef9"}
+{"ts": "2026-12-17T08:29:43.426Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-1585", "trace_id": "a766388f3456"}
+{"ts": "2026-12-17T08:29:46.513Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "52d52e89634d"}
+{"ts": "2026-12-17T08:29:49.436Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-7739", "trace_id": "e04205036cec"}
+{"ts": "2026-12-17T08:29:54.126Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "7fc108d5dda7"}
+{"ts": "2026-12-17T08:29:57.447Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-9744", "trace_id": "cea34cf45e90"}
+{"ts": "2026-12-17T08:30:00.074Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-5741 (expected ttl 8h)", "trace_id": "34e9774d9d53"}
+{"ts": "2026-12-17T08:30:00.093Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "c5d21b57c8fe"}
+{"ts": "2026-12-17T08:30:03.904Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=121", "trace_id": "7e040668efff"}
+{"ts": "2026-12-17T08:30:06.813Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-8008 latency_ms=86", "trace_id": "097825f58c55"}
+{"ts": "2026-12-17T08:30:12.756Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=168", "trace_id": "49b648ba4a33"}
+{"ts": "2026-12-17T08:30:18.232Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=93", "trace_id": "2ed700542119"}
+{"ts": "2026-12-17T08:30:22.116Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-6776", "trace_id": "f8b07ab09266"}
+{"ts": "2026-12-17T08:30:26.302Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-5830", "trace_id": "8832664ae066"}
+{"ts": "2026-12-17T08:30:32.560Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=176", "trace_id": "2f77c5b142f7"}
+{"ts": "2026-12-17T08:30:38.964Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-8279", "trace_id": "4b7d5e50cb39"}
+{"ts": "2026-12-17T08:30:43.766Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-7644 (expected ttl 8h)", "trace_id": "00f7e04101bf"}
+{"ts": "2026-12-17T08:30:43.785Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "3bb5c10ed1fa"}
+{"ts": "2026-12-17T08:30:48.685Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "97b08ce6239d"}
+{"ts": "2026-12-17T08:30:52.222Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-1956 (expected ttl 8h)", "trace_id": "e6fb6952cb50"}
+{"ts": "2026-12-17T08:30:52.246Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "8ffeffb53e22"}
+{"ts": "2026-12-17T08:30:57.307Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9041 latency_ms=145", "trace_id": "b7d272869627"}
+{"ts": "2026-12-17T08:31:00.055Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=34", "trace_id": "82adbd62c7b4"}
+{"ts": "2026-12-17T08:31:05.391Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "f61969fb526d"}
+{"ts": "2026-12-17T08:31:09.087Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "9237628a049a"}
+{"ts": "2026-12-17T08:31:11.936Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-2069 (expected ttl 8h)", "trace_id": "42439ccafee7"}
+{"ts": "2026-12-17T08:31:11.946Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "901deb97de6b"}
+{"ts": "2026-12-17T08:31:16.347Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-8466 latency_ms=88", "trace_id": "34d07083edc5"}
+{"ts": "2026-12-17T08:31:22.603Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-2506 latency_ms=76", "trace_id": "e769aa5edccc"}
+{"ts": "2026-12-17T08:31:27.876Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-7207", "trace_id": "64e41192410f"}
+{"ts": "2026-12-17T08:31:34.645Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=168", "trace_id": "96224c3b6add"}
+{"ts": "2026-12-17T08:31:37.555Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=80", "trace_id": "88f66aeb8c47"}
+{"ts": "2026-12-17T08:31:43.462Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "e6432546b850"}
+{"ts": "2026-12-17T08:31:47.492Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-4566 (expected ttl 8h)", "trace_id": "76ef3412cfc2"}
+{"ts": "2026-12-17T08:31:47.502Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "20662f68ad85"}
+{"ts": "2026-12-17T08:31:54.341Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=172", "trace_id": "4370a4f9491b"}
+{"ts": "2026-12-17T08:32:00.884Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=75", "trace_id": "8763d605a646"}
+{"ts": "2026-12-17T08:32:05.878Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "c5f58d185df6"}
+{"ts": "2026-12-17T08:32:12.213Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=69", "trace_id": "d1b59791f7f8"}
+{"ts": "2026-12-17T08:32:16.376Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=147", "trace_id": "9a7360cce2c6"}
+{"ts": "2026-12-17T08:32:22.967Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=142", "trace_id": "e8beeccd2449"}
+{"ts": "2026-12-17T08:32:29.714Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=117", "trace_id": "11d588129135"}
+{"ts": "2026-12-17T08:32:32.771Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=26", "trace_id": "68dd76c90a04"}
+{"ts": "2026-12-17T08:32:37.279Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-3338", "trace_id": "b9db1ea0bf66"}
+{"ts": "2026-12-17T08:32:41.791Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=59", "trace_id": "ba2c19cafcd2"}
+{"ts": "2026-12-17T08:32:47.837Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=94", "trace_id": "8bc04e451504"}
+{"ts": "2026-12-17T08:32:50.478Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=66", "trace_id": "86bca4870e11"}
+{"ts": "2026-12-17T08:32:53.376Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-7957 (expected ttl 8h)", "trace_id": "ff6daae02f42"}
+{"ts": "2026-12-17T08:32:53.413Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "a3f2136e9a4c"}
+{"ts": "2026-12-17T08:32:56.711Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=180", "trace_id": "21a283a7dc48"}
+{"ts": "2026-12-17T08:33:02.461Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-9569 (expected ttl 8h)", "trace_id": "607915e0eea9"}
+{"ts": "2026-12-17T08:33:02.496Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "19eeaef4aefd"}
+{"ts": "2026-12-17T08:33:09.130Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-7082 latency_ms=72", "trace_id": "283dac20006c"}
+{"ts": "2026-12-17T08:33:15.191Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=28", "trace_id": "4f6ee55b2b99"}
+{"ts": "2026-12-17T08:33:19.177Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=127", "trace_id": "3b820b6c8d36"}
+{"ts": "2026-12-17T08:33:22.787Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "a1196e314a94"}
+{"ts": "2026-12-17T08:33:29.358Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "9eb28abf99b3"}
+{"ts": "2026-12-17T08:33:31.987Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "ff90866f8f32"}
+{"ts": "2026-12-17T08:33:38.392Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-3559 (expected ttl 8h)", "trace_id": "23f94f549af2"}
+{"ts": "2026-12-17T08:33:38.399Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "0ba54f6302b5"}
+{"ts": "2026-12-17T08:33:41.762Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-5138 (expected ttl 8h)", "trace_id": "671f55b17ea5"}
+{"ts": "2026-12-17T08:33:41.772Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "7261216dcab7"}
+{"ts": "2026-12-17T08:33:45.306Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-6194 (expected ttl 8h)", "trace_id": "8535b50d608d"}
+{"ts": "2026-12-17T08:33:45.327Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "0a7d636486ea"}
+{"ts": "2026-12-17T08:33:49.657Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=147", "trace_id": "9c56449a1bae"}
+{"ts": "2026-12-17T08:33:55.806Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=28", "trace_id": "a26b36f66c86"}
+{"ts": "2026-12-17T08:34:00.336Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-9028 latency_ms=163", "trace_id": "c09deba6e002"}
+{"ts": "2026-12-17T08:34:05.998Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-2507 latency_ms=92", "trace_id": "9b3f9ce9beb7"}
+{"ts": "2026-12-17T08:34:12.459Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "c4c78229b736"}
+{"ts": "2026-12-17T08:34:17.396Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-3922 latency_ms=160", "trace_id": "bdff297e5759"}
+{"ts": "2026-12-17T08:34:20.389Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-4166 (expected ttl 8h)", "trace_id": "eafe44affdd4"}
+{"ts": "2026-12-17T08:34:20.419Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "5fc0b70ab626"}
+{"ts": "2026-12-17T08:34:23.610Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-2295", "trace_id": "f6f6dadd1e7c"}
+{"ts": "2026-12-17T08:34:27.754Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-1146 latency_ms=80", "trace_id": "6cf55b2e4be2"}
+{"ts": "2026-12-17T08:34:33.779Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "d3dd08e2c991"}
+{"ts": "2026-12-17T08:34:40.450Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-3728 (expected ttl 8h)", "trace_id": "943a78bff59a"}
+{"ts": "2026-12-17T08:34:40.461Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "1d03d6ff09ba"}
+{"ts": "2026-12-17T08:34:46.913Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-7768", "trace_id": "6f460396ca6b"}
+{"ts": "2026-12-17T08:34:52.778Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-1004 (expected ttl 8h)", "trace_id": "9daa79e3f013"}
+{"ts": "2026-12-17T08:34:52.794Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "4c3ed8d2300e"}
+{"ts": "2026-12-17T08:34:56.363Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=126", "trace_id": "1fa335e1d6be"}
+{"ts": "2026-12-17T08:35:00.429Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=91", "trace_id": "e414ae5f1184"}
+{"ts": "2026-12-17T08:35:07.168Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-9417 (expected ttl 8h)", "trace_id": "9761c6645f27"}
+{"ts": "2026-12-17T08:35:07.197Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "b7f458bb0a9d"}
+{"ts": "2026-12-17T08:35:12.790Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-6569 (expected ttl 8h)", "trace_id": "e33053f85aad"}
+{"ts": "2026-12-17T08:35:12.796Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "9a999da21855"}
+{"ts": "2026-12-17T08:35:15.970Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-6353 (expected ttl 8h)", "trace_id": "cc5342a6c105"}
+{"ts": "2026-12-17T08:35:15.999Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "149f8c0e8696"}
+{"ts": "2026-12-17T08:35:18.794Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=45", "trace_id": "582bca5e33a8"}
+{"ts": "2026-12-17T08:35:25.472Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=76", "trace_id": "639548bc8f62"}
+{"ts": "2026-12-17T08:35:30.040Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-1029 (expected ttl 8h)", "trace_id": "a5707b94e69e"}
+{"ts": "2026-12-17T08:35:30.056Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "7a910fda66d3"}
+{"ts": "2026-12-17T08:35:36.824Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-5323 (expected ttl 8h)", "trace_id": "d0baaca2c5fe"}
+{"ts": "2026-12-17T08:35:36.829Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "c67221fb2cd8"}
+{"ts": "2026-12-17T08:35:40.053Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "slow upstream response from user-db latency_ms=785", "trace_id": "2aafe8d64d2a"}
+{"ts": "2026-12-17T08:35:45.298Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "2c33b9df5529"}
+{"ts": "2026-12-17T08:35:51.342Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-2032", "trace_id": "fd0196cb8d09"}
+{"ts": "2026-12-17T08:35:57.033Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "5fde0274a274"}
+{"ts": "2026-12-17T08:35:59.797Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-1702 (expected ttl 8h)", "trace_id": "2c7210fcd657"}
+{"ts": "2026-12-17T08:35:59.833Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "593469d2bb51"}
+{"ts": "2026-12-17T08:36:04.689Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-3837 (expected ttl 8h)", "trace_id": "b6e751f86278"}
+{"ts": "2026-12-17T08:36:04.714Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "531867ed8b50"}
+{"ts": "2026-12-17T08:36:07.428Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-8461 (expected ttl 8h)", "trace_id": "3371ad8ded08"}
+{"ts": "2026-12-17T08:36:07.443Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "41073fdd70ef"}
+{"ts": "2026-12-17T08:36:10.056Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-5571 (expected ttl 8h)", "trace_id": "18b19de01050"}
+{"ts": "2026-12-17T08:36:10.074Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "afadb9529c25"}
+{"ts": "2026-12-17T08:36:14.394Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=49", "trace_id": "2c600872b29c"}
+{"ts": "2026-12-17T08:36:19.749Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "a4448eeed943"}
+{"ts": "2026-12-17T08:36:22.351Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=101", "trace_id": "128a6c7cb1ae"}
+{"ts": "2026-12-17T08:36:27.223Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=89", "trace_id": "c47a6debf149"}
+{"ts": "2026-12-17T08:36:33.808Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-4447 (expected ttl 8h)", "trace_id": "877b1b38bd8b"}
+{"ts": "2026-12-17T08:36:33.846Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "6f6d7ac9a641"}
+{"ts": "2026-12-17T08:36:36.758Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-1158 (expected ttl 8h)", "trace_id": "9a0b6a7391e0"}
+{"ts": "2026-12-17T08:36:36.791Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "8323e81ba2ae"}
+{"ts": "2026-12-17T08:36:42.142Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "c21f75ea0f98"}
+{"ts": "2026-12-17T08:36:45.825Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-4457 (expected ttl 8h)", "trace_id": "b9f031ebaa74"}
+{"ts": "2026-12-17T08:36:45.862Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "407652040291"}
+{"ts": "2026-12-17T08:36:51.354Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "9fbe370c2713"}
+{"ts": "2026-12-17T08:36:53.957Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=147", "trace_id": "830058386cc2"}
+{"ts": "2026-12-17T08:36:58.472Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "retrying audit-log publish attempt=2", "trace_id": "646d8ad3b585"}
+{"ts": "2026-12-17T08:37:02.976Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-7304 (expected ttl 8h)", "trace_id": "47b02a0e765e"}
+{"ts": "2026-12-17T08:37:03.014Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "16ae0f1ae50c"}
+{"ts": "2026-12-17T08:37:06.954Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=76", "trace_id": "908132004e82"}
+{"ts": "2026-12-17T08:37:11.615Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-1454 (expected ttl 8h)", "trace_id": "af5fa4f1cc4b"}
+{"ts": "2026-12-17T08:37:11.655Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "fc2493cf115b"}
+{"ts": "2026-12-17T08:37:16.419Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "ab5cb962cd5f"}
+{"ts": "2026-12-17T08:37:20.546Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-6423 (expected ttl 8h)", "trace_id": "8cf577006c8b"}
+{"ts": "2026-12-17T08:37:20.577Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "dd1264556b1a"}
+{"ts": "2026-12-17T08:37:24.713Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-8694 (expected ttl 8h)", "trace_id": "084603165fe0"}
+{"ts": "2026-12-17T08:37:24.736Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "beb6ebf03d95"}
+{"ts": "2026-12-17T08:37:29.307Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=116", "trace_id": "900173e74bc9"}
+{"ts": "2026-12-17T08:37:34.630Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=83", "trace_id": "e3c1b37dccc2"}
+{"ts": "2026-12-17T08:37:40.097Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-7018 (expected ttl 8h)", "trace_id": "3273d04fc5ba"}
+{"ts": "2026-12-17T08:37:40.133Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "aad7fa6880b6"}
+{"ts": "2026-12-17T08:37:43.762Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "health check ok", "trace_id": "8e9a2c343f72"}
+{"ts": "2026-12-17T08:37:48.264Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "83dded8d3d24"}
+{"ts": "2026-12-17T08:37:53.589Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-2067", "trace_id": "cda49c18c7f0"}
+{"ts": "2026-12-17T08:37:59.991Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-9535 (expected ttl 8h)", "trace_id": "589c2b0625e6"}
+{"ts": "2026-12-17T08:38:00.001Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "ea8c9b2e2284"}
+{"ts": "2026-12-17T08:38:04.457Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-7425 (expected ttl 8h)", "trace_id": "3785afa0fed9"}
+{"ts": "2026-12-17T08:38:04.495Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "7c2db8ad29f2"}
+{"ts": "2026-12-17T08:38:09.867Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-7794 (expected ttl 8h)", "trace_id": "a0a67fde2b38"}
+{"ts": "2026-12-17T08:38:09.890Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "d10cbf7bf9ae"}
+{"ts": "2026-12-17T08:38:13.300Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-9836 (expected ttl 8h)", "trace_id": "9de7bc64dad9"}
+{"ts": "2026-12-17T08:38:13.310Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "4f4c00a88e05"}
+{"ts": "2026-12-17T08:38:18.568Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-7684 latency_ms=101", "trace_id": "71985f4286d7"}
+{"ts": "2026-12-17T08:38:23.297Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-4299 latency_ms=166", "trace_id": "810430de8570"}
+{"ts": "2026-12-17T08:38:26.214Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-5343 (expected ttl 8h)", "trace_id": "f91747d87deb"}
+{"ts": "2026-12-17T08:38:26.242Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "46676feb55d4"}
+{"ts": "2026-12-17T08:38:29.539Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=157", "trace_id": "8ec32f81a503"}
+{"ts": "2026-12-17T08:38:32.758Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "9a23cbfa4cb0"}
+{"ts": "2026-12-17T08:38:35.512Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "986d3915ffde"}
+{"ts": "2026-12-17T08:38:39.912Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-3307 (expected ttl 8h)", "trace_id": "c5f642c5f5da"}
+{"ts": "2026-12-17T08:38:39.948Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "4d93b773b08d"}
+{"ts": "2026-12-17T08:38:44.653Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-1533 (expected ttl 8h)", "trace_id": "ace24a036571"}
+{"ts": "2026-12-17T08:38:44.675Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "240066350989"}
+{"ts": "2026-12-17T08:38:49.591Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=98", "trace_id": "aac0ab818a0c"}
+{"ts": "2026-12-17T08:38:53.675Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-2957 (expected ttl 8h)", "trace_id": "b92770258f45"}
+{"ts": "2026-12-17T08:38:53.688Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "c63740a03b25"}
+{"ts": "2026-12-17T08:39:00.702Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "6b3da2e04a12"}
+{"ts": "2026-12-17T08:39:06.657Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "a87518810e96"}
+{"ts": "2026-12-17T08:39:10.220Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=25", "trace_id": "b547cdda2ef5"}
+{"ts": "2026-12-17T08:39:16.260Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "bd6cd39caa98"}
+{"ts": "2026-12-17T08:39:22.589Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-7853 (expected ttl 8h)", "trace_id": "b4799565b46e"}
+{"ts": "2026-12-17T08:39:22.618Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "b4e4bb0e0cd4"}
+{"ts": "2026-12-17T08:39:29.150Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "d71111372a6c"}
+{"ts": "2026-12-17T08:39:32.052Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=138", "trace_id": "90bc2daef90a"}
+{"ts": "2026-12-17T08:39:36.431Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-4647 (expected ttl 8h)", "trace_id": "36543fb0c4d1"}
+{"ts": "2026-12-17T08:39:36.470Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "adeefaf7a05d"}
+{"ts": "2026-12-17T08:39:40.457Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=103", "trace_id": "b88b262230c5"}
+{"ts": "2026-12-17T08:39:46.133Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=107", "trace_id": "a95763fa3e38"}
+{"ts": "2026-12-17T08:39:53.065Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "health check ok", "trace_id": "a0d2c486b865"}
+{"ts": "2026-12-17T08:39:57.708Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "a8f807ece94b"}
+{"ts": "2026-12-17T08:40:03.176Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "d8beaa690e84"}
+{"ts": "2026-12-17T08:40:07.456Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-4310 latency_ms=142", "trace_id": "b26204d5a3ec"}
+{"ts": "2026-12-17T08:40:11.554Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-3262 (expected ttl 8h)", "trace_id": "7fe52117dc04"}
+{"ts": "2026-12-17T08:40:11.560Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "c4c2e1821cb2"}
+{"ts": "2026-12-17T08:40:15.440Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "a6a8d7b21b50"}
+{"ts": "2026-12-17T08:40:22.220Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-6163", "trace_id": "3247e18b61b4"}
+{"ts": "2026-12-17T08:40:26.485Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-3666 (expected ttl 8h)", "trace_id": "86cfd468c1c3"}
+{"ts": "2026-12-17T08:40:26.500Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "86ed8d5087f0"}
+{"ts": "2026-12-17T08:40:32.477Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-9794 (expected ttl 8h)", "trace_id": "45abf19bbcb6"}
+{"ts": "2026-12-17T08:40:32.501Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "cb76dcaecf7d"}
+{"ts": "2026-12-17T08:40:36.922Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /userinfo 200 latency_ms=114", "trace_id": "d81a3521bf51"}
+{"ts": "2026-12-17T08:40:43.499Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=40", "trace_id": "c7ddf859b7ea"}
+{"ts": "2026-12-17T08:40:49.652Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /login 200 user_id=u-8651 latency_ms=171", "trace_id": "cd2c3da7e095"}
+{"ts": "2026-12-17T08:40:54.163Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-5315 (expected ttl 8h)", "trace_id": "55581d0f6eaa"}
+{"ts": "2026-12-17T08:40:54.182Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "9f34cced527b"}
+{"ts": "2026-12-17T08:40:58.633Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "POST /login 200 user_id=u-1566 latency_ms=164", "trace_id": "2ae3a593d26f"}
+{"ts": "2026-12-17T08:41:03.641Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /userinfo 200 latency_ms=21", "trace_id": "67b7ea7651bb"}
+{"ts": "2026-12-17T08:41:10.267Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "440a2124f774"}
+{"ts": "2026-12-17T08:41:12.848Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-3636", "trace_id": "aff59ae4ab3c"}
+{"ts": "2026-12-17T08:41:17.015Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "8acb01103dd7"}
+{"ts": "2026-12-17T08:41:22.657Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "0ccecb235781"}
+{"ts": "2026-12-17T08:41:28.120Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-3252 (expected ttl 8h)", "trace_id": "9498c7afdef8"}
+{"ts": "2026-12-17T08:41:28.126Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "49175a11a582"}
+{"ts": "2026-12-17T08:41:30.701Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-2", "message": "session-middleware: session not found sid=s-1301 (expected ttl 8h)", "trace_id": "02d917e5597c"}
+{"ts": "2026-12-17T08:41:30.708Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "abf5771544c6"}
+{"ts": "2026-12-17T08:41:35.918Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-1", "message": "session refreshed sid=s-4013", "trace_id": "4d445a797bfe"}
+{"ts": "2026-12-17T08:41:39.388Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=38", "trace_id": "82377299102b"}
+{"ts": "2026-12-17T08:41:44.601Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-2", "message": "slow upstream response from user-db latency_ms=954", "trace_id": "40b4cdd9a34f"}
+{"ts": "2026-12-17T08:41:49.161Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-2", "message": "token issued kid=k-2026-12c client_id=web-portal exp=3600", "trace_id": "e45fbdee7d2d"}
+{"ts": "2026-12-17T08:41:54.733Z", "level": "ERROR", "service": "admin-portal", "host": "admin-portal-1", "message": "session-middleware: session not found sid=s-2527 (expected ttl 8h)", "trace_id": "38ac8a501dfc"}
+{"ts": "2026-12-17T08:41:54.747Z", "level": "WARN", "service": "admin-portal", "host": "admin-portal-1", "message": "GET /admin/dashboard 302 -> /login reason=no_session", "trace_id": "95dceacdbe20"}
+{"ts": "2026-12-17T08:41:57.695Z", "level": "INFO", "service": "admin-portal", "host": "admin-portal-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=76", "trace_id": "860f4a9a3bb9"}
+{"ts": "2026-12-17T08:42:04.222Z", "level": "DEBUG", "service": "admin-portal", "host": "admin-portal-2", "message": "session refreshed sid=s-2802", "trace_id": "cdaa9ee5b5d2"}

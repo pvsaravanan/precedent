@@ -1,0 +1,779 @@
+{"ts": "2026-12-17T01:25:02.910Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-4207", "trace_id": "579128a3c050"}
+{"ts": "2026-12-17T01:25:06.546Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=20", "trace_id": "104251631ddf"}
+{"ts": "2026-12-17T01:25:10.099Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=25", "trace_id": "0481c1e04af2"}
+{"ts": "2026-12-17T01:25:14.489Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=40", "trace_id": "d3fff55a9aa4"}
+{"ts": "2026-12-17T01:25:18.723Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "1036aae0b2ab"}
+{"ts": "2026-12-17T01:25:25.680Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "c48b0d204f2e"}
+{"ts": "2026-12-17T01:25:32.485Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "4c2c0d5beb8c"}
+{"ts": "2026-12-17T01:25:38.967Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-5598 latency_ms=68", "trace_id": "d3780d2e38d5"}
+{"ts": "2026-12-17T01:25:42.189Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "18b394265e81"}
+{"ts": "2026-12-17T01:25:48.002Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "381a7fd01b2a"}
+{"ts": "2026-12-17T01:25:53.181Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-1068", "trace_id": "ba132d0d67ac"}
+{"ts": "2026-12-17T01:25:58.517Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=170", "trace_id": "448f8c1496f1"}
+{"ts": "2026-12-17T01:26:04.119Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "eaadfe0646e8"}
+{"ts": "2026-12-17T01:26:10.075Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "23676d0225dd"}
+{"ts": "2026-12-17T01:26:16.755Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=57", "trace_id": "b2fc97e1042e"}
+{"ts": "2026-12-17T01:26:21.698Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-3300 latency_ms=68", "trace_id": "aafe7f1263d5"}
+{"ts": "2026-12-17T01:26:24.234Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "slow upstream response from user-db latency_ms=728", "trace_id": "3f200668bb04"}
+{"ts": "2026-12-17T01:26:28.116Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "3e1b568381de"}
+{"ts": "2026-12-17T01:26:32.767Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "ef4ba4fec170"}
+{"ts": "2026-12-17T01:26:35.959Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-5063 latency_ms=48", "trace_id": "e920a40d66be"}
+{"ts": "2026-12-17T01:26:41.226Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-3963", "trace_id": "6ec3f130fdaf"}
+{"ts": "2026-12-17T01:26:45.983Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "retrying audit-log publish attempt=2", "trace_id": "eb4b4d66467e"}
+{"ts": "2026-12-17T01:26:51.427Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-2431", "trace_id": "dd08bc62a26c"}
+{"ts": "2026-12-17T01:26:56.486Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=118", "trace_id": "7e7d44365052"}
+{"ts": "2026-12-17T01:27:00.426Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "ffad42eff06d"}
+{"ts": "2026-12-17T01:27:04.862Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-1353 latency_ms=161", "trace_id": "8e9221b0abdd"}
+{"ts": "2026-12-17T01:27:07.545Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=27", "trace_id": "694db0a3ff2b"}
+{"ts": "2026-12-17T01:27:12.912Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "f1c0af80f4e4"}
+{"ts": "2026-12-17T01:27:16.957Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-5359 latency_ms=43", "trace_id": "137f6a74c634"}
+{"ts": "2026-12-17T01:27:19.656Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-9622", "trace_id": "08de5a617435"}
+{"ts": "2026-12-17T01:27:25.360Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=111", "trace_id": "1bfc6ebba389"}
+{"ts": "2026-12-17T01:27:32.253Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "slow upstream response from user-db latency_ms=1246", "trace_id": "d9f87afb9721"}
+{"ts": "2026-12-17T01:27:35.892Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=57", "trace_id": "80499bfe5787"}
+{"ts": "2026-12-17T01:27:40.423Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=60", "trace_id": "8a1597d763ad"}
+{"ts": "2026-12-17T01:27:47.122Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-7318", "trace_id": "fb47799e340d"}
+{"ts": "2026-12-17T01:27:52.855Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "a56f6ff65ae1"}
+{"ts": "2026-12-17T01:27:56.857Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=86", "trace_id": "432b70e99437"}
+{"ts": "2026-12-17T01:27:59.428Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "68736f6cd2a5"}
+{"ts": "2026-12-17T01:28:03.778Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=150", "trace_id": "a4c714944fc2"}
+{"ts": "2026-12-17T01:28:06.565Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "304b02991b72"}
+{"ts": "2026-12-17T01:28:11.110Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-9724 latency_ms=125", "trace_id": "46083d9d4ebe"}
+{"ts": "2026-12-17T01:28:16.532Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-6499 latency_ms=171", "trace_id": "32e731d09cf6"}
+{"ts": "2026-12-17T01:28:19.653Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-8165", "trace_id": "c81bbed14061"}
+{"ts": "2026-12-17T01:28:24.670Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-9719", "trace_id": "994fee094572"}
+{"ts": "2026-12-17T01:28:29.772Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=38", "trace_id": "802d9d55599b"}
+{"ts": "2026-12-17T01:28:35.989Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "c45f1ac36665"}
+{"ts": "2026-12-17T01:28:42.265Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=83", "trace_id": "40916800ce71"}
+{"ts": "2026-12-17T01:28:45.659Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-6074 latency_ms=151", "trace_id": "ad90a632dc87"}
+{"ts": "2026-12-17T01:28:50.528Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "0987f94d6723"}
+{"ts": "2026-12-17T01:28:56.936Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=144", "trace_id": "92be81047e02"}
+{"ts": "2026-12-17T01:29:00.024Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-6493", "trace_id": "e7bbaea79a63"}
+{"ts": "2026-12-17T01:29:03.147Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "1de0938b2ea1"}
+{"ts": "2026-12-17T01:29:08.434Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-2791", "trace_id": "cfb0abd88da8"}
+{"ts": "2026-12-17T01:29:13.723Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-4929 latency_ms=98", "trace_id": "92777fdc4f2c"}
+{"ts": "2026-12-17T01:29:19.011Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=26", "trace_id": "ce04eb46f183"}
+{"ts": "2026-12-17T01:29:21.545Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "2a2d42faebf5"}
+{"ts": "2026-12-17T01:29:24.720Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=55", "trace_id": "286a299adcd4"}
+{"ts": "2026-12-17T01:29:28.404Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-5900", "trace_id": "157bec725222"}
+{"ts": "2026-12-17T01:29:34.036Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "slow upstream response from user-db latency_ms=711", "trace_id": "34c0ba1b4f41"}
+{"ts": "2026-12-17T01:29:37.946Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-3570", "trace_id": "8fc9478fe765"}
+{"ts": "2026-12-17T01:29:41.357Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "6491d2e57475"}
+{"ts": "2026-12-17T01:29:45.344Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=146", "trace_id": "3dab548137fd"}
+{"ts": "2026-12-17T01:29:49.817Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=39", "trace_id": "7b57023ffabd"}
+{"ts": "2026-12-17T01:29:55.075Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-3984", "trace_id": "f5aebdc655de"}
+{"ts": "2026-12-17T01:29:59.032Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "a2c8b5af04bd"}
+{"ts": "2026-12-17T01:30:04.610Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=76", "trace_id": "fc8e2ceeeca6"}
+{"ts": "2026-12-17T01:30:08.682Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "retrying audit-log publish attempt=2", "trace_id": "2651d04561b8"}
+{"ts": "2026-12-17T01:30:12.317Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-7930", "trace_id": "85b5231f63bd"}
+{"ts": "2026-12-17T01:30:18.899Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "0d48901acaa1"}
+{"ts": "2026-12-17T01:30:23.886Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "d06e3ebed5d4"}
+{"ts": "2026-12-17T01:30:29.632Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "dd3753905bf8"}
+{"ts": "2026-12-17T01:30:35.986Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=161", "trace_id": "580a37f71902"}
+{"ts": "2026-12-17T01:30:42.894Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "3fa9a943599c"}
+{"ts": "2026-12-17T01:30:46.873Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-3059", "trace_id": "1b7e28a7753a"}
+{"ts": "2026-12-17T01:30:53.606Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=146", "trace_id": "a26212bc5a33"}
+{"ts": "2026-12-17T01:30:58.235Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-9384", "trace_id": "d50b65b5c651"}
+{"ts": "2026-12-17T01:31:01.643Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-7354 latency_ms=137", "trace_id": "e00b16f16b70"}
+{"ts": "2026-12-17T01:31:07.810Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "f250ea14c162"}
+{"ts": "2026-12-17T01:31:13.971Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "051097e1a8bd"}
+{"ts": "2026-12-17T01:31:19.597Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-7326", "trace_id": "79bcb06c3079"}
+{"ts": "2026-12-17T01:31:26.187Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "02f0b1c7f13d"}
+{"ts": "2026-12-17T01:31:29.456Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "0154a5ca6a4f"}
+{"ts": "2026-12-17T01:31:34.541Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "a98c2679428b"}
+{"ts": "2026-12-17T01:31:40.173Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-3047 latency_ms=167", "trace_id": "7925c998ae6e"}
+{"ts": "2026-12-17T01:31:45.358Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=113", "trace_id": "970c82311177"}
+{"ts": "2026-12-17T01:31:49.672Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "7b42e2107222"}
+{"ts": "2026-12-17T01:31:54.174Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "e299dd6ef825"}
+{"ts": "2026-12-17T01:31:59.307Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "retrying audit-log publish attempt=2", "trace_id": "4954ea7aaf7a"}
+{"ts": "2026-12-17T01:32:04.216Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "116cfb651ab5"}
+{"ts": "2026-12-17T01:32:10.047Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=121", "trace_id": "a5f987144f3f"}
+{"ts": "2026-12-17T01:32:13.832Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "6ff93e58e8a2"}
+{"ts": "2026-12-17T01:32:20.424Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "4f8e0efe40d2"}
+{"ts": "2026-12-17T01:32:27.178Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-6402 latency_ms=163", "trace_id": "6d75252905d8"}
+{"ts": "2026-12-17T01:32:30.284Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=53", "trace_id": "bf52590bc72c"}
+{"ts": "2026-12-17T01:32:34.561Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-6917 latency_ms=112", "trace_id": "40e3630aa20b"}
+{"ts": "2026-12-17T01:32:39.748Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-1106 latency_ms=169", "trace_id": "0f01820bb045"}
+{"ts": "2026-12-17T01:32:42.882Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-2102 latency_ms=34", "trace_id": "68cd4bca4b82"}
+{"ts": "2026-12-17T01:32:47.612Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-3321", "trace_id": "1fa17345540f"}
+{"ts": "2026-12-17T01:32:54.443Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-2255", "trace_id": "e91bf1dffdec"}
+{"ts": "2026-12-17T01:33:00.558Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "e3e673d43cf4"}
+{"ts": "2026-12-17T01:33:06.538Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "6bc118379946"}
+{"ts": "2026-12-17T01:33:10.570Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-8680 latency_ms=130", "trace_id": "4d9c88588420"}
+{"ts": "2026-12-17T01:33:15.119Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=140", "trace_id": "1e0c758cd1ca"}
+{"ts": "2026-12-17T01:33:17.844Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=37", "trace_id": "30d266c56ee6"}
+{"ts": "2026-12-17T01:33:22.929Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "dbc4860da35f"}
+{"ts": "2026-12-17T01:33:27.322Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "cdccd6c33243"}
+{"ts": "2026-12-17T01:33:30.274Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-8743 latency_ms=42", "trace_id": "e23ecde67913"}
+{"ts": "2026-12-17T01:33:36.090Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-7391", "trace_id": "7dc04da9237e"}
+{"ts": "2026-12-17T01:33:43.031Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=73", "trace_id": "a06adc0883f4"}
+{"ts": "2026-12-17T01:33:45.841Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=21", "trace_id": "9f97d85e44b0"}
+{"ts": "2026-12-17T01:33:51.309Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=44", "trace_id": "3ff20e97c2ec"}
+{"ts": "2026-12-17T01:33:58.067Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "66b124891663"}
+{"ts": "2026-12-17T01:34:04.679Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "0075c0b3c667"}
+{"ts": "2026-12-17T01:34:07.701Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "slow upstream response from user-db latency_ms=837", "trace_id": "909bb0ae10e5"}
+{"ts": "2026-12-17T01:34:13.501Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-3705", "trace_id": "a6207991a5b1"}
+{"ts": "2026-12-17T01:34:16.160Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=75", "trace_id": "89a51700f58d"}
+{"ts": "2026-12-17T01:34:23.078Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "f8efcfb74f0e"}
+{"ts": "2026-12-17T01:34:28.392Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-4444", "trace_id": "0374c0083708"}
+{"ts": "2026-12-17T01:34:33.588Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-8852 latency_ms=97", "trace_id": "fe2076b4106b"}
+{"ts": "2026-12-17T01:34:38.514Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-2900 latency_ms=22", "trace_id": "62b9ed189c0a"}
+{"ts": "2026-12-17T01:34:45.236Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "01dd753b14fa"}
+{"ts": "2026-12-17T01:34:50.102Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=33", "trace_id": "2d851dad04da"}
+{"ts": "2026-12-17T01:34:53.407Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "4d7725753a4d"}
+{"ts": "2026-12-17T01:34:56.007Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=105", "trace_id": "9c25060c0dec"}
+{"ts": "2026-12-17T01:35:00.600Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-7396", "trace_id": "15996e1489bb"}
+{"ts": "2026-12-17T01:35:05.049Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "89fb70ed8cfc"}
+{"ts": "2026-12-17T01:35:09.659Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "f9cc22ceafc4"}
+{"ts": "2026-12-17T01:35:13.483Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-3838", "trace_id": "ca456951b569"}
+{"ts": "2026-12-17T01:35:17.382Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "be7209d53791"}
+{"ts": "2026-12-17T01:35:20.981Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-3928", "trace_id": "f4309b40b53e"}
+{"ts": "2026-12-17T01:35:26.123Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=106", "trace_id": "c536748f9c0e"}
+{"ts": "2026-12-17T01:35:33.077Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-3496", "trace_id": "ec2db8ac496b"}
+{"ts": "2026-12-17T01:35:37.710Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=32", "trace_id": "a5921bdcb9a9"}
+{"ts": "2026-12-17T01:35:42.029Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "d08fe52bcd8f"}
+{"ts": "2026-12-17T01:35:46.016Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "8cf08ef05cdf"}
+{"ts": "2026-12-17T01:35:52.337Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-2154", "trace_id": "d121fe872f8b"}
+{"ts": "2026-12-17T01:35:57.396Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-9634 latency_ms=169", "trace_id": "fd5c94318cb7"}
+{"ts": "2026-12-17T01:36:00.250Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-8267 latency_ms=73", "trace_id": "195fc2fd1093"}
+{"ts": "2026-12-17T01:36:05.549Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-9170", "trace_id": "3795592e0852"}
+{"ts": "2026-12-17T01:36:09.450Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "23028cefacaf"}
+{"ts": "2026-12-17T01:36:13.382Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=97", "trace_id": "b30823a57f14"}
+{"ts": "2026-12-17T01:36:17.047Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-5807 latency_ms=64", "trace_id": "618e9876d042"}
+{"ts": "2026-12-17T01:36:20.020Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=70", "trace_id": "b61ed28f3c22"}
+{"ts": "2026-12-17T01:36:25.300Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "655ef11a09bc"}
+{"ts": "2026-12-17T01:36:28.049Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "deabf4b991bd"}
+{"ts": "2026-12-17T01:36:34.242Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "slow upstream response from user-db latency_ms=1248", "trace_id": "4fddd4ba62f9"}
+{"ts": "2026-12-17T01:36:40.991Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=129", "trace_id": "2268e39228d1"}
+{"ts": "2026-12-17T01:36:47.968Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=75", "trace_id": "9199a43c4a9b"}
+{"ts": "2026-12-17T01:36:53.915Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "d9ecef20a713"}
+{"ts": "2026-12-17T01:37:00.760Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=43", "trace_id": "8227cbcde05f"}
+{"ts": "2026-12-17T01:37:03.620Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "3fbd8e104c14"}
+{"ts": "2026-12-17T01:37:10.283Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "524929874f4a"}
+{"ts": "2026-12-17T01:37:13.653Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=54", "trace_id": "31b913aa6385"}
+{"ts": "2026-12-17T01:37:17.043Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-1042", "trace_id": "5035d492decc"}
+{"ts": "2026-12-17T01:37:22.018Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-5444 latency_ms=80", "trace_id": "ef95e10314f8"}
+{"ts": "2026-12-17T01:37:25.151Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=38", "trace_id": "36b2aaffc9b9"}
+{"ts": "2026-12-17T01:37:28.042Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-1241", "trace_id": "aba9b0bcd65d"}
+{"ts": "2026-12-17T01:37:31.540Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-9049 latency_ms=180", "trace_id": "9dec939adba3"}
+{"ts": "2026-12-17T01:37:36.055Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-5168", "trace_id": "0e75c689407a"}
+{"ts": "2026-12-17T01:37:42.462Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "a12a52e26aa6"}
+{"ts": "2026-12-17T01:37:44.979Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=57", "trace_id": "e6b52630c32c"}
+{"ts": "2026-12-17T01:37:49.269Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "aa85bbb51e43"}
+{"ts": "2026-12-17T01:37:55.409Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "5654f422c4fb"}
+{"ts": "2026-12-17T01:38:00.675Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "de9b965f917e"}
+{"ts": "2026-12-17T01:38:04.193Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "056349fa0ffe"}
+{"ts": "2026-12-17T01:38:07.423Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=24", "trace_id": "46e47ae9278c"}
+{"ts": "2026-12-17T01:38:11.798Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=98", "trace_id": "0bcba291ed1e"}
+{"ts": "2026-12-17T01:38:17.935Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=104", "trace_id": "ea904bcd27fe"}
+{"ts": "2026-12-17T01:38:23.976Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-7450 latency_ms=74", "trace_id": "8820959d7bb0"}
+{"ts": "2026-12-17T01:38:27.671Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-5947 latency_ms=58", "trace_id": "89d570fc20ac"}
+{"ts": "2026-12-17T01:38:33.369Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=61", "trace_id": "f146b0a3bf6a"}
+{"ts": "2026-12-17T01:38:37.035Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "0354b8628efd"}
+{"ts": "2026-12-17T01:38:43.388Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "0f15108ba5e3"}
+{"ts": "2026-12-17T01:38:48.843Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "08a4c033e0a8"}
+{"ts": "2026-12-17T01:38:53.873Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=169", "trace_id": "31dce62511b5"}
+{"ts": "2026-12-17T01:38:57.746Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-3483 latency_ms=20", "trace_id": "48c976c05484"}
+{"ts": "2026-12-17T01:39:01.348Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=88", "trace_id": "fae9a0bc88d9"}
+{"ts": "2026-12-17T01:39:05.304Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-4579", "trace_id": "1f72a5863c95"}
+{"ts": "2026-12-17T01:39:09.441Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "a404cc19a42d"}
+{"ts": "2026-12-17T01:39:14.804Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=122", "trace_id": "e586645c1b3c"}
+{"ts": "2026-12-17T01:39:20.490Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-1497", "trace_id": "0b6258e255a7"}
+{"ts": "2026-12-17T01:39:26.563Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=67", "trace_id": "7766bfa7fbad"}
+{"ts": "2026-12-17T01:39:31.098Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=84", "trace_id": "8891a7368957"}
+{"ts": "2026-12-17T01:39:36.622Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=110", "trace_id": "12a97f8fe8ab"}
+{"ts": "2026-12-17T01:39:40.714Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-8006 latency_ms=78", "trace_id": "106f4ef486bc"}
+{"ts": "2026-12-17T01:39:45.009Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "4c463ab517fd"}
+{"ts": "2026-12-17T01:39:48.934Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-9651 latency_ms=46", "trace_id": "e68ec5d372b6"}
+{"ts": "2026-12-17T01:39:52.278Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "91dbd84963e9"}
+{"ts": "2026-12-17T01:39:55.280Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "slow upstream response from user-db latency_ms=749", "trace_id": "a9ab21361d28"}
+{"ts": "2026-12-17T01:40:00.000Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token-validator: jwks cache loaded keys=[k-2026-12a] ttl=24h", "trace_id": "b3f3d4495eac"}
+{"ts": "2026-12-17T01:40:01.559Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "42f5d0f9d710"}
+{"ts": "2026-12-17T01:40:05.755Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-7962 latency_ms=172", "trace_id": "fd76e90d5842"}
+{"ts": "2026-12-17T01:40:11.764Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=62", "trace_id": "40b4c5c21c89"}
+{"ts": "2026-12-17T01:40:15.849Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=113", "trace_id": "07d837098ec7"}
+{"ts": "2026-12-17T01:40:20.819Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-7595", "trace_id": "88d553d3c63a"}
+{"ts": "2026-12-17T01:40:25.881Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-9259 latency_ms=20", "trace_id": "6387631699eb"}
+{"ts": "2026-12-17T01:40:31.463Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=174", "trace_id": "22a1ca265600"}
+{"ts": "2026-12-17T01:40:37.108Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-6621 latency_ms=47", "trace_id": "d21a427f8e5f"}
+{"ts": "2026-12-17T01:40:41.071Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=26", "trace_id": "60ce7605f024"}
+{"ts": "2026-12-17T01:40:47.028Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=72", "trace_id": "5cf9cb89185f"}
+{"ts": "2026-12-17T01:40:50.137Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "c987530026e9"}
+{"ts": "2026-12-17T01:40:57.013Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=178", "trace_id": "e11af7a96061"}
+{"ts": "2026-12-17T01:41:02.849Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-2649 latency_ms=102", "trace_id": "868a62bc552b"}
+{"ts": "2026-12-17T01:41:06.144Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "3751ab069950"}
+{"ts": "2026-12-17T01:41:11.984Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-6589", "trace_id": "4b9e0d20edbb"}
+{"ts": "2026-12-17T01:41:14.941Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-7891", "trace_id": "df065aba109f"}
+{"ts": "2026-12-17T01:41:19.961Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-9584", "trace_id": "883d0528eed9"}
+{"ts": "2026-12-17T01:41:25.212Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "c1d22b8046ce"}
+{"ts": "2026-12-17T01:41:32.029Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-5954", "trace_id": "2e0db97580cb"}
+{"ts": "2026-12-17T01:41:36.619Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-2874", "trace_id": "93278d4370d4"}
+{"ts": "2026-12-17T01:41:40.954Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "6c08c26b7143"}
+{"ts": "2026-12-17T01:41:44.030Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-3025 latency_ms=162", "trace_id": "4e43397188f5"}
+{"ts": "2026-12-17T01:41:47.563Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=113", "trace_id": "a6939badb4cc"}
+{"ts": "2026-12-17T01:41:51.155Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-8138 latency_ms=175", "trace_id": "18f86fd55e44"}
+{"ts": "2026-12-17T01:41:55.215Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "f4450dfd2622"}
+{"ts": "2026-12-17T01:41:59.267Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=101", "trace_id": "ead23aa96118"}
+{"ts": "2026-12-17T01:42:06.052Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "a0e6c3ffd528"}
+{"ts": "2026-12-17T01:42:11.584Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "379e76f18d15"}
+{"ts": "2026-12-17T01:42:17.541Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "e894b54a2114"}
+{"ts": "2026-12-17T01:42:20.352Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "c4bc6293cbcd"}
+{"ts": "2026-12-17T01:42:26.196Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=119", "trace_id": "73eeacd01e1d"}
+{"ts": "2026-12-17T01:42:29.740Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "4a0cdf5fbb6a"}
+{"ts": "2026-12-17T01:42:36.715Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=135", "trace_id": "3cc50f8cb6eb"}
+{"ts": "2026-12-17T01:42:42.959Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-5283", "trace_id": "ee485e0ade60"}
+{"ts": "2026-12-17T01:42:46.983Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "2775a4996402"}
+{"ts": "2026-12-17T01:42:51.328Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-6697", "trace_id": "5be4d23a06c7"}
+{"ts": "2026-12-17T01:42:56.937Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "7b6d1fb87757"}
+{"ts": "2026-12-17T01:43:02.272Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=151", "trace_id": "f6d11677e911"}
+{"ts": "2026-12-17T01:43:07.512Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=153", "trace_id": "50c4d6419039"}
+{"ts": "2026-12-17T01:43:11.284Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=154", "trace_id": "5505745bffd0"}
+{"ts": "2026-12-17T01:43:16.309Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-3952 latency_ms=162", "trace_id": "0f2ca38ae86e"}
+{"ts": "2026-12-17T01:43:20.568Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=173", "trace_id": "762db8ec74ea"}
+{"ts": "2026-12-17T01:43:23.394Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=104", "trace_id": "65b18f9b78c0"}
+{"ts": "2026-12-17T01:43:28.317Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-6951", "trace_id": "2cfa34cc1488"}
+{"ts": "2026-12-17T01:43:31.178Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=177", "trace_id": "f8f24df082bf"}
+{"ts": "2026-12-17T01:43:36.135Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=29", "trace_id": "cfa5062ed423"}
+{"ts": "2026-12-17T01:43:40.538Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "slow upstream response from user-db latency_ms=1287", "trace_id": "9585deb642ae"}
+{"ts": "2026-12-17T01:43:44.379Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-2914", "trace_id": "b99d4ceebdb9"}
+{"ts": "2026-12-17T01:43:49.642Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "a976888ebdfd"}
+{"ts": "2026-12-17T01:43:54.049Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=30", "trace_id": "1aa5bd8a414c"}
+{"ts": "2026-12-17T01:43:57.018Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "0eb2d63beb5d"}
+{"ts": "2026-12-17T01:43:59.833Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "f72c627e2e91"}
+{"ts": "2026-12-17T01:44:06.671Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "7f7382b04b3d"}
+{"ts": "2026-12-17T01:44:13.082Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "retrying audit-log publish attempt=2", "trace_id": "93b476374898"}
+{"ts": "2026-12-17T01:44:16.713Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "3c35ac3bf3a5"}
+{"ts": "2026-12-17T01:44:21.036Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "6b57bd8b2761"}
+{"ts": "2026-12-17T01:44:26.082Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=102", "trace_id": "2014f2e5519b"}
+{"ts": "2026-12-17T01:44:31.000Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=59", "trace_id": "c93fe30785be"}
+{"ts": "2026-12-17T01:44:36.455Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-6194", "trace_id": "26794fa7af6e"}
+{"ts": "2026-12-17T01:44:39.356Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "e102e73795ab"}
+{"ts": "2026-12-17T01:44:46.199Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "db6caa9436bc"}
+{"ts": "2026-12-17T01:44:51.881Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "17d91b123ef2"}
+{"ts": "2026-12-17T01:44:55.661Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=173", "trace_id": "ff726716f9c7"}
+{"ts": "2026-12-17T01:45:02.495Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "b9c93ec8b292"}
+{"ts": "2026-12-17T01:45:06.691Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=156", "trace_id": "d501e988d1ed"}
+{"ts": "2026-12-17T01:45:11.855Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=68", "trace_id": "41df13d5026f"}
+{"ts": "2026-12-17T01:45:17.835Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "2b2a69d94f0e"}
+{"ts": "2026-12-17T01:45:20.620Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=29", "trace_id": "e5b3d33af6ce"}
+{"ts": "2026-12-17T01:45:25.995Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "retrying audit-log publish attempt=2", "trace_id": "5cc17db5e68d"}
+{"ts": "2026-12-17T01:45:29.475Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=82", "trace_id": "0f2f2223a819"}
+{"ts": "2026-12-17T01:45:33.610Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=90", "trace_id": "f82ceee472d7"}
+{"ts": "2026-12-17T01:45:38.944Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=33", "trace_id": "40df0178567f"}
+{"ts": "2026-12-17T01:45:45.874Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-6027 latency_ms=164", "trace_id": "a1c04d93d9fc"}
+{"ts": "2026-12-17T01:45:52.765Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-3546", "trace_id": "efa2738daa54"}
+{"ts": "2026-12-17T01:45:58.744Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "slow upstream response from user-db latency_ms=967", "trace_id": "253e9396cd67"}
+{"ts": "2026-12-17T01:46:02.596Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "9215fc9e135d"}
+{"ts": "2026-12-17T01:46:06.808Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "bd4204966428"}
+{"ts": "2026-12-17T01:46:10.751Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-4076 latency_ms=109", "trace_id": "ec181c3fe915"}
+{"ts": "2026-12-17T01:46:15.908Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=69", "trace_id": "ae4ccadf4b9a"}
+{"ts": "2026-12-17T01:46:19.114Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=111", "trace_id": "6dc4efa078b2"}
+{"ts": "2026-12-17T01:46:23.343Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-7818", "trace_id": "c6a95921f879"}
+{"ts": "2026-12-17T01:46:30.105Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=171", "trace_id": "8f7a856dd1e3"}
+{"ts": "2026-12-17T01:46:36.979Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "edf74f7237b4"}
+{"ts": "2026-12-17T01:46:41.025Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "6b499b973a0e"}
+{"ts": "2026-12-17T01:46:47.248Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=94", "trace_id": "5b586c38045f"}
+{"ts": "2026-12-17T01:46:51.130Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-4117", "trace_id": "dd00398453be"}
+{"ts": "2026-12-17T01:46:54.624Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "fc7eb756dd5c"}
+{"ts": "2026-12-17T01:46:57.486Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-1827", "trace_id": "95120e246de4"}
+{"ts": "2026-12-17T01:47:03.180Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "e9ca1ac23f87"}
+{"ts": "2026-12-17T01:47:08.042Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "72cee762e7c3"}
+{"ts": "2026-12-17T01:47:10.566Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=59", "trace_id": "22a02ac25f7d"}
+{"ts": "2026-12-17T01:47:17.312Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-8090 latency_ms=104", "trace_id": "1d442328d0e2"}
+{"ts": "2026-12-17T01:47:22.316Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-6844 latency_ms=50", "trace_id": "fab74d9777b3"}
+{"ts": "2026-12-17T01:47:26.437Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=120", "trace_id": "c09fa7541bee"}
+{"ts": "2026-12-17T01:47:31.835Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "d2989b5d89ba"}
+{"ts": "2026-12-17T01:47:35.919Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=153", "trace_id": "9791126f82fa"}
+{"ts": "2026-12-17T01:47:42.467Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-7490 latency_ms=93", "trace_id": "3bde245b982a"}
+{"ts": "2026-12-17T01:47:48.687Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "f960591f907f"}
+{"ts": "2026-12-17T01:47:54.177Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-2903", "trace_id": "d082a4d9cb81"}
+{"ts": "2026-12-17T01:47:57.946Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "bf6c3b415339"}
+{"ts": "2026-12-17T01:48:04.746Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=141", "trace_id": "80234d8412c3"}
+{"ts": "2026-12-17T01:48:10.926Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "752f6d4ef823"}
+{"ts": "2026-12-17T01:48:13.675Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=68", "trace_id": "ab9e119552a1"}
+{"ts": "2026-12-17T01:48:18.644Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=163", "trace_id": "5e9d83457c41"}
+{"ts": "2026-12-17T01:48:24.095Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "57261036073f"}
+{"ts": "2026-12-17T01:48:29.450Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "dd0ee84054ea"}
+{"ts": "2026-12-17T01:48:33.150Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "843d88263cd2"}
+{"ts": "2026-12-17T01:48:36.570Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=166", "trace_id": "506764134c05"}
+{"ts": "2026-12-17T01:48:41.221Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-3530", "trace_id": "d213cb55fe28"}
+{"ts": "2026-12-17T01:48:46.676Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=43", "trace_id": "6631d7ebf79d"}
+{"ts": "2026-12-17T01:48:52.345Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=85", "trace_id": "f238c9d058c7"}
+{"ts": "2026-12-17T01:48:56.106Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=61", "trace_id": "3fa2dc495f2b"}
+{"ts": "2026-12-17T01:49:00.316Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "2a1d85a62f1b"}
+{"ts": "2026-12-17T01:49:03.788Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-7707", "trace_id": "dd557491aac3"}
+{"ts": "2026-12-17T01:49:06.459Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-9236", "trace_id": "0b6390572f0d"}
+{"ts": "2026-12-17T01:49:09.288Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-2757", "trace_id": "43059db3b9cf"}
+{"ts": "2026-12-17T01:49:11.802Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "ff5b6e04be1f"}
+{"ts": "2026-12-17T01:49:15.037Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=66", "trace_id": "a021649fd2d2"}
+{"ts": "2026-12-17T01:49:18.776Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "655ab7e60684"}
+{"ts": "2026-12-17T01:49:25.008Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "3ddfda4a534e"}
+{"ts": "2026-12-17T01:49:28.957Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=98", "trace_id": "3eb93b305823"}
+{"ts": "2026-12-17T01:49:35.102Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=155", "trace_id": "87f3caf8dc6b"}
+{"ts": "2026-12-17T01:49:40.219Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-4581 latency_ms=41", "trace_id": "31a5cff4b407"}
+{"ts": "2026-12-17T01:49:44.241Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-3674 latency_ms=36", "trace_id": "12df16491f47"}
+{"ts": "2026-12-17T01:49:47.492Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "d6f13ee8bc12"}
+{"ts": "2026-12-17T01:49:50.303Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "9fe3d383aad8"}
+{"ts": "2026-12-17T01:49:56.802Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-6431", "trace_id": "b6feb82862e6"}
+{"ts": "2026-12-17T01:50:00.597Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=144", "trace_id": "c74985ad1ad8"}
+{"ts": "2026-12-17T01:50:04.355Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "b58eb40274b9"}
+{"ts": "2026-12-17T01:50:10.947Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "ae26ac354ab9"}
+{"ts": "2026-12-17T01:50:16.798Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=32", "trace_id": "63f9770de87e"}
+{"ts": "2026-12-17T01:50:21.881Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "9158329ba602"}
+{"ts": "2026-12-17T01:50:28.318Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "ccf96dc84195"}
+{"ts": "2026-12-17T01:50:31.908Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "retrying audit-log publish attempt=2", "trace_id": "76ad26dcc756"}
+{"ts": "2026-12-17T01:50:38.074Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-1483 latency_ms=146", "trace_id": "66a1c05f7a1a"}
+{"ts": "2026-12-17T01:50:41.468Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "9e546e9a7061"}
+{"ts": "2026-12-17T01:50:46.153Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "149cab30ab36"}
+{"ts": "2026-12-17T01:50:53.045Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=58", "trace_id": "b4de5d686f55"}
+{"ts": "2026-12-17T01:50:57.819Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=124", "trace_id": "6066ebc23743"}
+{"ts": "2026-12-17T01:51:01.097Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=175", "trace_id": "728be5d82302"}
+{"ts": "2026-12-17T01:51:04.510Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "531451f68d45"}
+{"ts": "2026-12-17T01:51:08.434Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "4860cf62f894"}
+{"ts": "2026-12-17T01:51:13.405Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "e0713de3bf78"}
+{"ts": "2026-12-17T01:51:16.294Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=87", "trace_id": "cfd712540c58"}
+{"ts": "2026-12-17T01:51:20.402Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=115", "trace_id": "765b80975180"}
+{"ts": "2026-12-17T01:51:25.311Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=140", "trace_id": "4743cc1f0ad7"}
+{"ts": "2026-12-17T01:51:29.142Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "20bb5fa87473"}
+{"ts": "2026-12-17T01:51:34.133Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "a33f5e65c8f6"}
+{"ts": "2026-12-17T01:51:37.228Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-6132", "trace_id": "89a989e0a469"}
+{"ts": "2026-12-17T01:51:42.136Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-5391", "trace_id": "437b04b472fe"}
+{"ts": "2026-12-17T01:51:47.595Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=112", "trace_id": "770e481857c9"}
+{"ts": "2026-12-17T01:51:53.716Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=112", "trace_id": "8c9b2f282ada"}
+{"ts": "2026-12-17T01:51:56.410Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-2799", "trace_id": "3bda62aa0f62"}
+{"ts": "2026-12-17T01:52:01.981Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "9ae2f02311cb"}
+{"ts": "2026-12-17T01:52:05.019Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=26", "trace_id": "617001efabb8"}
+{"ts": "2026-12-17T01:52:11.162Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=161", "trace_id": "e5123adcbb0c"}
+{"ts": "2026-12-17T01:52:14.173Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-1873", "trace_id": "8e21a478a1c9"}
+{"ts": "2026-12-17T01:52:19.771Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-1046 latency_ms=26", "trace_id": "432932aeb271"}
+{"ts": "2026-12-17T01:52:25.884Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "73c5fd070d9e"}
+{"ts": "2026-12-17T01:52:32.416Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=86", "trace_id": "f5c74282d132"}
+{"ts": "2026-12-17T01:52:37.840Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-8405", "trace_id": "0605e2767f6b"}
+{"ts": "2026-12-17T01:52:43.491Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-2134", "trace_id": "453219d7f0d9"}
+{"ts": "2026-12-17T01:52:48.221Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "510bf36dfb77"}
+{"ts": "2026-12-17T01:52:53.482Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-6697 latency_ms=78", "trace_id": "ceee961064be"}
+{"ts": "2026-12-17T01:52:59.971Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-5660", "trace_id": "6d5b0eb32e46"}
+{"ts": "2026-12-17T01:53:03.690Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=180", "trace_id": "d3175e57fb4b"}
+{"ts": "2026-12-17T01:53:07.446Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "2c7dacf5ebb0"}
+{"ts": "2026-12-17T01:53:13.802Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "3fe6d6fdba60"}
+{"ts": "2026-12-17T01:53:20.205Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "4aff6cb5d567"}
+{"ts": "2026-12-17T01:53:23.141Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-6153 latency_ms=26", "trace_id": "f5c09c571243"}
+{"ts": "2026-12-17T01:53:29.140Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-7989", "trace_id": "5022e673b1c7"}
+{"ts": "2026-12-17T01:53:32.980Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-4397", "trace_id": "af4866e46ec2"}
+{"ts": "2026-12-17T01:53:39.953Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=118", "trace_id": "5eb7bb820edf"}
+{"ts": "2026-12-17T01:53:46.300Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-2806", "trace_id": "bf5eb210788a"}
+{"ts": "2026-12-17T01:53:52.801Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-2521 latency_ms=66", "trace_id": "88e1aac387a7"}
+{"ts": "2026-12-17T01:53:58.716Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "3b50eb5b701e"}
+{"ts": "2026-12-17T01:54:05.019Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "bf97dd6e21f8"}
+{"ts": "2026-12-17T01:54:10.300Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "03b6abfced9f"}
+{"ts": "2026-12-17T01:54:14.202Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "edd464003973"}
+{"ts": "2026-12-17T01:54:18.820Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "86fa9b48b920"}
+{"ts": "2026-12-17T01:54:23.386Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "a4081e3239cc"}
+{"ts": "2026-12-17T01:54:29.407Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-9253 latency_ms=121", "trace_id": "70e9dd407c84"}
+{"ts": "2026-12-17T01:54:32.984Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-3053", "trace_id": "d3b0a0d39c9c"}
+{"ts": "2026-12-17T01:54:39.610Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-1893", "trace_id": "ea2b2710d3d4"}
+{"ts": "2026-12-17T01:54:46.557Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "f5f70bdd91e8"}
+{"ts": "2026-12-17T01:54:53.035Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "3887b47c5051"}
+{"ts": "2026-12-17T01:54:59.817Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-2386 latency_ms=20", "trace_id": "25ec73179f95"}
+{"ts": "2026-12-17T01:55:05.749Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-2060 latency_ms=66", "trace_id": "570493ec004a"}
+{"ts": "2026-12-17T01:55:09.915Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-8762 latency_ms=154", "trace_id": "24560aa97ce5"}
+{"ts": "2026-12-17T01:55:16.436Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-8401", "trace_id": "b6a0c085ffbf"}
+{"ts": "2026-12-17T01:55:20.579Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "retrying audit-log publish attempt=2", "trace_id": "d7165e5a2093"}
+{"ts": "2026-12-17T01:55:25.672Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "6b517be98048"}
+{"ts": "2026-12-17T01:55:30.442Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=110", "trace_id": "e787080a76e2"}
+{"ts": "2026-12-17T01:55:37.169Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "slow upstream response from user-db latency_ms=994", "trace_id": "8ea083613da4"}
+{"ts": "2026-12-17T01:55:41.109Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-4426", "trace_id": "c35f985cb370"}
+{"ts": "2026-12-17T01:55:45.583Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "b56c3ebc0060"}
+{"ts": "2026-12-17T01:55:52.344Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "9101d3f5151b"}
+{"ts": "2026-12-17T01:55:55.991Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=119", "trace_id": "6d3772aed8d7"}
+{"ts": "2026-12-17T01:55:59.196Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "8d32261b0034"}
+{"ts": "2026-12-17T01:56:05.882Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-3903 latency_ms=130", "trace_id": "6f64e2d88c68"}
+{"ts": "2026-12-17T01:56:09.248Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "retrying audit-log publish attempt=2", "trace_id": "a207d9e57532"}
+{"ts": "2026-12-17T01:56:12.768Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=57", "trace_id": "3f93187e95d8"}
+{"ts": "2026-12-17T01:56:16.873Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-1206 latency_ms=81", "trace_id": "f62728df51d9"}
+{"ts": "2026-12-17T01:56:20.196Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "d6f30dff9bdc"}
+{"ts": "2026-12-17T01:56:27.086Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=55", "trace_id": "c3b0604163b8"}
+{"ts": "2026-12-17T01:56:29.903Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-6991 latency_ms=168", "trace_id": "5e3051d3f293"}
+{"ts": "2026-12-17T01:56:32.944Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-6927 latency_ms=35", "trace_id": "021aad059d4c"}
+{"ts": "2026-12-17T01:56:39.156Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=142", "trace_id": "aaf70d8026f8"}
+{"ts": "2026-12-17T01:56:46.059Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-8227", "trace_id": "2a786cd626eb"}
+{"ts": "2026-12-17T01:56:48.853Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-6206 latency_ms=180", "trace_id": "f0158e12441a"}
+{"ts": "2026-12-17T01:56:51.656Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=107", "trace_id": "1d1cd2e0f0f6"}
+{"ts": "2026-12-17T01:56:57.288Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=72", "trace_id": "4b2b5bd56501"}
+{"ts": "2026-12-17T01:57:00.046Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "slow upstream response from user-db latency_ms=1006", "trace_id": "a55d9cb5479d"}
+{"ts": "2026-12-17T01:57:05.217Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "retrying audit-log publish attempt=2", "trace_id": "34e52bb75722"}
+{"ts": "2026-12-17T01:57:10.095Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "e0efc17fbc83"}
+{"ts": "2026-12-17T01:57:12.645Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "d33a36df1488"}
+{"ts": "2026-12-17T01:57:18.869Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=160", "trace_id": "5ceaaa538c1d"}
+{"ts": "2026-12-17T01:57:22.826Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=60", "trace_id": "6aa8ddf7a51b"}
+{"ts": "2026-12-17T01:57:27.605Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "2c78c8f9eb0a"}
+{"ts": "2026-12-17T01:57:34.565Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=43", "trace_id": "9c0229ffb7c1"}
+{"ts": "2026-12-17T01:57:38.822Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-3665 latency_ms=108", "trace_id": "911c0cd6e18b"}
+{"ts": "2026-12-17T01:57:41.894Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "059baff07435"}
+{"ts": "2026-12-17T01:57:48.671Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-8723 latency_ms=82", "trace_id": "0715cd9984ba"}
+{"ts": "2026-12-17T01:57:55.406Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "eae105d7888f"}
+{"ts": "2026-12-17T01:57:59.550Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=41", "trace_id": "9e2cff97aab3"}
+{"ts": "2026-12-17T01:58:00.000Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "key-rotator: rotation complete, published kid=k-2026-12b to JWKS endpoint", "trace_id": "4aa9e0194419"}
+{"ts": "2026-12-17T01:58:03.805Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "fb35cd88b0e6"}
+{"ts": "2026-12-17T01:58:06.778Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-8697 latency_ms=89", "trace_id": "a4e9c9e8372d"}
+{"ts": "2026-12-17T01:58:11.764Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=54", "trace_id": "a771b0722861"}
+{"ts": "2026-12-17T01:58:14.349Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=166", "trace_id": "e5c87b17ff7b"}
+{"ts": "2026-12-17T01:58:17.401Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "90bcc25aa1f7"}
+{"ts": "2026-12-17T01:58:21.647Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=166", "trace_id": "22c1328f0565"}
+{"ts": "2026-12-17T01:58:25.983Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=104", "trace_id": "ce5dfdc96e60"}
+{"ts": "2026-12-17T01:58:30.352Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "8eb843a2cbaa"}
+{"ts": "2026-12-17T01:58:35.947Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-7056 latency_ms=150", "trace_id": "0d915ca4b19a"}
+{"ts": "2026-12-17T01:58:42.294Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "8aa311cbf515"}
+{"ts": "2026-12-17T01:58:48.220Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "77b4256740c3"}
+{"ts": "2026-12-17T01:58:51.946Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "ad53b7db07dc"}
+{"ts": "2026-12-17T01:58:58.214Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-8299 latency_ms=139", "trace_id": "ff6de7e9b264"}
+{"ts": "2026-12-17T01:59:04.030Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-7612 latency_ms=84", "trace_id": "3045e3f6a2d3"}
+{"ts": "2026-12-17T01:59:08.241Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=25", "trace_id": "2317af15cd5e"}
+{"ts": "2026-12-17T01:59:12.679Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "3c430f432e16"}
+{"ts": "2026-12-17T01:59:16.466Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=60", "trace_id": "d65f9f0ce101"}
+{"ts": "2026-12-17T01:59:19.873Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-5147 latency_ms=97", "trace_id": "2cba9a656fc7"}
+{"ts": "2026-12-17T01:59:24.522Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "8296aa35ac5c"}
+{"ts": "2026-12-17T01:59:28.714Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=105", "trace_id": "49d108652b36"}
+{"ts": "2026-12-17T01:59:31.887Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=60", "trace_id": "b027202578ce"}
+{"ts": "2026-12-17T01:59:36.841Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=20", "trace_id": "2757a5d14c31"}
+{"ts": "2026-12-17T01:59:41.160Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-8454 latency_ms=30", "trace_id": "58c3f457eb33"}
+{"ts": "2026-12-17T01:59:44.542Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=91", "trace_id": "f79b03df3046"}
+{"ts": "2026-12-17T01:59:49.652Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=37", "trace_id": "4994d72b2c1b"}
+{"ts": "2026-12-17T01:59:52.388Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "5ee94b6491fe"}
+{"ts": "2026-12-17T01:59:54.906Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "ddec651c653c"}
+{"ts": "2026-12-17T01:59:58.572Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=113", "trace_id": "055d7769ad71"}
+{"ts": "2026-12-17T02:00:04.440Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "de4eb1e49ec3"}
+{"ts": "2026-12-17T02:00:08.523Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=140", "trace_id": "83433958f8a6"}
+{"ts": "2026-12-17T02:00:15.427Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "9eb43184e4c6"}
+{"ts": "2026-12-17T02:00:18.381Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=115", "trace_id": "d12cfe1e0067"}
+{"ts": "2026-12-17T02:00:21.199Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "064c41ed1b6a"}
+{"ts": "2026-12-17T02:00:28.124Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "slow upstream response from user-db latency_ms=873", "trace_id": "0e8b76c7f5c4"}
+{"ts": "2026-12-17T02:00:31.907Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-4642", "trace_id": "410dc58bdcea"}
+{"ts": "2026-12-17T02:00:37.430Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=137", "trace_id": "35d40c27c5a1"}
+{"ts": "2026-12-17T02:00:43.167Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "49765312de96"}
+{"ts": "2026-12-17T02:00:49.835Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "2f99d061c051"}
+{"ts": "2026-12-17T02:00:55.484Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-2707 latency_ms=60", "trace_id": "e1d041ee42b6"}
+{"ts": "2026-12-17T02:00:59.022Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-8704 latency_ms=81", "trace_id": "d4ae13fa68b4"}
+{"ts": "2026-12-17T02:01:03.185Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=22", "trace_id": "607d659cefc6"}
+{"ts": "2026-12-17T02:01:09.615Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-1715 latency_ms=151", "trace_id": "df4d76ebdd52"}
+{"ts": "2026-12-17T02:01:15.431Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-5725 latency_ms=62", "trace_id": "4b3ff1f5ac67"}
+{"ts": "2026-12-17T02:01:19.327Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=63", "trace_id": "8b5d5c24ad69"}
+{"ts": "2026-12-17T02:01:24.708Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-7800", "trace_id": "b95bc60ccd0a"}
+{"ts": "2026-12-17T02:01:27.828Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=49", "trace_id": "3cf36453c364"}
+{"ts": "2026-12-17T02:01:31.828Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-2351 latency_ms=59", "trace_id": "bbb9e6765a91"}
+{"ts": "2026-12-17T02:01:35.492Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "0dce2dcb5f13"}
+{"ts": "2026-12-17T02:01:38.684Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-4221 latency_ms=102", "trace_id": "9a2ff60c4098"}
+{"ts": "2026-12-17T02:01:41.249Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=32", "trace_id": "d68da816271f"}
+{"ts": "2026-12-17T02:01:46.164Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-3503 latency_ms=109", "trace_id": "2c4d306a995f"}
+{"ts": "2026-12-17T02:01:49.475Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-5353", "trace_id": "f6080c61b02b"}
+{"ts": "2026-12-17T02:01:54.387Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-2936", "trace_id": "7160175618aa"}
+{"ts": "2026-12-17T02:01:58.869Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=22", "trace_id": "98089314f354"}
+{"ts": "2026-12-17T02:02:03.476Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "slow upstream response from user-db latency_ms=1028", "trace_id": "965705c4cbc2"}
+{"ts": "2026-12-17T02:02:08.915Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "31bc27e72fcc"}
+{"ts": "2026-12-17T02:02:12.950Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "64c19795012c"}
+{"ts": "2026-12-17T02:02:16.244Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "3a83021c418a"}
+{"ts": "2026-12-17T02:02:22.117Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-6404 latency_ms=116", "trace_id": "decf8d0e9d43"}
+{"ts": "2026-12-17T02:02:25.465Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-8279", "trace_id": "1f8bcaaf0ace"}
+{"ts": "2026-12-17T02:02:30.768Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=87", "trace_id": "0628ea30f22e"}
+{"ts": "2026-12-17T02:02:37.285Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=140", "trace_id": "3d4f637592e0"}
+{"ts": "2026-12-17T02:02:40.176Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=43", "trace_id": "e6ee528a66ac"}
+{"ts": "2026-12-17T02:02:43.688Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=160", "trace_id": "478a7a327e41"}
+{"ts": "2026-12-17T02:02:50.317Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-2771", "trace_id": "9fd849b41a04"}
+{"ts": "2026-12-17T02:02:53.033Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-1870", "trace_id": "d13e40c625eb"}
+{"ts": "2026-12-17T02:02:59.630Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-1733", "trace_id": "f806a5937341"}
+{"ts": "2026-12-17T02:03:04.139Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-8488 latency_ms=155", "trace_id": "a32f6c6ec557"}
+{"ts": "2026-12-17T02:03:09.752Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "b09b186f3b62"}
+{"ts": "2026-12-17T02:03:13.718Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-6587", "trace_id": "634b6885eef2"}
+{"ts": "2026-12-17T02:03:18.389Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-9381 latency_ms=73", "trace_id": "fdd25dc6ac4e"}
+{"ts": "2026-12-17T02:03:24.921Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-8171 latency_ms=169", "trace_id": "4050096c1505"}
+{"ts": "2026-12-17T02:03:29.829Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-6809", "trace_id": "6279b2ee16a4"}
+{"ts": "2026-12-17T02:03:36.829Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-7213", "trace_id": "e7b4a426d94e"}
+{"ts": "2026-12-17T02:03:41.455Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=94", "trace_id": "794a72bb4fb2"}
+{"ts": "2026-12-17T02:03:47.565Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=53", "trace_id": "031c104a9566"}
+{"ts": "2026-12-17T02:03:52.936Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "c3338149dd42"}
+{"ts": "2026-12-17T02:03:58.386Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "483817afd4f7"}
+{"ts": "2026-12-17T02:04:05.209Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "92b512b21b3e"}
+{"ts": "2026-12-17T02:04:10.091Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "b6eb5db1b0de"}
+{"ts": "2026-12-17T02:04:15.407Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "6e66fee55d29"}
+{"ts": "2026-12-17T02:04:20.221Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "ec6a49c9a61c"}
+{"ts": "2026-12-17T02:04:25.048Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-4109", "trace_id": "6f8d5ed6efcd"}
+{"ts": "2026-12-17T02:04:28.913Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "fa84ce5a2517"}
+{"ts": "2026-12-17T02:04:35.302Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=27", "trace_id": "88928d61081e"}
+{"ts": "2026-12-17T02:04:41.148Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=22", "trace_id": "396ccc5bd585"}
+{"ts": "2026-12-17T02:04:46.863Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=172", "trace_id": "3a9c1fc8dd00"}
+{"ts": "2026-12-17T02:04:51.499Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-9320 latency_ms=32", "trace_id": "c7b49c5a0916"}
+{"ts": "2026-12-17T02:04:55.677Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-4081 latency_ms=146", "trace_id": "271167450b11"}
+{"ts": "2026-12-17T02:05:02.586Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=101", "trace_id": "29cc18952804"}
+{"ts": "2026-12-17T02:05:07.125Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-3900", "trace_id": "73b25fc3231b"}
+{"ts": "2026-12-17T02:05:13.686Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=115", "trace_id": "9fb92a3d993c"}
+{"ts": "2026-12-17T02:05:19.856Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-2565 latency_ms=179", "trace_id": "74f8d6edd9c2"}
+{"ts": "2026-12-17T02:05:24.072Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-4550", "trace_id": "a0fe8fb32f8d"}
+{"ts": "2026-12-17T02:05:28.199Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "705ee9ccdfe5"}
+{"ts": "2026-12-17T02:05:32.095Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "a76fe989dc18"}
+{"ts": "2026-12-17T02:05:38.037Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "c0f9172ded83"}
+{"ts": "2026-12-17T02:05:44.333Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "2a3c7eb12f24"}
+{"ts": "2026-12-17T02:05:50.807Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "ea095dd3c9a7"}
+{"ts": "2026-12-17T02:05:55.734Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-1764 latency_ms=132", "trace_id": "a6f245533b2d"}
+{"ts": "2026-12-17T02:05:58.828Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "slow upstream response from user-db latency_ms=948", "trace_id": "b432fbc7b65c"}
+{"ts": "2026-12-17T02:06:05.451Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=133", "trace_id": "c1b6dec9807b"}
+{"ts": "2026-12-17T02:06:11.771Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "7b4e2c6e2b78"}
+{"ts": "2026-12-17T02:06:17.789Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "314394ef9f31"}
+{"ts": "2026-12-17T02:06:23.467Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=65", "trace_id": "f5eaed86ee34"}
+{"ts": "2026-12-17T02:06:27.884Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=54", "trace_id": "580cf6e71fc5"}
+{"ts": "2026-12-17T02:06:33.919Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=62", "trace_id": "c08501439305"}
+{"ts": "2026-12-17T02:06:38.482Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=54", "trace_id": "e85ea35863d3"}
+{"ts": "2026-12-17T02:06:45.246Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=168", "trace_id": "7f5f4246d11c"}
+{"ts": "2026-12-17T02:06:51.383Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-8167 latency_ms=126", "trace_id": "5e1c23327ee9"}
+{"ts": "2026-12-17T02:06:56.066Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-4653 latency_ms=101", "trace_id": "3bba414b8d0a"}
+{"ts": "2026-12-17T02:07:00.974Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "91c66ae30474"}
+{"ts": "2026-12-17T02:07:04.463Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=177", "trace_id": "c5c04ced91fb"}
+{"ts": "2026-12-17T02:07:10.759Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "29909d820c90"}
+{"ts": "2026-12-17T02:07:15.494Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-3449", "trace_id": "c9bccbe181ec"}
+{"ts": "2026-12-17T02:07:18.899Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-3272 latency_ms=159", "trace_id": "c08ed1eeea94"}
+{"ts": "2026-12-17T02:07:24.429Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "9510551a0d49"}
+{"ts": "2026-12-17T02:07:27.163Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=163", "trace_id": "0d7aee817638"}
+{"ts": "2026-12-17T02:07:33.230Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "468a650d8a64"}
+{"ts": "2026-12-17T02:07:40.058Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "341f2cd2df4d"}
+{"ts": "2026-12-17T02:07:46.612Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-5412 latency_ms=82", "trace_id": "43edef61d6d6"}
+{"ts": "2026-12-17T02:07:52.537Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-5809 latency_ms=132", "trace_id": "381f1d8c63e6"}
+{"ts": "2026-12-17T02:07:57.344Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=101", "trace_id": "23dcb7edcd77"}
+{"ts": "2026-12-17T02:08:03.447Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "3722c2942390"}
+{"ts": "2026-12-17T02:08:08.897Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "8c7bca672445"}
+{"ts": "2026-12-17T02:08:15.479Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "e1eac3f5562e"}
+{"ts": "2026-12-17T02:08:21.777Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "aeaedef21ba3"}
+{"ts": "2026-12-17T02:08:26.204Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=46", "trace_id": "3dbedf63fa64"}
+{"ts": "2026-12-17T02:08:30.939Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-1386", "trace_id": "cce16e5ccf82"}
+{"ts": "2026-12-17T02:08:35.299Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=78", "trace_id": "bbf901469c92"}
+{"ts": "2026-12-17T02:08:40.462Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "04aabb953b0a"}
+{"ts": "2026-12-17T02:08:43.541Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "41e0bd2422e4"}
+{"ts": "2026-12-17T02:08:46.593Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=136", "trace_id": "665a5a25f364"}
+{"ts": "2026-12-17T02:08:52.272Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-5811", "trace_id": "c961f4ccde8d"}
+{"ts": "2026-12-17T02:08:59.169Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "slow upstream response from user-db latency_ms=1389", "trace_id": "cef412de446e"}
+{"ts": "2026-12-17T02:09:04.996Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=96", "trace_id": "2a1813bfc2b3"}
+{"ts": "2026-12-17T02:09:10.288Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=38", "trace_id": "cbcbcb6aa2eb"}
+{"ts": "2026-12-17T02:09:14.827Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "016d5a98f2a9"}
+{"ts": "2026-12-17T02:09:21.658Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-9644 latency_ms=43", "trace_id": "8e3c95508f1f"}
+{"ts": "2026-12-17T02:09:24.211Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "1604445acb2d"}
+{"ts": "2026-12-17T02:09:28.442Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-2052", "trace_id": "6406c502770f"}
+{"ts": "2026-12-17T02:09:34.439Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-4491 latency_ms=132", "trace_id": "2740b75e0f85"}
+{"ts": "2026-12-17T02:09:38.744Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "ecb30f6860bb"}
+{"ts": "2026-12-17T02:09:43.924Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=122", "trace_id": "51a2245aa286"}
+{"ts": "2026-12-17T02:09:47.076Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-8660 latency_ms=39", "trace_id": "9fe25a42f558"}
+{"ts": "2026-12-17T02:09:51.088Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12a client_id=web-portal exp=3600", "trace_id": "cdd9f1574cb0"}
+{"ts": "2026-12-17T02:09:56.740Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "673ad44e928f"}
+{"ts": "2026-12-17T02:10:00.854Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-4784 latency_ms=149", "trace_id": "fad91f836f4d"}
+{"ts": "2026-12-17T02:10:04.183Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "e2ce84230524"}
+{"ts": "2026-12-17T02:10:04.220Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=57", "trace_id": "a85e7845bcc0"}
+{"ts": "2026-12-17T02:10:07.517Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-6930", "trace_id": "cacc610da085"}
+{"ts": "2026-12-17T02:10:10.528Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "c8eda63e6082"}
+{"ts": "2026-12-17T02:10:10.551Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=148", "trace_id": "a9cc5868d7da"}
+{"ts": "2026-12-17T02:10:13.293Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "7a1f0e17a82a"}
+{"ts": "2026-12-17T02:10:13.310Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=174", "trace_id": "00775db0b131"}
+{"ts": "2026-12-17T02:10:17.874Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=63", "trace_id": "d0b3a87a5cba"}
+{"ts": "2026-12-17T02:10:22.950Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-1049 latency_ms=51", "trace_id": "ee48ac49dbc4"}
+{"ts": "2026-12-17T02:10:25.915Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "1fccc1b432e0"}
+{"ts": "2026-12-17T02:10:32.862Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=148", "trace_id": "f800c2ba789e"}
+{"ts": "2026-12-17T02:10:38.937Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "cea4705dcc58"}
+{"ts": "2026-12-17T02:10:44.291Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "9d8c49628e67"}
+{"ts": "2026-12-17T02:10:44.324Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=180", "trace_id": "0fd4c3297ce3"}
+{"ts": "2026-12-17T02:10:49.643Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "a2ca54660d57"}
+{"ts": "2026-12-17T02:10:49.680Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=49", "trace_id": "8c72e1fd6701"}
+{"ts": "2026-12-17T02:10:54.355Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-5244", "trace_id": "270618b5c935"}
+{"ts": "2026-12-17T02:10:59.527Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "15af64c83552"}
+{"ts": "2026-12-17T02:10:59.542Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=128", "trace_id": "f20c769b3855"}
+{"ts": "2026-12-17T02:11:05.210Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "e9aa48196c57"}
+{"ts": "2026-12-17T02:11:10.737Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "d5e5b6a777d6"}
+{"ts": "2026-12-17T02:11:10.742Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=76", "trace_id": "e44645027fbd"}
+{"ts": "2026-12-17T02:11:14.904Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "a8e5f7c18ce3"}
+{"ts": "2026-12-17T02:11:14.931Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=39", "trace_id": "161e5dc26534"}
+{"ts": "2026-12-17T02:11:18.020Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "186bbaef6278"}
+{"ts": "2026-12-17T02:11:18.054Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=51", "trace_id": "b34afe0fdc3c"}
+{"ts": "2026-12-17T02:11:25.010Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-8349", "trace_id": "94cb1161e0e4"}
+{"ts": "2026-12-17T02:11:28.036Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "d71aec7556f1"}
+{"ts": "2026-12-17T02:11:32.919Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-5417 latency_ms=31", "trace_id": "056111f7f7f9"}
+{"ts": "2026-12-17T02:11:39.548Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "88833756f11b"}
+{"ts": "2026-12-17T02:11:45.385Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "32b55789a262"}
+{"ts": "2026-12-17T02:11:51.518Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "3ecfd7f94d4f"}
+{"ts": "2026-12-17T02:11:51.544Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=67", "trace_id": "ccd5112c93a3"}
+{"ts": "2026-12-17T02:11:56.681Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-9995 latency_ms=115", "trace_id": "84a1dabe366a"}
+{"ts": "2026-12-17T02:11:59.215Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "07f12248f2d3"}
+{"ts": "2026-12-17T02:11:59.225Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=89", "trace_id": "4c97b9ef07f1"}
+{"ts": "2026-12-17T02:12:05.320Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=50", "trace_id": "6fd1bc45b40e"}
+{"ts": "2026-12-17T02:12:10.681Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-3973", "trace_id": "dbbf618a727c"}
+{"ts": "2026-12-17T02:12:15.720Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "b920c967ee8d"}
+{"ts": "2026-12-17T02:12:15.747Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=156", "trace_id": "0f9f616d7171"}
+{"ts": "2026-12-17T02:12:18.354Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "69820ebcaa4f"}
+{"ts": "2026-12-17T02:12:18.371Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=174", "trace_id": "c9f52352efb9"}
+{"ts": "2026-12-17T02:12:25.113Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-6220 latency_ms=155", "trace_id": "2d9eef85977b"}
+{"ts": "2026-12-17T02:12:29.588Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=167", "trace_id": "4366da287f5a"}
+{"ts": "2026-12-17T02:12:35.076Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "94d7e7ec310a"}
+{"ts": "2026-12-17T02:12:40.261Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "602b80f2f536"}
+{"ts": "2026-12-17T02:12:40.288Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=43", "trace_id": "8f716bdbe960"}
+{"ts": "2026-12-17T02:12:45.052Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "6a919d48ae8a"}
+{"ts": "2026-12-17T02:12:45.079Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=112", "trace_id": "21ca0c72fe71"}
+{"ts": "2026-12-17T02:12:48.793Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-3865", "trace_id": "568be850ea41"}
+{"ts": "2026-12-17T02:12:54.346Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "8bc4c99e246a"}
+{"ts": "2026-12-17T02:12:54.373Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=91", "trace_id": "647874a5c4f0"}
+{"ts": "2026-12-17T02:13:00.211Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "3a962b3d79aa"}
+{"ts": "2026-12-17T02:13:00.250Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=120", "trace_id": "a85ff831b204"}
+{"ts": "2026-12-17T02:13:05.656Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-5858 latency_ms=114", "trace_id": "acd5b77e1aeb"}
+{"ts": "2026-12-17T02:13:09.871Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-4406 latency_ms=143", "trace_id": "8dc13ef4f8fc"}
+{"ts": "2026-12-17T02:13:16.375Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "8bc9263a770d"}
+{"ts": "2026-12-17T02:13:16.386Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=107", "trace_id": "410447995155"}
+{"ts": "2026-12-17T02:13:20.039Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=34", "trace_id": "48c27f1429f0"}
+{"ts": "2026-12-17T02:13:24.995Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "f2cc90f02107"}
+{"ts": "2026-12-17T02:13:25.013Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=88", "trace_id": "797748aca0a6"}
+{"ts": "2026-12-17T02:13:31.705Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=24", "trace_id": "465a11099206"}
+{"ts": "2026-12-17T02:13:37.316Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "243cb8de7309"}
+{"ts": "2026-12-17T02:13:37.322Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=176", "trace_id": "08a693be4695"}
+{"ts": "2026-12-17T02:13:41.730Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "775ab34c3975"}
+{"ts": "2026-12-17T02:13:41.760Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=39", "trace_id": "ef87982fc85f"}
+{"ts": "2026-12-17T02:13:44.915Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=132", "trace_id": "af91d2c7715d"}
+{"ts": "2026-12-17T02:13:49.308Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "slow upstream response from user-db latency_ms=1289", "trace_id": "57c0a44b4131"}
+{"ts": "2026-12-17T02:13:55.293Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "34377d8d6eb2"}
+{"ts": "2026-12-17T02:13:55.331Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=155", "trace_id": "607338933ce1"}
+{"ts": "2026-12-17T02:13:59.730Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=123", "trace_id": "045f5e14456c"}
+{"ts": "2026-12-17T02:14:03.220Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-3911", "trace_id": "0bf80d239791"}
+{"ts": "2026-12-17T02:14:08.880Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "a12cfc7ab8fb"}
+{"ts": "2026-12-17T02:14:08.894Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=83", "trace_id": "184cd9e160e2"}
+{"ts": "2026-12-17T02:14:12.837Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-7202 latency_ms=44", "trace_id": "718cb6211949"}
+{"ts": "2026-12-17T02:14:17.543Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=168", "trace_id": "620e376d227e"}
+{"ts": "2026-12-17T02:14:24.461Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "4ee4bd533dd8"}
+{"ts": "2026-12-17T02:14:24.482Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=144", "trace_id": "6773dafb4bc5"}
+{"ts": "2026-12-17T02:14:31.408Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-1976 latency_ms=148", "trace_id": "ab96712d74c6"}
+{"ts": "2026-12-17T02:14:38.072Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "815521c1745a"}
+{"ts": "2026-12-17T02:14:38.079Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=151", "trace_id": "5ab402d07a6f"}
+{"ts": "2026-12-17T02:14:42.892Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "bf2f2fb04363"}
+{"ts": "2026-12-17T02:14:42.901Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=141", "trace_id": "fcded027d072"}
+{"ts": "2026-12-17T02:14:45.477Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "04f70d59d655"}
+{"ts": "2026-12-17T02:14:50.833Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "3d7489f91720"}
+{"ts": "2026-12-17T02:14:50.850Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=79", "trace_id": "48a5a9021125"}
+{"ts": "2026-12-17T02:14:54.433Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-1866 latency_ms=48", "trace_id": "bdeca430e0d5"}
+{"ts": "2026-12-17T02:14:58.571Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "3ace11e50a7a"}
+{"ts": "2026-12-17T02:14:58.589Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=152", "trace_id": "ffc592f37c91"}
+{"ts": "2026-12-17T02:15:04.014Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "d0efc8f4212a"}
+{"ts": "2026-12-17T02:15:04.034Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=88", "trace_id": "3d54589f348f"}
+{"ts": "2026-12-17T02:15:10.241Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "2822599123ad"}
+{"ts": "2026-12-17T02:15:13.484Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-7764 latency_ms=58", "trace_id": "7d173cf126a1"}
+{"ts": "2026-12-17T02:15:17.591Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "5edf7fd9c57c"}
+{"ts": "2026-12-17T02:15:17.622Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=66", "trace_id": "e7cbfab812e4"}
+{"ts": "2026-12-17T02:15:20.472Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=155", "trace_id": "6dd6ea6f4f71"}
+{"ts": "2026-12-17T02:15:23.252Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "7fae82e2510e"}
+{"ts": "2026-12-17T02:15:23.267Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=99", "trace_id": "32d3e9b3589d"}
+{"ts": "2026-12-17T02:15:26.021Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=103", "trace_id": "2f32a3962d83"}
+{"ts": "2026-12-17T02:15:29.795Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=100", "trace_id": "74c0a934b372"}
+{"ts": "2026-12-17T02:15:33.070Z", "level": "DEBUG", "service": "login-api", "host": "login-api-1", "message": "session refreshed sid=s-9155", "trace_id": "5cd89061bd28"}
+{"ts": "2026-12-17T02:15:38.798Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "2ea69810b0fe"}
+{"ts": "2026-12-17T02:15:38.803Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=93", "trace_id": "c51ccd86a980"}
+{"ts": "2026-12-17T02:15:41.546Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=42", "trace_id": "0147546d9a89"}
+{"ts": "2026-12-17T02:15:46.027Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "deef15abce22"}
+{"ts": "2026-12-17T02:15:52.225Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "161d70f2852a"}
+{"ts": "2026-12-17T02:15:52.253Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=79", "trace_id": "f43157dff3ef"}
+{"ts": "2026-12-17T02:15:57.867Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "1863d04b355b"}
+{"ts": "2026-12-17T02:16:02.639Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-8160 latency_ms=34", "trace_id": "c3a96b34daa1"}
+{"ts": "2026-12-17T02:16:08.077Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "5add54209812"}
+{"ts": "2026-12-17T02:16:14.208Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-5825", "trace_id": "4ba7418ebb9a"}
+{"ts": "2026-12-17T02:16:16.952Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "0b58de3d7409"}
+{"ts": "2026-12-17T02:16:21.366Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "c8eacfee9ccd"}
+{"ts": "2026-12-17T02:16:21.388Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=152", "trace_id": "8eb5516fcb75"}
+{"ts": "2026-12-17T02:16:25.182Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "b565690f6eb1"}
+{"ts": "2026-12-17T02:16:25.213Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=132", "trace_id": "0e540e8ca611"}
+{"ts": "2026-12-17T02:16:30.955Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "cf09ae6cc476"}
+{"ts": "2026-12-17T02:16:30.965Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=85", "trace_id": "150caf043f22"}
+{"ts": "2026-12-17T02:16:33.643Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=46", "trace_id": "ee5863f2d98d"}
+{"ts": "2026-12-17T02:16:36.603Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "GET /userinfo 200 latency_ms=32", "trace_id": "9b288d94efe3"}
+{"ts": "2026-12-17T02:16:41.560Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "c1e0262514e3"}
+{"ts": "2026-12-17T02:16:41.593Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=61", "trace_id": "aa8f8a852dc8"}
+{"ts": "2026-12-17T02:16:45.461Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=145", "trace_id": "83c00d3a08c5"}
+{"ts": "2026-12-17T02:16:51.239Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "0b93f73c7fab"}
+{"ts": "2026-12-17T02:16:51.274Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=52", "trace_id": "1e7e0d87f5c2"}
+{"ts": "2026-12-17T02:16:54.033Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "7148d8b0fddb"}
+{"ts": "2026-12-17T02:16:54.071Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=170", "trace_id": "7d14abfca4b2"}
+{"ts": "2026-12-17T02:16:56.888Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "b569f8946770"}
+{"ts": "2026-12-17T02:16:56.902Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=70", "trace_id": "efa2d5fe3077"}
+{"ts": "2026-12-17T02:17:00.418Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "96a29921a875"}
+{"ts": "2026-12-17T02:17:05.378Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-5370 latency_ms=31", "trace_id": "c7080ecb6889"}
+{"ts": "2026-12-17T02:17:10.268Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "21d93e2ed825"}
+{"ts": "2026-12-17T02:17:13.364Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "87d6e740859c"}
+{"ts": "2026-12-17T02:17:13.397Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=82", "trace_id": "d7b2761a7b58"}
+{"ts": "2026-12-17T02:17:19.502Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-5496 latency_ms=157", "trace_id": "bf595ea1027a"}
+{"ts": "2026-12-17T02:17:26.215Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "db5691483703"}
+{"ts": "2026-12-17T02:17:26.240Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=48", "trace_id": "e7e107e4cc7e"}
+{"ts": "2026-12-17T02:17:29.848Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-3923 latency_ms=106", "trace_id": "7d4621bc3a59"}
+{"ts": "2026-12-17T02:17:32.476Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=159", "trace_id": "95b1f63ea99c"}
+{"ts": "2026-12-17T02:17:36.880Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "605628c305b6"}
+{"ts": "2026-12-17T02:17:36.911Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=97", "trace_id": "601db3955b24"}
+{"ts": "2026-12-17T02:17:43.324Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=56", "trace_id": "5fa49a247ab0"}
+{"ts": "2026-12-17T02:17:48.136Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /token 200 grant_type=refresh_token latency_ms=101", "trace_id": "80a6d60b566e"}
+{"ts": "2026-12-17T02:17:51.483Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "a9ec4ab912c5"}
+{"ts": "2026-12-17T02:17:51.489Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=37", "trace_id": "ac4ad4f9b5d2"}
+{"ts": "2026-12-17T02:17:56.458Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /login 200 user_id=u-3577 latency_ms=167", "trace_id": "5ee6f4f1320e"}
+{"ts": "2026-12-17T02:18:01.340Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "886acee98c5e"}
+{"ts": "2026-12-17T02:18:04.030Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "health check ok", "trace_id": "3da810d70ab3"}
+{"ts": "2026-12-17T02:18:10.364Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=82", "trace_id": "07d83c30179c"}
+{"ts": "2026-12-17T02:18:15.518Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-9339", "trace_id": "1c054176f302"}
+{"ts": "2026-12-17T02:18:21.519Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /token 200 grant_type=refresh_token latency_ms=102", "trace_id": "bb3087a38f52"}
+{"ts": "2026-12-17T02:18:27.296Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "e6e53a501a37"}
+{"ts": "2026-12-17T02:18:27.328Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=73", "trace_id": "58cf4365d464"}
+{"ts": "2026-12-17T02:18:31.941Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "76d139772481"}
+{"ts": "2026-12-17T02:18:37.908Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=65", "trace_id": "861876be18ba"}
+{"ts": "2026-12-17T02:18:42.151Z", "level": "DEBUG", "service": "login-api", "host": "login-api-2", "message": "session refreshed sid=s-3597", "trace_id": "6a679dc03695"}
+{"ts": "2026-12-17T02:18:45.920Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "health check ok", "trace_id": "edd066c11bb3"}
+{"ts": "2026-12-17T02:18:50.900Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "54a083bbbe18"}
+{"ts": "2026-12-17T02:18:50.927Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=166", "trace_id": "6ccf4754bb26"}
+{"ts": "2026-12-17T02:18:57.119Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-9183 latency_ms=43", "trace_id": "b50d362bbfc8"}
+{"ts": "2026-12-17T02:19:00.851Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "e029986d5d0a"}
+{"ts": "2026-12-17T02:19:00.876Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=40", "trace_id": "fcd5748216be"}
+{"ts": "2026-12-17T02:19:04.057Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=119", "trace_id": "645b05e13036"}
+{"ts": "2026-12-17T02:19:06.777Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "b0c009c8a860"}
+{"ts": "2026-12-17T02:19:13.204Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "071d3cc0af41"}
+{"ts": "2026-12-17T02:19:13.227Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=85", "trace_id": "1b38269953c9"}
+{"ts": "2026-12-17T02:19:17.199Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-1724", "trace_id": "b981257421ae"}
+{"ts": "2026-12-17T02:19:22.482Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-1700 latency_ms=58", "trace_id": "40244afc45cb"}
+{"ts": "2026-12-17T02:19:27.688Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "870dee128a4b"}
+{"ts": "2026-12-17T02:19:27.698Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=65", "trace_id": "9cf74191062b"}
+{"ts": "2026-12-17T02:19:31.959Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "a7f2d746483a"}
+{"ts": "2026-12-17T02:19:31.992Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=114", "trace_id": "de86c16fa1bd"}
+{"ts": "2026-12-17T02:19:35.981Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=174", "trace_id": "81fee9a765bf"}
+{"ts": "2026-12-17T02:19:38.649Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "8ebb76b0f094"}
+{"ts": "2026-12-17T02:19:38.657Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=120", "trace_id": "8c55045a7169"}
+{"ts": "2026-12-17T02:19:44.332Z", "level": "DEBUG", "service": "login-api", "host": "login-api-3", "message": "session refreshed sid=s-8844", "trace_id": "3051b3f6978f"}
+{"ts": "2026-12-17T02:19:47.613Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "7de82de2b56f"}
+{"ts": "2026-12-17T02:19:47.622Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=151", "trace_id": "12de9488544a"}
+{"ts": "2026-12-17T02:19:53.738Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-6786 latency_ms=146", "trace_id": "c53d5c9bee2c"}
+{"ts": "2026-12-17T02:20:00.133Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "3c679587785b"}
+{"ts": "2026-12-17T02:20:00.152Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=98", "trace_id": "b5e4d179334f"}
+{"ts": "2026-12-17T02:20:06.884Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "8ff1cf13cecd"}
+{"ts": "2026-12-17T02:20:09.622Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "POST /login 200 user_id=u-8883 latency_ms=44", "trace_id": "08a1e995ed2c"}
+{"ts": "2026-12-17T02:20:15.035Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "e14c7128702f"}
+{"ts": "2026-12-17T02:20:15.043Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=79", "trace_id": "57845405512c"}
+{"ts": "2026-12-17T02:20:21.307Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "addb4abb2bdc"}
+{"ts": "2026-12-17T02:20:21.327Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=105", "trace_id": "ce3ccda2a2ec"}
+{"ts": "2026-12-17T02:20:27.075Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "POST /login 200 user_id=u-8827 latency_ms=178", "trace_id": "5883447d50d1"}
+{"ts": "2026-12-17T02:20:31.800Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "3786bdb784be"}
+{"ts": "2026-12-17T02:20:31.815Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=141", "trace_id": "1ed2622d15ec"}
+{"ts": "2026-12-17T02:20:36.762Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "96b02ba3022b"}
+{"ts": "2026-12-17T02:20:41.208Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=105", "trace_id": "b71a19457ff7"}
+{"ts": "2026-12-17T02:20:47.892Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=81", "trace_id": "9eff18495462"}
+{"ts": "2026-12-17T02:20:51.001Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "3bf996f4cdb5"}
+{"ts": "2026-12-17T02:20:51.008Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=21", "trace_id": "038bf1456516"}
+{"ts": "2026-12-17T02:20:53.819Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "bb2026b8dd2b"}
+{"ts": "2026-12-17T02:20:58.383Z", "level": "INFO", "service": "login-api", "host": "login-api-3", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "d3361f7618c9"}
+{"ts": "2026-12-17T02:21:03.951Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "token issued kid=k-2026-12b client_id=web-portal exp=3600", "trace_id": "a8e7d49fe802"}
+{"ts": "2026-12-17T02:21:07.692Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "feature flag passwordless_beta evaluated=false", "trace_id": "bb5480771374"}
+{"ts": "2026-12-17T02:21:10.727Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "28873c51d593"}
+{"ts": "2026-12-17T02:21:10.746Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=80", "trace_id": "8c069fb3e75c"}
+{"ts": "2026-12-17T02:21:17.085Z", "level": "ERROR", "service": "login-api", "host": "login-api-2", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "cbd0ed81b1f0"}
+{"ts": "2026-12-17T02:21:17.120Z", "level": "WARN", "service": "login-api", "host": "login-api-2", "message": "POST /login 401 reason=invalid_token latency_ms=138", "trace_id": "6eaf3936f7ff"}
+{"ts": "2026-12-17T02:21:23.250Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "POST /token 200 grant_type=refresh_token latency_ms=118", "trace_id": "a9e2a44d4da6"}
+{"ts": "2026-12-17T02:21:29.943Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "62a8decac0b1"}
+{"ts": "2026-12-17T02:21:29.950Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=48", "trace_id": "141a7ab2f060"}
+{"ts": "2026-12-17T02:21:35.157Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "060c90509387"}
+{"ts": "2026-12-17T02:21:35.186Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=36", "trace_id": "036f39d1fbe7"}
+{"ts": "2026-12-17T02:21:40.263Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "GET /userinfo 200 latency_ms=49", "trace_id": "08a402897634"}
+{"ts": "2026-12-17T02:21:44.698Z", "level": "ERROR", "service": "login-api", "host": "login-api-1", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "69750a5399d1"}
+{"ts": "2026-12-17T02:21:44.723Z", "level": "WARN", "service": "login-api", "host": "login-api-1", "message": "POST /login 401 reason=invalid_token latency_ms=179", "trace_id": "398a125245d6"}
+{"ts": "2026-12-17T02:21:49.110Z", "level": "INFO", "service": "login-api", "host": "login-api-2", "message": "health check ok", "trace_id": "c6499b013a46"}
+{"ts": "2026-12-17T02:21:55.626Z", "level": "ERROR", "service": "login-api", "host": "login-api-3", "message": "token-validator: invalid_signature: kid not found (kid=k-2026-12b)", "trace_id": "9492bf6f7c98"}
+{"ts": "2026-12-17T02:21:55.635Z", "level": "WARN", "service": "login-api", "host": "login-api-3", "message": "POST /login 401 reason=invalid_token latency_ms=51", "trace_id": "f8ffcc3d5740"}
+{"ts": "2026-12-17T02:22:01.678Z", "level": "INFO", "service": "login-api", "host": "login-api-1", "message": "GET /userinfo 200 latency_ms=141", "trace_id": "a8735f8a4cc0"}

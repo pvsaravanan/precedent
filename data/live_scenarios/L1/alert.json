@@ -1,0 +1,8 @@
+{
+  "id": "L1",
+  "title": "login-api 401 spike",
+  "service": "login-api",
+  "started_at": "2026-12-17T02:10:00Z",
+  "alert_text": "login-api: HTTP 401 rate 38% (baseline 0.3%) for 5 minutes. Users cannot sign in to the web portal.",
+  "error_count": 63
+}

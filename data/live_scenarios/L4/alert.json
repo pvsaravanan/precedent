@@ -1,0 +1,8 @@
+{
+  "id": "L4",
+  "title": "admin-portal users logged out every few minutes",
+  "service": "admin-portal",
+  "started_at": "2026-12-17T08:30:00Z",
+  "alert_text": "admin-portal: support reports admins logged out every 3 to 5 minutes. 'session not found' errors up 20x.",
+  "error_count": 47
+}

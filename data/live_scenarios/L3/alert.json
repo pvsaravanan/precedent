@@ -1,0 +1,8 @@
+{
+  "id": "L3",
+  "title": "mobile-auth intermittent token rejections",
+  "service": "mobile-auth",
+  "started_at": "2026-12-17T05:15:00Z",
+  "alert_text": "mobile-auth: intermittent 401s at 9% on token validation. Mobile users see random sign-outs.",
+  "error_count": 42
+}

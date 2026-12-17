@@ -1,0 +1,8 @@
+{
+  "id": "L2",
+  "title": "partner-sso 401 spike",
+  "service": "partner-sso",
+  "started_at": "2026-12-17T03:40:00Z",
+  "alert_text": "partner-sso: HTTP 401 on /sso/callback at 33% for tenant contoso-demo and globex-demo. Partner users bounced back to the sign-in page.",
+  "error_count": 52
+}
