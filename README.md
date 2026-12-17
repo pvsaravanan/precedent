@@ -95,3 +95,7 @@ Tests use the offline memory stand-in and a scripted model, so they need no keys
 - [docs/demo-video-script.md](docs/demo-video-script.md): two minute demo script and shot list
 
 Built with [Hindsight](https://github.com/vectorize-io/hindsight) ([docs](https://hindsight.vectorize.io/)) and Groq.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
