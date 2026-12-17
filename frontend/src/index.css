@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "@fontsource-variable/inter-tight";
+@import "@fontsource-variable/plus-jakarta-sans";
 @import "@fontsource/jetbrains-mono/400.css";
 @import "@fontsource/jetbrains-mono/500.css";
 @import "@fontsource-variable/doto/rond.css";
@@ -9,7 +9,7 @@
 
 /* Precedent design tokens: warm paper, one ink, a few sticker colours that each mean one thing. */
 @theme {
-  --font-sans: "Inter Tight Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans Variable", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-dot: "Doto Variable", "JetBrains Mono", monospace;
   --font-pixel: "Silkscreen", "JetBrains Mono", monospace;
