@@ -48,10 +48,13 @@ The header shows which memory backend is live. Without `HINDSIGHT_API_KEY` the a
 
 ## How it works
 
-```
-React + Vite UI ──► FastAPI ──► agent loop (Groq, tool calling) ──► log tools over synthetic JSONL logs
-                         │
-                         └──► memory wrapper ──► Hindsight: recall · retain · reflect
+```mermaid
+flowchart LR
+    UI["React + Vite UI"] --> API["FastAPI backend"]
+    API -- "triage an alert" --> Agent["Agent loop<br/>Groq LLM with tools"]
+    Agent -- "search_logs<br/>summarize_errors" --> Logs["Incident logs<br/>synthetic JSONL"]
+    Agent -- "recall past incidents<br/>and runbook rules" --> HS[("Hindsight<br/>memory bank")]
+    API -- "resolve: retain the outcome,<br/>reflect a runbook rule" --> HS
 ```
 
 - `backend/app/agent.py`: triage. Summarise errors, two Hindsight recalls (by symptom and error signature, and rules only by tag), then a Groq tool-calling loop with `search_logs` and `summarize_errors`. Memory on and off run the same code, prompt and model; only the bank differs.
