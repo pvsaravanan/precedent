@@ -14,6 +14,13 @@ The demo shows the same alert twice, side by side: once against an empty memory 
 
 All incidents, services, hosts, tenants and logs in this repo are made up.
 
+<!-- SCREENSHOT: side-by-side triage of L1 (empty bank vs team bank). Save as docs/img/compare-l1.png and uncomment:
+![Same alert, empty bank vs team bank](docs/img/compare-l1.png) -->
+
+### Why the before and after is fair
+
+Memory on and memory off run the same triage code, system prompt, Groq model and log tools. The only argument that changes is which Hindsight bank is recalled: `precedent-auth-oncall` (team history) or `precedent-auth-oncall-blank` (always empty). Any difference in the answer comes from memory.
+
 ## Run it locally
 
 Needs Python 3.11+ and Node 20+.
@@ -79,3 +86,12 @@ Tests use the offline memory stand-in and a scripted model, so they need no keys
 | POST | `/incidents/{id}/resolve` | Retain, reflect, retain rule |
 | GET | `/memory/timeline`, `/rules`, `/metrics` | Memory feed, learned rules, learning chart |
 | POST | `/admin/reset` | Reset both banks and reseed |
+
+## Docs
+
+- [HINDSIGHT.md](HINDSIGHT.md): every retain, recall and reflect call and why
+- [docs/article.md](docs/article.md): technical write-up
+- [docs/social-posts.md](docs/social-posts.md): LinkedIn and X drafts
+- [docs/demo-video-script.md](docs/demo-video-script.md): two minute demo script and shot list
+
+Built with [Hindsight](https://github.com/vectorize-io/hindsight) ([docs](https://hindsight.vectorize.io/)) and Groq.
