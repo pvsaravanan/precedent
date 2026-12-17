@@ -34,7 +34,7 @@ export function NavBar({ tab, onTab, health, onReset, busy }) {
               {!health.llm_configured && <span className="text-ember">· groq key missing</span>}
             </span>
           )}
-          <Button variant={confirming ? 'plain' : 'ghost'} disabled={!!busy} icon={icons.reset}
+          <Button variant="secondary" armed={confirming} disabled={!!busy} icon={icons.reset} className="max-sm:pr-1"
             onClick={() => { if (confirming) { setConfirming(false); onReset() } else setConfirming(true) }}>
             <span className="hidden sm:inline">{confirming ? 'Click again to reset' : 'Reset demo'}</span>
           </Button>
@@ -61,7 +61,7 @@ export function StatsStrip({ incident, result, onLearning }) {
               ? `Memory saved ${saved} simulated minutes on ${incident?.id}. Each agent step has a fixed cost: log search 3, recall 1, LLM turn 2.`
               : `No time saved on ${incident?.id} this run. Check what memory changed in the answer instead.`}
         </p>
-        <Button variant="ghost" onClick={onLearning} className="self-start">See the learning curve</Button>
+        <Button variant="secondary" icon={icons.arrow} onClick={onLearning} className="self-start">See the learning curve</Button>
       </div>
     </section>
   )

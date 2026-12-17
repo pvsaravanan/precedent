@@ -152,7 +152,7 @@ export default function App() {
                 <div className="flex flex-wrap items-center gap-3 mb-5">
                   <Segmented label="Memory mode" options={MODES} value={mode} onChange={setMode} />
                   <Button onClick={run} disabled={!!busy || !incident} icon={icons.play}>Triage {selected}</Button>
-                  <Button variant="ghost" icon={icons.check} onClick={() => setResolving(true)} disabled={!!busy || !resolveDefault} className="sm:ml-auto">
+                  <Button variant="secondary" icon={icons.check} onClick={() => setResolving(true)} disabled={!!busy || !resolveDefault} className="sm:ml-auto">
                     Resolve and learn
                   </Button>
                 </div>

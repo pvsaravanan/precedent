@@ -59,7 +59,7 @@ export default function Hero({ phase, onRun, runLabel, busy, backend }) {
         and writes down what it learned for the next one.
       </p>
       <div className="mt-8 flex items-center justify-center gap-4">
-        <Button onClick={onRun} disabled={busy} icon={icons.play} className="h-11 pl-2 pr-5 text-[15px]">
+        <Button size="lg" onClick={onRun} disabled={busy} icon={icons.play}>
           {runLabel}
         </Button>
         <div className="hidden sm:block"><Note arrow="left">with and without memory</Note></div>
