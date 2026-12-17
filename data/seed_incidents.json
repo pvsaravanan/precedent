@@ -1,0 +1,102 @@
+[
+  {
+    "id": "INC-0398",
+    "title": "partner-sso SAML logins failing for one partner",
+    "service": "partner-sso",
+    "started_at": "2026-10-22T03:10:00Z",
+    "root_cause": "expired_saml_cert",
+    "fix": "Rotated the SAML signing certificate for the partner IdP and re-imported its metadata",
+    "minutes": 64,
+    "timeline": "03:10 Alert: partner-sso 5xx and SAML assertion failures for tenant northwind-demo.\n03:14 Logs show 'SAMLResponse signature validation failed: certificate expired (notAfter=2026-10-22T00:00:00Z)'.\n03:25 Responder checked the IdP status page, nothing reported. Restarted partner-sso pods: no change.\n03:41 Compared certificate fingerprints in the partner metadata: the signing cert expired at midnight UTC.\n03:58 Partner rotated the cert; we re-imported metadata via 'sso-admin metadata refresh --tenant northwind-demo'.\n04:14 Logins recovered. Follow-up: add cert expiry alert 14 days ahead."
+  },
+  {
+    "id": "INC-0401",
+    "title": "token endpoint returning 429 after mobile release",
+    "service": "token-service",
+    "started_at": "2026-10-27T18:40:00Z",
+    "root_cause": "rate_limit",
+    "fix": "Raised the token endpoint rate limit temporarily and shipped client-side exponential backoff",
+    "minutes": 41,
+    "timeline": "18:40 Alert: token-service 429 rate spiking to 30% of requests.\n18:44 Logs: 'rate_limit_exceeded client_id=mobile-app bucket=token_refresh'.\n18:52 Mobile v5.2 released at 18:30 retries refresh immediately on any network error, creating a retry storm.\n19:05 Raised bucket token_refresh from 200 to 600 rps as a stopgap.\n19:21 Mobile team pushed a remote-config flag enabling exponential backoff. 429s dropped to baseline."
+  },
+  {
+    "id": "INC-0405",
+    "title": "login redirects failing with redirect_uri mismatch",
+    "service": "login-api",
+    "started_at": "2026-11-02T10:05:00Z",
+    "root_cause": "bad_redirect_uri",
+    "fix": "Rolled back the OAuth client config push that dropped the https:// prefix from redirect URIs",
+    "minutes": 22,
+    "timeline": "10:05 Alert: login-api 400 errors on /authorize.\n10:08 Logs: 'invalid_request: redirect_uri mismatch for client web-portal'.\n10:15 Found a config push at 09:58 that rewrote the allowed redirect URI list.\n10:22 Rolled back config via 'cfgctl rollback oauth-clients --to previous'.\n10:27 Errors cleared."
+  },
+  {
+    "id": "INC-0409",
+    "title": "intermittent token rejections from one auth node",
+    "service": "auth-gateway",
+    "started_at": "2026-11-10T07:20:00Z",
+    "root_cause": "clock_skew",
+    "fix": "Restarted chrony time sync on auth-node-3, drained it from the pool until the clock converged",
+    "minutes": 35,
+    "timeline": "07:20 Alert: auth-gateway 401 rate at 8%, intermittent.\n07:24 Logs: 'token not yet valid (iat in future by 94s)' but only on host auth-node-3.\n07:30 First suspected key rotation; ruled out because rejections were tied to one host, not one key id.\n07:41 'timedatectl' on auth-node-3 showed NTP sync inactive, clock 94 seconds ahead.\n07:48 Drained auth-node-3, restarted chrony, verified offset under 50ms, returned node to pool.\n07:55 Rejections stopped. Lesson: when 401s are tied to a single host, check clock offset before keys."
+  },
+  {
+    "id": "INC-0412",
+    "title": "login-api 401 spike after signing key rotation",
+    "service": "login-api",
+    "started_at": "2026-11-26T02:05:00Z",
+    "root_cause": "stale_signing_key_cache",
+    "fix": "Flushed the token-validator JWKS cache with 'authctl jwks-cache flush --service login-api' and lowered the cache TTL from 24h to 10m",
+    "minutes": 18,
+    "timeline": "02:05 Alert: login-api 401 responses jumped from 0.2% to 41%.\n02:07 Logs: 'invalid_signature: kid not found (kid=k-2026-11b)' from token-validator.\n02:09 Scheduled signing key rotation ran at 01:58 and published kid k-2026-11b to the JWKS endpoint.\n02:12 token-validator still held the old JWKS in its 24h in-memory cache, so new tokens signed with the new kid were rejected.\n02:16 Ran 'authctl jwks-cache flush --service login-api'. 401s fell to baseline within a minute.\n02:23 Lowered JWKS cache TTL from 24h to 10m. Ruled out: IdP outage (status green), bad deploy (no deploy since Nov 24)."
+  },
+  {
+    "id": "INC-0415",
+    "title": "admin users logged out repeatedly",
+    "service": "session-store",
+    "started_at": "2026-11-30T14:30:00Z",
+    "root_cause": "session_store_eviction",
+    "fix": "Increased session-store memory and switched eviction policy from allkeys-lru to volatile-ttl",
+    "minutes": 52,
+    "timeline": "14:30 Alert: spike in 'session not found' errors; users report being logged out every few minutes.\n14:38 Logs: 'session not found sid=...' with session-store 'used_memory at 98% of maxmemory, evicted_keys rising'.\n14:50 Ruled out cookie domain change (none deployed).\n15:05 A batch job was writing large cache keys to the same instance, pushing sessions out under allkeys-lru.\n15:15 Moved the batch job to its own instance, raised maxmemory, set eviction policy volatile-ttl.\n15:22 Logouts stopped."
+  },
+  {
+    "id": "INC-0418",
+    "title": "internal reporting app cannot get tokens",
+    "service": "token-service",
+    "started_at": "2026-12-02T09:00:00Z",
+    "root_cause": "expired_client_secret",
+    "fix": "Rotated the client secret for reporting-app and updated it in the secret store",
+    "minutes": 15,
+    "timeline": "09:00 Alert: token-service 401 invalid_client for client_id=reporting-app.\n09:04 Logs: 'invalid_client: client secret expired (expired_at=2026-12-02T00:00:00Z)'.\n09:10 Rotated secret with 'authctl client rotate-secret reporting-app' and updated the vault entry.\n09:15 Token requests succeeded."
+  },
+  {
+    "id": "INC-0420",
+    "title": "SSO hostname resolving to retired load balancer",
+    "service": "partner-sso",
+    "started_at": "2026-12-04T21:15:00Z",
+    "root_cause": "dns_misroute",
+    "fix": "Reverted the DNS record for sso.example-idp.test to the current load balancer",
+    "minutes": 30,
+    "timeline": "21:15 Alert: partner-sso connect timeouts to IdP.\n21:20 Logs: 'upstream connect error: connection timed out to 10.40.2.15:443'.\n21:31 10.40.2.15 is the retired load balancer; a DNS change at 21:05 pointed sso.example-idp.test back at it.\n21:40 Reverted the record, waited for TTL.\n21:45 Recovered."
+  },
+  {
+    "id": "INC-0423",
+    "title": "partner-api 401s after key rotation (repeat of INC-0412)",
+    "service": "partner-api",
+    "started_at": "2026-12-08T01:40:00Z",
+    "root_cause": "stale_signing_key_cache",
+    "fix": "Flushed the JWKS cache on partner-api's validator with 'authctl jwks-cache flush --service partner-api'; its TTL was still 24h because the INC-0412 change only covered login-api",
+    "minutes": 26,
+    "timeline": "01:40 Alert: partner-api 401 spike to 35%.\n01:44 Logs: 'invalid_signature: kid not found (kid=k-2026-12a)'.\n01:50 Responder first checked the IdP and a recent deploy: both ruled out.\n01:58 Found key rotation at 01:31 and recognised the INC-0412 pattern.\n02:03 Ran 'authctl jwks-cache flush --service partner-api'. Recovered.\n02:06 Lowered TTL to 10m on partner-api too. Lesson: the TTL fix must be applied to every service that validates tokens, not just the one that broke."
+  },
+  {
+    "id": "INC-0426",
+    "title": "MFA challenges timing out",
+    "service": "mfa-service",
+    "started_at": "2026-12-10T12:10:00Z",
+    "root_cause": "mfa_provider_timeout",
+    "fix": "Failed over to the backup MFA provider with 'mfactl provider failover --to backup'",
+    "minutes": 47,
+    "timeline": "12:10 Alert: login completion rate dropped 25%; MFA step timing out.\n12:16 Logs: 'mfa push send failed: provider timeout after 10000ms'.\n12:35 Primary MFA vendor status page confirmed degraded push delivery.\n12:50 Failed over with 'mfactl provider failover --to backup'.\n12:57 Login completion back to normal."
+  }
+]
