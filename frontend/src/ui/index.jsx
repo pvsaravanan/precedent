@@ -18,20 +18,11 @@ export function Logo({ size = 28, className }) {
 }
 
 /* Primary action: ink button with a coloured icon tile, secondary: hairline ghost. */
-export function Button({ variant = 'primary', icon, children, className, ...props }) {
-  const base = 'inline-flex items-center gap-2 h-9 rounded-lg text-sm font-medium transition-colors duration-150 active:scale-[0.98] disabled:opacity-40 disabled:active:scale-100'
-  const styles = {
-    primary: 'bg-ink text-paper pl-1.5 pr-4 hover:bg-[#2a2a2a]',
-    plain: 'bg-ink text-paper px-4 hover:bg-[#2a2a2a]',
-    ghost: 'border border-line bg-card text-ink px-3.5 hover:border-ink-3',
-    quiet: 'text-ink-2 px-3 hover:text-ink hover:bg-line-soft',
-  }
+export function Button({ variant = 'primary', size, armed, icon, children, className, ...props }) {
   return (
-    <button className={cx(base, styles[variant], className)} {...props}>
-      {icon && variant === 'primary' && (
-        <span className="grid place-items-center w-6 h-6 rounded-md bg-ember text-white">{icon}</span>
-      )}
-      {icon && variant !== 'primary' && icon}
+    <button className={cx('btn', `btn-${variant}`, size === 'lg' && 'btn-lg', armed && 'btn-armed',
+      !children && 'pr-1', className)} {...props}>
+      {icon && <span className="btn-tile">{icon}</span>}
       {children}
     </button>
   )
@@ -103,10 +94,10 @@ function Arrow({ className }) {
 /* Segmented control in mono. */
 export function Segmented({ options, value, onChange, label }) {
   return (
-    <div role="radiogroup" aria-label={label} className="inline-flex p-0.5 rounded-lg border border-line bg-card">
+    <div role="radiogroup" aria-label={label} className="inline-flex p-[3px] rounded-[11px] border border-line bg-card shadow-[0_1px_0_rgb(20_20_20/0.04)]">
       {options.map((o) => (
         <button key={o.id} role="radio" aria-checked={value === o.id} onClick={() => onChange(o.id)}
-          className={cx('h-8 px-3 rounded-md font-mono text-xs transition-colors duration-150',
+          className={cx('h-8 px-3 rounded-[8px] font-mono text-xs transition-colors duration-150',
             value === o.id ? 'bg-ink text-paper' : 'text-ink-2 hover:text-ink')}>
           {o.label}
         </button>
@@ -145,5 +136,6 @@ export const icons = {
   play: <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M3 1.8v8.4c0 .5.5.8.9.5l6.3-4.2a.6.6 0 0 0 0-1L3.9 1.3c-.4-.3-.9 0-.9.5Z" /></svg>,
   check: <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M2 6.5l2.6 2.5L10 3.5" strokeLinecap="round" strokeLinejoin="round" /></svg>,
   reset: <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true"><path d="M2.5 7a4.5 4.5 0 1 0 1.4-3.3M2.5 2v2.5H5" strokeLinecap="round" strokeLinejoin="round" /></svg>,
+  arrow: <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M3 7h8M7.5 3.5 11 7l-3.5 3.5" strokeLinecap="round" strokeLinejoin="round" /></svg>,
   close: <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true"><path d="M3 3l8 8M11 3l-8 8" strokeLinecap="round" /></svg>,
 }
